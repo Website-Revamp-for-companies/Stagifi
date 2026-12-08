@@ -1,7 +1,7 @@
 /* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
 import Link from "next/link";
-import BeforeAfter from "@/components/BeforeAfter";
+import StagingStudio from "@/components/StagingStudio";
 import ProductPreview from "@/components/ProductPreview";
 import V2Testimonials from "@/components/V2Testimonials";
 import { clientLogos } from "@/lib/site";
@@ -11,7 +11,6 @@ export const metadata: Metadata = {
   description: "Discover ListingIQ, Agent Hub, virtual staging, AI automation and immersive real estate technology from Stagifi.",
 };
 
-const CL = "https://res.cloudinary.com/dqy1khwtp/images/f_auto,q_auto";
 const capabilities = [
   ["AI & Automation", "Intelligent workflows and tailored process automation.", "/solutions/ai-automation/"],
   ["3D Architectural Visualization", "Detailed visual experiences for properties and developments.", "/3d-architectural-visualization/"],
@@ -45,7 +44,7 @@ export default function Home() {
         <article><b>01 / Discover</b><h3>Find opportunity.</h3><p>Find and re-engage seller opportunities with ListingIQ.</p></article><article><b>02 / Operate</b><h3>Work connected.</h3><p>Organize daily workflows and gain business visibility with Agent Hub.</p></article><article><b>03 / Market</b><h3>Make property stand out.</h3><p>Bring properties to life through staging, creative services and immersive visualization.</p></article><article><b>04 / Grow</b><h3>Learn and improve.</h3><p>Build better-informed decisions around engagement, marketing and operations.</p></article>
       </div></div></section>
 
-      <section className="v2-home-section v2-staging" id="staging"><div className="v2-wrap v2-staging-grid"><div><p className="v2-eyebrow">Property marketing, reimagined</p><h2>Every space. Extraordinary potential.</h2><p className="v2-section-intro">Help buyers visualize what a property can become through virtual staging and decluttering, while keeping its physical features accurately represented.</p><div className="v2-staging-options"><article><span>Property visualization</span><h3>Virtual Staging</h3><p>Transform empty or outdated rooms with digital furniture and decor.</p><Link href="/virtual-staging/">Explore Virtual Staging ↗</Link></article><article><span>Complete transformation</span><h3>Virtual Staging &amp; Decluttering</h3><p>Remove distracting items and virtually furnish the property for listing photos.</p><Link href="/virtual-staging-decluttering/">Explore Staging &amp; Decluttering ↗</Link></article></div></div><div><BeforeAfter before={`${CL}/v1779107979/heroHomeImg-sm/heroHomeImg-sm.webp`} after={`${CL}/v1779107974/heroHomeAfter-sm/heroHomeAfter-sm.webp`} altBefore="Original property photograph" altAfter="Virtually staged property image" className="v2-comparison" /><p className="v2-micro">Digitally staged imagery. Property features and furnishings should be accurately disclosed when used in marketing.</p></div></div></section>
+      <StagingStudio />
 
       <section className="v2-home-section" id="capabilities"><div className="v2-wrap"><p className="v2-eyebrow">Enterprise capabilities</p><h2>Technology for what&apos;s next.</h2><p className="v2-section-intro">From intelligent automation to immersive digital experiences, we develop solutions around the way real estate businesses actually work.</p><div className="v2-capability-grid">{capabilities.map(([title, description, href], index) => <Link key={title} href={href} className="v2-capability-card"><span>{String(index + 1).padStart(2, "0")}</span><h3>{title}</h3><p>{description}</p><b aria-hidden>↗</b></Link>)}</div><div className="v2-button-row"><Link className="v2-button v2-button-secondary" href="/services/">Explore All Services</Link></div></div></section>
 

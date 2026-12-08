@@ -12,10 +12,10 @@ export default function Header() {
   const pathname = norm(usePathname() || "/");
   const [open, setOpen] = useState(false);
   const [expanded, setExpanded] = useState<string | null>(null);
-  const active = (href: string, children?: { href: string }[]) => norm(href) === pathname || !!children?.some((item) => pathname.startsWith(norm(item.href)));
+  const active = (href: string, children?: { href: string }[]) => norm(href) === pathname || (href === "/work/" && pathname.startsWith("/work/")) || !!children?.some((item) => pathname.startsWith(norm(item.href)));
 
   return (
-    <header className="v2-header">
+    <header className="v2-header" onKeyDown={e=>{if(e.key==="Escape"){setOpen(false);setExpanded(null);(document.activeElement as HTMLElement | null)?.blur();}}}>
       <nav className="v2-nav" aria-label="Main navigation">
         <Link href="/" className="v2-logo" aria-label="Stagifi home">
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -32,7 +32,7 @@ export default function Header() {
         <div className="v2-nav-actions">
           <Link href="/virtual-staging/" className="v2-start-link">Start Staging</Link>
           <Link href="/book-a-demo/" className="v2-button">Book a Demo <span aria-hidden>↗</span></Link>
-          <button className="v2-menu-button" onClick={() => setOpen((value) => !value)} aria-label="Toggle menu" aria-expanded={open}>{open ? <FaTimes /> : <FaBars />}</button>
+          <button className="v2-menu-button" onClick={() => {setOpen(value => !value);setExpanded(null);}} aria-label="Toggle menu" aria-expanded={open}>{open ? <FaTimes /> : <FaBars />}</button>
         </div>
       </nav>
       {open && <nav className="v2-mobile-nav" aria-label="Mobile navigation"><ul>{mainNav.map((item) => <li key={item.label}><div><Link href={item.href} onClick={() => setOpen(false)}>{item.label}</Link>{item.children && <button onClick={() => setExpanded(expanded === item.label ? null : item.label)} aria-label={`Toggle ${item.label} menu`} aria-expanded={expanded === item.label}><FaAngleDown /></button>}</div>{item.children && expanded === item.label && <ul>{item.children.map((child) => <li key={child.href}><Link href={child.href} onClick={() => setOpen(false)}>{child.label}</Link></li>)}</ul>}</li>)}</ul><div className="v2-mobile-actions"><Link href="/virtual-staging/" onClick={() => setOpen(false)}>Start Staging</Link><Link href="/book-a-demo/" onClick={() => setOpen(false)}>Book a Demo</Link></div></nav>}

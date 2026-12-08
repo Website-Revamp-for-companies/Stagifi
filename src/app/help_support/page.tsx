@@ -1,6 +1,4 @@
-import type { Metadata } from "next";
-import { ContentPageByRoute } from "@/components/ContentPage";
-import SupportForm from "@/components/SupportForm";
-
-export const metadata: Metadata = { title: "Stagifi Help & Support", description: "Get assistance with Stagifi products, virtual staging orders, project requirements and account questions." };
-export default function Page() { return <><ContentPageByRoute route="/help_support/" /><section className="v2-content-section v2-tint"><div className="v2-wrap !max-w-[800px]"><p className="v2-eyebrow">Support request</p><h2>Tell us how we can help.</h2><div className="mt-8 rounded-[18px] border border-[#dce6ee] bg-white p-6 shadow-[0_22px_55px_rgba(16,29,48,.08)] md:p-9"><SupportForm /></div></div></section></>; }
+import { Hero } from "@/components/Experience";
+import SupportCenter from "@/components/SupportCenter";
+export const metadata={title:"Help & Support | Stagifi"};
+export default function Page(){return <div className="x-page"><Hero tag="Resources / help & support" title={<>Here to help you <em>move forward.</em></>} description="Find the right support for your Stagifi products, staging orders and digital projects."><div className="x-support-art" aria-hidden><span>01 / FIND</span><span>02 / CONNECT</span><span>03 / RESOLVE</span><strong>How can<br/>we help?</strong></div></Hero><SupportCenter/></div>}

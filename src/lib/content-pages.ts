@@ -77,6 +77,6 @@ export function getContentPage(route: string) {
 
 export function getContentRouteParams() {
   return getContentPages()
-    .filter((page) => page.route !== "/")
+    .filter((page) => !["/", "/work/", "/work/sunnyside-avenue-chicago/", "/work/fairfield-avenue-chicago/", "/work/trumbull-avenue-chicago/", "/about/", "/resources/", "/contact/", "/help_support/", "/book-a-demo/", "/place-an-order/", "/privacy-policy/", "/terms-conditions/"].includes(page.route))
     .map((page) => ({ slug: page.route.split("/").filter(Boolean) }));
 }

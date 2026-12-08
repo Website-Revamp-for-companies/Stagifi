@@ -1,0 +1,5 @@
+import Link from "next/link";
+import { Hero, Section, Photo, Bottom, WorkNav } from "@/components/Experience";
+import { workCategories } from "@/lib/experience";
+export const metadata = {title:"Our Work | Stagifi",description:"Explore product demos, Chicago case studies, staging and immersive portfolios."};
+export default function Page(){return <div className="x-page"><Hero tag="Our work / selected experiences" title={<>Ideas made <em>visible.</em></>} description="From intelligent software to immersive property visualization, explore how our work translates into real estate experiences."/><WorkNav/><Section title="Choose what you want to explore."><div className="x-work-grid">{workCategories.map((c,i)=><Link className="x-work-card" href={c.href} key={c.href}>{c.image?<Photo src={c.image} alt={c.label}/>:<div className="x-product-art" aria-hidden><span>ListingIQ</span><span>Agent Hub</span><div className="x-art-bars">{[30,55,42,75,60,90,78].map((n,j)=><i key={j} style={{height:`${n}%`}}/>)}</div></div>}<div><p className="x-kicker">0{i+1} / portfolio</p><h3>{c.label}</h3><p>{c.description}</p><b>Explore ↗</b></div></Link>)}</div></Section><Bottom/></div>}

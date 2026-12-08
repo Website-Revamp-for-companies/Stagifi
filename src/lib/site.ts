@@ -1,3 +1,4 @@
+import { workCategories } from "./experience";
 /** Shared Stagifi identity and navigation. */
 
 export const SITE = {
@@ -42,7 +43,7 @@ export const mainNav = [
     { label: "Immersive Experiences", href: "/solutions/immersive-experiences/" },
   ] },
   { label: "Services", href: "/services/", children: services },
-  { label: "Our Work", href: "/work/" },
+  { label: "Our Work", href: "/work/", children: workCategories.map(({ label, href }) => ({ label, href })) },
   { label: "Company", href: "/about/", children: [{ label: "About Stagifi", href: "/about/" }, { label: "Contact", href: "/contact/" }] },
   { label: "Resources", href: "/resources/", children: [{ label: "Insights", href: "/resources/" }, { label: "Help & Support", href: "/help_support/" }] },
 ];
@@ -60,6 +61,8 @@ export const footerServicesA = [
 export const footerServicesB = [
   { label: "About", href: "/about/" },
   { label: "Our Work", href: "/work/" },
+  ...workCategories.map(({ label, href }) => ({ label, href })),
+  { label: "Insights", href: "/resources/" },
   { label: "Contact", href: "/contact/" },
   { label: "Help & Support", href: "/help_support/" },
   { label: "Privacy Policy", href: "/privacy-policy/" },

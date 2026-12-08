@@ -1,0 +1,5 @@
+import Link from "next/link";
+import ProductPreview from "@/components/ProductPreview";
+import { Hero, Section, CTA, Bottom, WorkNav } from "@/components/Experience";
+export const metadata={title:"Product Demonstrations | Stagifi"};
+export default function Page(){return <div className="x-page"><Hero tag="Our work / 01" title={<>Technology <em>in action.</em></>} description="Explore the concepts behind our real estate platforms and request a walkthrough of available features."><ProductPreview/></Hero><WorkNav/><Section title="Two products. One connected vision."><div className="x-card-grid x-two"><article><p className="x-kicker">Seller intelligence</p><h3>ListingIQ</h3><p>Discover seller opportunities, engage leads and organize follow-up.</p><Link href="/products/listingiq/">Explore ListingIQ ↗</Link></article><article><p className="x-kicker">Connected operations</p><h3>Agent Hub</h3><p>Bring leads, listings, marketing and team workflows into one workspace.</p><Link href="/products/agent-hub/">Explore Agent Hub ↗</Link></article></div><div className="x-actions"><CTA href="/book-a-demo/">Request a live demonstration</CTA></div></Section><Bottom/></div>}
