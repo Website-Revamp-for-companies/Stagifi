@@ -5,6 +5,8 @@
 **Brand positioning:** PropTech company developing proprietary AI-powered products, real estate technology and technology-enabled services.  
 **Tagline:** Intelligence Behind Real Estate.
 
+> Service content update: sections 11–25 are retained as historical V2 drafts only. Published service pages use the original dedicated Next.js routes in `src/app/`, and the service catalog is maintained in `src/lib/site.ts`.
+
 > Editorial notes are marked **INTERNAL — DO NOT PUBLISH**. All other text is proposed website copy, not a claim of independently verified product availability. Use the supplied original Stagifi logo without redrawing it. Keep the existing staging order journey operational during migration.
 
 ## 0. Global navigation and shared components
@@ -12,12 +14,12 @@
 ### Desktop navigation
 - Products: ListingIQ, Agent Hub
 - Solutions: Lead Generation & Seller Intelligence, Brokerage Operations, Property Marketing, AI & Workflow Automation, Immersive Experiences
-- Services: AI Virtual Staging, Custom Virtual Staging, Decluttering, Virtual Renovation, 360° Virtual Staging, 3D Architectural Visualization, Interactive VR Simulations, Custom Software Development, IDX Websites, Digital Marketing, Graphic Design, Video Editing
+- Services: 3D Architectural Visualization, Interactive VR Simulations, 360 Virtual Staging, Virtual Staging, Decluttering, Virtual Renovation, Virtual Staging & Decluttering, Digital Marketing, Graphic Design, Idx Website, Custom Software Development, Video Editing
 - Our Work: Case Studies, Portfolio
 - Company: About Stagifi, Contact
 - Resources: Insights, Help & Support
 - Primary CTA: **Book a Demo** → `/book-a-demo/`
-- Secondary CTA: **Start Staging** → `/services/virtual-staging/`
+- Secondary CTA: **Start Staging** → `/virtual-staging/`
 
 ### Footer
 **Intelligence Behind Real Estate.**  
@@ -25,7 +27,7 @@ Stagifi develops intelligent products and digital solutions for the business of 
 
 **Products:** ListingIQ · Agent Hub  
 **Solutions:** Lead Generation · Brokerage Operations · Property Marketing · AI Automation · Immersive Experiences  
-**Services:** Virtual Staging · Architectural Visualization · VR · Software Development · Digital Marketing  
+**Services:** 3D Architectural Visualization · Interactive VR Simulations · 360 Virtual Staging · Virtual Staging · Decluttering · Virtual Renovation · Virtual Staging & Decluttering · Digital Marketing · Graphic Design · Idx Website · Custom Software Development · Video Editing  
 **Company:** About · Our Work · Contact  
 **Support:** Help & Support · Privacy Policy · Terms & Conditions
 
@@ -87,7 +89,7 @@ Discover the right technology for every stage of your real estate business.
 
 - **Discover:** Find and re-engage seller opportunities with ListingIQ.
 - **Operate:** Organize daily workflows and gain business visibility with Agent Hub.
-- **Market:** Bring properties to life through AI-assisted staging, premium creative services and immersive visualization.
+- **Market:** Bring properties to life through virtual staging, premium creative services and immersive visualization.
 - **Grow:** Build better-informed decisions around engagement, marketing and operations.
 
 **Internal:** This is a complementary product ecosystem, not a promise of universal native data synchronization.
@@ -95,15 +97,15 @@ Discover the right technology for every stage of your real estate business.
 ## Section 5 — Virtual staging
 **Eyebrow:** PROPERTY MARKETING, REIMAGINED  
 ## Every space. Extraordinary potential.
-Choose AI-assisted efficiency or human-directed creative precision. Help buyers visualize what a property can become, while keeping its physical features accurately represented.
+Help buyers visualize what a property can become through virtual staging and decluttering, while keeping its physical features accurately represented.
 
-### AI Virtual Staging
-A streamlined, AI-assisted approach to furnishing property photographs for digital marketing.  
-**CTA:** Register Interest
+### Virtual Staging
+Transform empty or outdated rooms with digital furniture and decor.  
+**CTA:** Explore Virtual Staging
 
-### Custom Virtual Staging
-Human-directed furnishing, detailed creative direction and tailored visual presentation for distinctive properties.  
-**CTA:** Explore Custom Staging
+### Virtual Staging & Decluttering
+Remove distracting items and virtually furnish the property for listing photos.  
+**CTA:** Explore Staging & Decluttering
 
 **Comparison labels:** Original photo / Virtually staged image  
 **Disclosure:** Digitally staged imagery. Property features and furnishings should be accurately disclosed when used in marketing.
@@ -395,7 +397,7 @@ Agents gain an organized daily workspace. Team leaders gain coordination tools. 
 # 08 — Property marketing
 **Route:** `/solutions/property-marketing/`  
 **SEO title:** Real Estate Property Marketing Technology | Stagifi  
-**Meta description:** Showcase properties with AI-assisted and custom staging, 3D visualization, video, IDX websites and digital marketing.
+**Meta description:** Showcase properties with virtual staging, 3D visualization, video, IDX websites and digital marketing.
 
 ## Hero
 # Make every property easier to imagine.
@@ -409,8 +411,8 @@ Help buyers understand spaces through virtual staging, decluttering, renovation 
 Combine architectural visuals, video, creative assets and listing-focused digital experiences to create a more cohesive marketing presentation.
 
 ## Section 4 — Choose your approach
-**AI Virtual Staging:** Register interest in streamlined AI-assisted staging.  
-**Custom Virtual Staging:** Request a tailored, human-directed service.  
+**Virtual Staging:** Transform empty or outdated rooms with digitally furnished imagery.  
+**Virtual Staging & Decluttering:** Remove distracting items and virtually furnish the space.  
 **3D & Immersive:** Explore architectural rendering and interactive experiences.  
 **Digital Marketing:** Discuss campaigns, websites and creative content.
 
@@ -1237,18 +1239,18 @@ Preserve existing routes where practical. If adopting the proposed hierarchy, im
 |---|---|
 | `/` | `/` |
 | `/about-us/` | `/about/` |
-| `/3d-architectural-visualization/` | `/services/architectural-visualization/` |
-| `/interactive-vr-simulations/` | `/services/vr-simulations/` |
-| `/360-virtual-staging/` | `/services/360-virtual-staging/` |
-| `/virtual-staging/` | `/services/virtual-staging/` |
-| `/decluttering/` | `/services/decluttering/` |
-| `/virtual-renovation/` | `/services/virtual-renovation/` |
-| `/virtual-staging-decluttering/` | `/services/virtual-staging-decluttering/` |
-| `/digital-marketing/` | `/services/digital-marketing/` |
-| `/graphic-design/` | `/services/graphic-design/` |
-| `/idx/` | `/services/idx-websites/` |
-| `/custom-software-development/` | `/services/software-development/` |
-| `/video-editing/` | `/services/video-editing/` |
+| `/services/architectural-visualization/` | `/3d-architectural-visualization/` |
+| `/services/vr-simulations/` | `/interactive-vr-simulations/` |
+| `/services/360-virtual-staging/` | `/360-virtual-staging/` |
+| `/services/virtual-staging/` | `/virtual-staging/` |
+| `/services/decluttering/` | `/decluttering/` |
+| `/services/virtual-renovation/` | `/virtual-renovation/` |
+| `/services/virtual-staging-decluttering/` | `/virtual-staging-decluttering/` |
+| `/services/digital-marketing/` | `/digital-marketing/` |
+| `/services/graphic-design/` | `/graphic-design/` |
+| `/services/idx-websites/` | `/idx/` |
+| `/services/software-development/` | `/custom-software-development/` |
+| `/services/video-editing/` | `/video-editing/` |
 | `/case-studies-1/` | `/work/sunnyside-avenue-chicago/` |
 | `/case-studies-2/` | `/work/fairfield-avenue-chicago/` |
 | `/virtual-staging-case-study-fairfield-chicago/` | `/work/fairfield-avenue-chicago/` |

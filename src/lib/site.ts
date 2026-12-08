@@ -18,18 +18,18 @@ export const SITE = {
 };
 
 export const services = [
-  { label: "AI Virtual Staging", href: "/services/virtual-staging/ai/" },
-  { label: "Custom Virtual Staging", href: "/services/virtual-staging/custom/" },
-  { label: "Decluttering", href: "/services/decluttering/" },
-  { label: "Virtual Renovation", href: "/services/virtual-renovation/" },
-  { label: "360° Virtual Staging", href: "/services/360-virtual-staging/" },
-  { label: "3D Architectural Visualization", href: "/services/architectural-visualization/" },
-  { label: "Interactive VR Simulations", href: "/services/vr-simulations/" },
-  { label: "Custom Software Development", href: "/services/software-development/" },
-  { label: "IDX Websites", href: "/services/idx-websites/" },
-  { label: "Digital Marketing", href: "/services/digital-marketing/" },
-  { label: "Graphic Design", href: "/services/graphic-design/" },
-  { label: "Video Editing", href: "/services/video-editing/" },
+  { label: "3D Architectural Visualization", href: "/3d-architectural-visualization/", description: "Exterior renders, interior renders and 3D floor plans." },
+  { label: "Interactive VR Simulations", href: "/interactive-vr-simulations/", description: "Interactive virtual environments for training and hands-on simulations." },
+  { label: "360 Virtual Staging", href: "/360-virtual-staging/", description: "Immersive 360-degree property visualization and virtual tours." },
+  { label: "Virtual Staging", href: "/virtual-staging/", description: "Digitally furnish property photos to help buyers imagine the space." },
+  { label: "Decluttering", href: "/decluttering/", description: "Remove distracting items and bring the property into focus." },
+  { label: "Virtual Renovation", href: "/virtual-renovation/", description: "Visualize updated interiors and finishes before renovating." },
+  { label: "Virtual Staging & Decluttering", href: "/virtual-staging-decluttering/", description: "Clear the clutter and virtually furnish the space in one transformation." },
+  { label: "Digital Marketing", href: "/digital-marketing/", description: "SEO, PPC, social media, content and email marketing." },
+  { label: "Graphic Design", href: "/graphic-design/", description: "Logos, marketing materials, website layouts and social graphics." },
+  { label: "Idx Website", href: "/idx/", description: "Real estate websites with MLS listings, search and lead capture." },
+  { label: "Custom Software Development", href: "/custom-software-development/", description: "Tailored web, mobile and enterprise software solutions." },
+  { label: "Video Editing", href: "/video-editing/", description: "Polished videos for businesses, products and social media." },
 ];
 
 export const mainNav = [
@@ -53,11 +53,8 @@ export const footerExplore = [
 ];
 
 export const footerServicesA = [
-  { label: "Virtual Staging", href: "/services/virtual-staging/" },
-  { label: "Architectural Visualization", href: "/services/architectural-visualization/" },
-  { label: "Interactive VR", href: "/services/vr-simulations/" },
-  { label: "Software Development", href: "/services/software-development/" },
-  { label: "Digital Marketing", href: "/services/digital-marketing/" },
+  ...services,
+  { label: "All Services", href: "/services/" },
 ];
 
 export const footerServicesB = [

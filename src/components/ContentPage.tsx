@@ -1,7 +1,6 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { getContentPage, type ContentPage as ContentPageData } from "@/lib/content-pages";
-import ServiceEnhancements, { isServiceRoute } from "./ServiceEnhancements";
 
 type Section = {
   label?: string;
@@ -64,7 +63,8 @@ function ctaHref(label: string) {
   if (value.includes("product") || value.includes("demo")) return "/book-a-demo/";
   if (value.includes("work") || value.includes("portfolio") || value.includes("case")) return "/work/";
   if (value.includes("about")) return "/about/";
-  if (value.includes("staging") || value.includes("order")) return "/services/virtual-staging/";
+  if (value.includes("order")) return "/place-an-order/";
+  if (value.includes("staging")) return "/virtual-staging/";
   if (value.includes("service")) return "/services/";
   if (value.includes("solution")) return "/solutions/";
   return "/contact/";
@@ -179,7 +179,6 @@ export function ContentPage({ page }: { page: ContentPageData }) {
           </div>
         </section>
       ))}
-      {isServiceRoute(page.route) && <ServiceEnhancements route={page.route} />}
     </div>
   );
 }

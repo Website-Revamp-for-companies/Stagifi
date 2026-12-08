@@ -64,7 +64,9 @@ function parsePages(): ContentPage[] {
 let cachedPages: ContentPage[] | undefined;
 
 export function getContentPages() {
-  cachedPages ??= parsePages();
+  // Service pages now use their original, dedicated Next.js implementations.
+  // Keep the V2 draft service copy in the Markdown for reference only.
+  cachedPages ??= parsePages().filter((page) => !page.route.startsWith("/services/"));
   return cachedPages;
 }
 

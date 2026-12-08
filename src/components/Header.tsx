@@ -30,12 +30,12 @@ export default function Header() {
           ))}
         </ul>
         <div className="v2-nav-actions">
-          <Link href="/services/virtual-staging/" className="v2-start-link">Start Staging</Link>
+          <Link href="/virtual-staging/" className="v2-start-link">Start Staging</Link>
           <Link href="/book-a-demo/" className="v2-button">Book a Demo <span aria-hidden>↗</span></Link>
           <button className="v2-menu-button" onClick={() => setOpen((value) => !value)} aria-label="Toggle menu" aria-expanded={open}>{open ? <FaTimes /> : <FaBars />}</button>
         </div>
       </nav>
-      {open && <nav className="v2-mobile-nav" aria-label="Mobile navigation"><ul>{mainNav.map((item) => <li key={item.label}><div><Link href={item.href} onClick={() => setOpen(false)}>{item.label}</Link>{item.children && <button onClick={() => setExpanded(expanded === item.label ? null : item.label)} aria-label={`Toggle ${item.label} menu`} aria-expanded={expanded === item.label}><FaAngleDown /></button>}</div>{item.children && expanded === item.label && <ul>{item.children.map((child) => <li key={child.href}><Link href={child.href} onClick={() => setOpen(false)}>{child.label}</Link></li>)}</ul>}</li>)}</ul><div className="v2-mobile-actions"><Link href="/services/virtual-staging/" onClick={() => setOpen(false)}>Start Staging</Link><Link href="/book-a-demo/" onClick={() => setOpen(false)}>Book a Demo</Link></div></nav>}
+      {open && <nav className="v2-mobile-nav" aria-label="Mobile navigation"><ul>{mainNav.map((item) => <li key={item.label}><div><Link href={item.href} onClick={() => setOpen(false)}>{item.label}</Link>{item.children && <button onClick={() => setExpanded(expanded === item.label ? null : item.label)} aria-label={`Toggle ${item.label} menu`} aria-expanded={expanded === item.label}><FaAngleDown /></button>}</div>{item.children && expanded === item.label && <ul>{item.children.map((child) => <li key={child.href}><Link href={child.href} onClick={() => setOpen(false)}>{child.label}</Link></li>)}</ul>}</li>)}</ul><div className="v2-mobile-actions"><Link href="/virtual-staging/" onClick={() => setOpen(false)}>Start Staging</Link><Link href="/book-a-demo/" onClick={() => setOpen(false)}>Book a Demo</Link></div></nav>}
     </header>
   );
 }
