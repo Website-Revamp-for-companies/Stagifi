@@ -1,0 +1,8448 @@
+[
+ {
+  "vp": "mobile",
+  "route": "/",
+  "status": 200,
+  "loadMs": 855,
+  "requests": 60,
+  "kb": 5556,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 21
+   },
+   "Stylesheet": {
+    "n": 7,
+    "kb": 66
+   },
+   "Font": {
+    "n": 5,
+    "kb": 145
+   },
+   "Image": {
+    "n": 26,
+    "kb": 1225
+   },
+   "Script": {
+    "n": 16,
+    "kb": 172
+   },
+   "Media": {
+    "n": 1,
+    "kb": 3915
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 3,
+    "kb": 10
+   }
+  },
+  "big": [
+   {
+    "url": "/hero/chicago-aerial.webm",
+    "type": "Media",
+    "kb": 3915
+   },
+   {
+    "url": "/images/site/about3.webp",
+    "type": "Image",
+    "kb": 296
+   }
+  ],
+  "media": [
+   {
+    "url": "/hero/chicago-aerial.webm",
+    "status": 206,
+    "mime": "video/webm",
+    "kb": 3915
+   }
+  ],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 668,
+  "lcpEl": "<video autoplay=\"\" muted=\"\" loop=\"\" playsinline=\"\" preload=\"metadata\" poster=\"/hero/chicago-aerial-poster.jpg\" disablepictureinpicture=\"\"><source src=\"/hero/chi",
+  "cls": 0,
+  "videos": [
+   {
+    "src": "http://localhost:3100/hero/chicago-aerial.webm",
+    "paused": false,
+    "readyState": 4,
+    "networkState": 1,
+    "error": null,
+    "preload": "metadata",
+    "autoplay": true,
+    "muted": true,
+    "mutedAttr": true
+   }
+  ],
+  "imgs": 88,
+  "dom": 1358
+ },
+ {
+  "vp": "mobile",
+  "route": "/360-virtual-staging/",
+  "status": 200,
+  "loadMs": 344,
+  "requests": 48,
+  "kb": 821,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 19
+   },
+   "Font": {
+    "n": 9,
+    "kb": 220
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Image": {
+    "n": 10,
+    "kb": 326
+   },
+   "Script": {
+    "n": 17,
+    "kb": 177
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 2,
+    "kb": 11
+   }
+  },
+  "big": [],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 384,
+  "lcpEl": "<img src=\"/stagifi-logo-animated.webp\" alt=\"\" width=\"160\" height=\"75\">",
+  "cls": 0,
+  "videos": [],
+  "imgs": 50,
+  "dom": 816
+ },
+ {
+  "vp": "mobile",
+  "route": "/3d-architectural-visualization/",
+  "status": 200,
+  "loadMs": 913,
+  "requests": 88,
+  "kb": 3090,
+  "byType": {
+   "Document": {
+    "n": 2,
+    "kb": 15
+   },
+   "Font": {
+    "n": 11,
+    "kb": 280
+   },
+   "Stylesheet": {
+    "n": 9,
+    "kb": 67
+   },
+   "Image": {
+    "n": 30,
+    "kb": 768
+   },
+   "Script": {
+    "n": 20,
+    "kb": 1255
+   },
+   "Other": {
+    "n": 2,
+    "kb": 7
+   },
+   "Fetch": {
+    "n": 2,
+    "kb": 8
+   },
+   "XHR": {
+    "n": 12,
+    "kb": 690
+   }
+  },
+  "big": [
+   {
+    "url": "/virtual-tour/3882-s-martin-luther-king-drive/lib/tdvplayer.js?v=1737814174283",
+    "type": "Script",
+    "kb": 989
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 384,
+  "lcpEl": "<img src=\"/stagifi-logo-animated.webp\" alt=\"\" width=\"160\" height=\"75\">",
+  "cls": 0,
+  "videos": [],
+  "imgs": 51,
+  "dom": 760
+ },
+ {
+  "vp": "mobile",
+  "route": "/about/",
+  "status": 200,
+  "loadMs": 326,
+  "requests": 37,
+  "kb": 1390,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 11
+   },
+   "Stylesheet": {
+    "n": 7,
+    "kb": 66
+   },
+   "Font": {
+    "n": 5,
+    "kb": 145
+   },
+   "Image": {
+    "n": 6,
+    "kb": 991
+   },
+   "Script": {
+    "n": 15,
+    "kb": 169
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 2,
+    "kb": 7
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/about1.webp",
+    "type": "Image",
+    "kb": 317
+   },
+   {
+    "url": "/images/site/about3.webp",
+    "type": "Image",
+    "kb": 296
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 460,
+  "lcpEl": "<img src=\"/stagifi-logo-animated.webp\" alt=\"\" width=\"160\" height=\"75\">",
+  "cls": 0,
+  "videos": [],
+  "imgs": 37,
+  "dom": 659
+ },
+ {
+  "vp": "mobile",
+  "route": "/about-us/",
+  "status": 200,
+  "loadMs": 325,
+  "requests": 37,
+  "kb": 1390,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 11
+   },
+   "Stylesheet": {
+    "n": 7,
+    "kb": 66
+   },
+   "Font": {
+    "n": 5,
+    "kb": 145
+   },
+   "Image": {
+    "n": 6,
+    "kb": 991
+   },
+   "Script": {
+    "n": 15,
+    "kb": 169
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 2,
+    "kb": 7
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/about1.webp",
+    "type": "Image",
+    "kb": 317
+   },
+   {
+    "url": "/images/site/about3.webp",
+    "type": "Image",
+    "kb": 296
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 472,
+  "lcpEl": "<img src=\"/stagifi-logo-animated.webp\" alt=\"\" width=\"160\" height=\"75\">",
+  "cls": 0,
+  "videos": [],
+  "imgs": 37,
+  "dom": 657
+ },
+ {
+  "vp": "mobile",
+  "route": "/contact-us/",
+  "status": 200,
+  "loadMs": 459,
+  "requests": 34,
+  "kb": 1053,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 12
+   },
+   "Font": {
+    "n": 4,
+    "kb": 123
+   },
+   "Image": {
+    "n": 5,
+    "kb": 674
+   },
+   "Stylesheet": {
+    "n": 7,
+    "kb": 66
+   },
+   "Script": {
+    "n": 15,
+    "kb": 169
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 1,
+    "kb": 7
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/about3.webp",
+    "type": "Image",
+    "kb": 296
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 544,
+  "lcpEl": "<p class=\"x-lead\">Tell us about your business, your next property listing or the technology you want to build.</p>",
+  "cls": 0,
+  "videos": [],
+  "imgs": 36,
+  "dom": 640
+ },
+ {
+  "vp": "mobile",
+  "route": "/custom-software-development/",
+  "status": 200,
+  "loadMs": 296,
+  "requests": 42,
+  "kb": 644,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 12
+   },
+   "Image": {
+    "n": 5,
+    "kb": 163
+   },
+   "Font": {
+    "n": 9,
+    "kb": 220
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Script": {
+    "n": 16,
+    "kb": 173
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 2,
+    "kb": 8
+   }
+  },
+  "big": [],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 320,
+  "lcpEl": "<img src=\"/stagifi-logo-animated.webp\" alt=\"\" width=\"160\" height=\"75\">",
+  "cls": 0.0002,
+  "videos": [],
+  "imgs": 43,
+  "dom": 688
+ },
+ {
+  "vp": "mobile",
+  "route": "/decluttering/",
+  "status": 200,
+  "loadMs": 511,
+  "requests": 70,
+  "kb": 1702,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 20
+   },
+   "Font": {
+    "n": 9,
+    "kb": 220
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Image": {
+    "n": 31,
+    "kb": 1204
+   },
+   "Script": {
+    "n": 17,
+    "kb": 178
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 3,
+    "kb": 11
+   }
+  },
+  "big": [],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 408,
+  "lcpEl": "<img src=\"/images/services/decluttering/decluttering-hero-before.webp\" alt=\"\" class=\"relative h-full w-full object-cover transition-opacity duration-500 opacity",
+  "cls": 0,
+  "videos": [],
+  "imgs": 63,
+  "dom": 1028
+ },
+ {
+  "vp": "mobile",
+  "route": "/digital-marketing/",
+  "status": 200,
+  "loadMs": 312,
+  "requests": 41,
+  "kb": 609,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 12
+   },
+   "Image": {
+    "n": 4,
+    "kb": 127
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Font": {
+    "n": 9,
+    "kb": 220
+   },
+   "Script": {
+    "n": 16,
+    "kb": 173
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 2,
+    "kb": 8
+   }
+  },
+  "big": [],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 360,
+  "lcpEl": "<img src=\"/stagifi-logo-animated.webp\" alt=\"\" width=\"160\" height=\"75\">",
+  "cls": 0,
+  "videos": [],
+  "imgs": 43,
+  "dom": 689
+ },
+ {
+  "vp": "mobile",
+  "route": "/favicon.ico/",
+  "status": 200,
+  "loadMs": 52,
+  "requests": 1,
+  "kb": 26,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 26
+   }
+  },
+  "big": [],
+  "media": [],
+  "failed": [],
+  "errors": [],
+  "lcp": 64,
+  "lcpEl": "<img style=\"display: block;-webkit-user-select: none;max-width: 100%;margin: auto;background-color: hsl(0, 0%, 90%);\" src=\"http://localhost:3100/favicon.ico\">",
+  "cls": 0,
+  "videos": [],
+  "imgs": 1,
+  "dom": 6
+ },
+ {
+  "vp": "mobile",
+  "route": "/graphic-design/",
+  "status": 200,
+  "loadMs": 437,
+  "requests": 44,
+  "kb": 631,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 12
+   },
+   "Font": {
+    "n": 9,
+    "kb": 220
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Image": {
+    "n": 7,
+    "kb": 150
+   },
+   "Script": {
+    "n": 16,
+    "kb": 173
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 2,
+    "kb": 7
+   }
+  },
+  "big": [],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 452,
+  "lcpEl": "<img src=\"/stagifi-logo-animated.webp\" alt=\"\" width=\"160\" height=\"75\">",
+  "cls": 0,
+  "videos": [],
+  "imgs": 43,
+  "dom": 687
+ },
+ {
+  "vp": "mobile",
+  "route": "/help_support/",
+  "status": 200,
+  "loadMs": 323,
+  "requests": 34,
+  "kb": 499,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 10
+   },
+   "Stylesheet": {
+    "n": 7,
+    "kb": 66
+   },
+   "Font": {
+    "n": 5,
+    "kb": 145
+   },
+   "Image": {
+    "n": 3,
+    "kb": 97
+   },
+   "Script": {
+    "n": 15,
+    "kb": 171
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 2,
+    "kb": 8
+   }
+  },
+  "big": [],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 344,
+  "lcpEl": "<h1>Here to help you <em>move forward.</em></h1>",
+  "cls": 0,
+  "videos": [],
+  "imgs": 34,
+  "dom": 649
+ },
+ {
+  "vp": "mobile",
+  "route": "/idx/",
+  "status": 200,
+  "loadMs": 280,
+  "requests": 42,
+  "kb": 596,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 13
+   },
+   "Font": {
+    "n": 9,
+    "kb": 220
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Image": {
+    "n": 5,
+    "kb": 113
+   },
+   "Script": {
+    "n": 16,
+    "kb": 173
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 2,
+    "kb": 8
+   }
+  },
+  "big": [],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 396,
+  "lcpEl": "<img src=\"/stagifi-logo-animated.webp\" alt=\"\" width=\"160\" height=\"75\">",
+  "cls": 0,
+  "videos": [],
+  "imgs": 42,
+  "dom": 736
+ },
+ {
+  "vp": "mobile",
+  "route": "/interactive-vr-simulations/",
+  "status": 200,
+  "loadMs": 327,
+  "requests": 36,
+  "kb": 520,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 13
+   },
+   "Font": {
+    "n": 6,
+    "kb": 167
+   },
+   "Stylesheet": {
+    "n": 7,
+    "kb": 66
+   },
+   "Image": {
+    "n": 3,
+    "kb": 97
+   },
+   "Script": {
+    "n": 15,
+    "kb": 169
+   },
+   "Media": {
+    "n": 1,
+    "kb": 0
+   },
+   "Fetch": {
+    "n": 2,
+    "kb": 7
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   }
+  },
+  "big": [],
+  "media": [
+   {
+    "url": "/videos/Pharma_Demo_Stagifi_2_c3enmu.mp4",
+    "status": 206,
+    "mime": "video/mp4",
+    "kb": 0
+   }
+  ],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 292,
+  "lcpEl": "<img src=\"/stagifi-logo-animated.webp\" alt=\"\" width=\"160\" height=\"75\">",
+  "cls": 0,
+  "videos": [
+   {
+    "src": "http://localhost:3100/videos/Pharma_Demo_Stagifi_2_c3enmu.mp4",
+    "paused": true,
+    "readyState": 4,
+    "networkState": 1,
+    "error": null,
+    "preload": "metadata",
+    "autoplay": false,
+    "muted": false,
+    "mutedAttr": false
+   }
+  ],
+  "imgs": 34,
+  "dom": 686
+ },
+ {
+  "vp": "mobile",
+  "route": "/place-an-order/",
+  "status": 200,
+  "loadMs": 419,
+  "requests": 52,
+  "kb": 5345,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 12
+   },
+   "Image": {
+    "n": 17,
+    "kb": 951
+   },
+   "Font": {
+    "n": 9,
+    "kb": 220
+   },
+   "Stylesheet": {
+    "n": 7,
+    "kb": 66
+   },
+   "Script": {
+    "n": 15,
+    "kb": 172
+   },
+   "Media": {
+    "n": 1,
+    "kb": 3915
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 1,
+    "kb": 7
+   }
+  },
+  "big": [
+   {
+    "url": "/hero/chicago-aerial.webm",
+    "type": "Media",
+    "kb": 3915
+   },
+   {
+    "url": "/images/interests/VR-hero-1.webp",
+    "type": "Image",
+    "kb": 189
+   }
+  ],
+  "media": [
+   {
+    "url": "/hero/chicago-aerial.webm",
+    "status": 206,
+    "mime": "video/webm",
+    "kb": 3915
+   }
+  ],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 284,
+  "lcpEl": "<video autoplay=\"\" muted=\"\" loop=\"\" playsinline=\"\" preload=\"metadata\" poster=\"/hero/chicago-aerial-poster.jpg\" disablepictureinpicture=\"\"><source src=\"/hero/chi",
+  "cls": 0,
+  "videos": [
+   {
+    "src": "http://localhost:3100/hero/chicago-aerial.webm",
+    "paused": false,
+    "readyState": 4,
+    "networkState": 1,
+    "error": null,
+    "preload": "metadata",
+    "autoplay": true,
+    "muted": true,
+    "mutedAttr": true
+   }
+  ],
+  "imgs": 64,
+  "dom": 787
+ },
+ {
+  "vp": "mobile",
+  "route": "/privacy-policy/",
+  "status": 200,
+  "loadMs": 301,
+  "requests": 34,
+  "kb": 497,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 11
+   },
+   "Stylesheet": {
+    "n": 7,
+    "kb": 66
+   },
+   "Font": {
+    "n": 5,
+    "kb": 145
+   },
+   "Image": {
+    "n": 3,
+    "kb": 97
+   },
+   "Script": {
+    "n": 15,
+    "kb": 169
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 2,
+    "kb": 8
+   }
+  },
+  "big": [],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 252,
+  "lcpEl": "<p>At Stagifi.com, we value your privacy and are committed to protecting your personal information. This Privacy Policy explains how we collect, use and safegua",
+  "cls": 0,
+  "videos": [],
+  "imgs": 34,
+  "dom": 627
+ },
+ {
+  "vp": "mobile",
+  "route": "/products/",
+  "status": 200,
+  "loadMs": 370,
+  "requests": 38,
+  "kb": 778,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 12
+   },
+   "Stylesheet": {
+    "n": 7,
+    "kb": 66
+   },
+   "Image": {
+    "n": 7,
+    "kb": 376
+   },
+   "Font": {
+    "n": 5,
+    "kb": 145
+   },
+   "Script": {
+    "n": 15,
+    "kb": 170
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 2,
+    "kb": 8
+   }
+  },
+  "big": [
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 336,
+  "lcpEl": "<p class=\"lux-lead lux-a\">Explore intelligent platforms that help real estate professionals uncover opportunities, manage daily operations and make better-infor",
+  "cls": 0,
+  "videos": [],
+  "imgs": 45,
+  "dom": 772
+ },
+ {
+  "vp": "mobile",
+  "route": "/products/agent-hub/",
+  "status": 200,
+  "loadMs": 293,
+  "requests": 36,
+  "kb": 2220,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 14
+   },
+   "Stylesheet": {
+    "n": 7,
+    "kb": 66
+   },
+   "Font": {
+    "n": 5,
+    "kb": 145
+   },
+   "Image": {
+    "n": 4,
+    "kb": 1812
+   },
+   "Script": {
+    "n": 16,
+    "kb": 174
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 2,
+    "kb": 8
+   }
+  },
+  "big": [
+   {
+    "url": "/product-graphics/agent-hub.png",
+    "type": "Image",
+    "kb": 1715
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 248,
+  "lcpEl": "<h1>All your real estate work. One simple Agent Hub.</h1>",
+  "cls": 0,
+  "videos": [],
+  "imgs": 36,
+  "dom": 696
+ },
+ {
+  "vp": "mobile",
+  "route": "/products/listingiq/",
+  "status": 200,
+  "loadMs": 305,
+  "requests": 36,
+  "kb": 677,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 14
+   },
+   "Image": {
+    "n": 4,
+    "kb": 269
+   },
+   "Stylesheet": {
+    "n": 7,
+    "kb": 66
+   },
+   "Font": {
+    "n": 5,
+    "kb": 145
+   },
+   "Script": {
+    "n": 16,
+    "kb": 174
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 2,
+    "kb": 8
+   }
+  },
+  "big": [
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 232,
+  "lcpEl": "<img alt=\"ListingIQ: Not just leads. Leads that are ready to close.\" width=\"1760\" height=\"920\" decoding=\"async\" data-nimg=\"1\" style=\"color:transparent\" src=\"/li",
+  "cls": 0,
+  "videos": [],
+  "imgs": 38,
+  "dom": 700
+ },
+ {
+  "vp": "mobile",
+  "route": "/resources/",
+  "status": 200,
+  "loadMs": 333,
+  "requests": 43,
+  "kb": 1203,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 12
+   },
+   "Stylesheet": {
+    "n": 7,
+    "kb": 66
+   },
+   "Font": {
+    "n": 5,
+    "kb": 145
+   },
+   "Image": {
+    "n": 9,
+    "kb": 793
+   },
+   "Script": {
+    "n": 17,
+    "kb": 175
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 3,
+    "kb": 10
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 308,
+  "lcpEl": "<p class=\"lux-lead lux-a\">Practical guidance for property marketing, intelligent workflows and the technology shaping the real estate business.</p>",
+  "cls": 0,
+  "videos": [],
+  "imgs": 45,
+  "dom": 755
+ },
+ {
+  "vp": "mobile",
+  "route": "/resources/ai-or-custom-staging/",
+  "status": 200,
+  "loadMs": 330,
+  "requests": 49,
+  "kb": 1399,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 12
+   },
+   "Font": {
+    "n": 5,
+    "kb": 145
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Image": {
+    "n": 10,
+    "kb": 966
+   },
+   "Script": {
+    "n": 20,
+    "kb": 186
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 4,
+    "kb": 21
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 304,
+  "lcpEl": "<p class=\"lux-lead lux-a\">Practical guidance for property marketing, intelligent workflows and the technology shaping the real estate business.</p>",
+  "cls": 0,
+  "videos": [],
+  "imgs": 45,
+  "dom": 756
+ },
+ {
+  "vp": "mobile",
+  "route": "/resources/connected-daily-workflow/",
+  "status": 200,
+  "loadMs": 373,
+  "requests": 56,
+  "kb": 1421,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 12
+   },
+   "Font": {
+    "n": 5,
+    "kb": 145
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Image": {
+    "n": 10,
+    "kb": 966
+   },
+   "Script": {
+    "n": 24,
+    "kb": 194
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 7,
+    "kb": 35
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 340,
+  "lcpEl": "<p class=\"lux-lead lux-a\">Practical guidance for property marketing, intelligent workflows and the technology shaping the real estate business.</p>",
+  "cls": 0,
+  "videos": [],
+  "imgs": 45,
+  "dom": 754
+ },
+ {
+  "vp": "mobile",
+  "route": "/resources/dormant-leads/",
+  "status": 200,
+  "loadMs": 338,
+  "requests": 55,
+  "kb": 1414,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 12
+   },
+   "Font": {
+    "n": 5,
+    "kb": 145
+   },
+   "Image": {
+    "n": 10,
+    "kb": 966
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Script": {
+    "n": 24,
+    "kb": 194
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 6,
+    "kb": 28
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 312,
+  "lcpEl": "<p class=\"lux-lead lux-a\">Practical guidance for property marketing, intelligent workflows and the technology shaping the real estate business.</p>",
+  "cls": 0,
+  "videos": [],
+  "imgs": 45,
+  "dom": 756
+ },
+ {
+  "vp": "mobile",
+  "route": "/resources/people-in-control-of-ai/",
+  "status": 200,
+  "loadMs": 380,
+  "requests": 57,
+  "kb": 1427,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 12
+   },
+   "Font": {
+    "n": 5,
+    "kb": 145
+   },
+   "Image": {
+    "n": 10,
+    "kb": 966
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Script": {
+    "n": 24,
+    "kb": 194
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 8,
+    "kb": 40
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 344,
+  "lcpEl": "<p class=\"lux-lead lux-a\">Practical guidance for property marketing, intelligent workflows and the technology shaping the real estate business.</p>",
+  "cls": 0,
+  "videos": [],
+  "imgs": 45,
+  "dom": 756
+ },
+ {
+  "vp": "mobile",
+  "route": "/resources/prepare-photos-for-staging/",
+  "status": 200,
+  "loadMs": 347,
+  "requests": 53,
+  "kb": 1409,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 12
+   },
+   "Font": {
+    "n": 5,
+    "kb": 145
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Image": {
+    "n": 10,
+    "kb": 966
+   },
+   "Script": {
+    "n": 23,
+    "kb": 193
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 5,
+    "kb": 25
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 312,
+  "lcpEl": "<p class=\"lux-lead lux-a\">Practical guidance for property marketing, intelligent workflows and the technology shaping the real estate business.</p>",
+  "cls": 0,
+  "videos": [],
+  "imgs": 45,
+  "dom": 756
+ },
+ {
+  "vp": "mobile",
+  "route": "/resources/product-demonstrations/",
+  "status": 200,
+  "loadMs": 340,
+  "requests": 59,
+  "kb": 1435,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 12
+   },
+   "Image": {
+    "n": 10,
+    "kb": 966
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Font": {
+    "n": 5,
+    "kb": 145
+   },
+   "Script": {
+    "n": 25,
+    "kb": 197
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 9,
+    "kb": 46
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 328,
+  "lcpEl": "<p class=\"lux-lead lux-a\">Practical guidance for property marketing, intelligent workflows and the technology shaping the real estate business.</p>",
+  "cls": 0,
+  "videos": [],
+  "imgs": 45,
+  "dom": 755
+ },
+ {
+  "vp": "mobile",
+  "route": "/services/",
+  "status": 200,
+  "loadMs": 416,
+  "requests": 48,
+  "kb": 4460,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 14
+   },
+   "Font": {
+    "n": 5,
+    "kb": 145
+   },
+   "Image": {
+    "n": 16,
+    "kb": 4054
+   },
+   "Stylesheet": {
+    "n": 7,
+    "kb": 66
+   },
+   "Script": {
+    "n": 16,
+    "kb": 172
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 2,
+    "kb": 7
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 372,
+  "lcpEl": "<p class=\"lux-lead lux-a\">From property visuals to custom real estate software, we combine digital expertise and creative precision to deliver work shaped aroun",
+  "cls": 0,
+  "videos": [],
+  "imgs": 53,
+  "dom": 850
+ },
+ {
+  "vp": "mobile",
+  "route": "/solutions/",
+  "status": 200,
+  "loadMs": 349,
+  "requests": 40,
+  "kb": 1041,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 12
+   },
+   "Font": {
+    "n": 5,
+    "kb": 145
+   },
+   "Image": {
+    "n": 8,
+    "kb": 638
+   },
+   "Stylesheet": {
+    "n": 7,
+    "kb": 66
+   },
+   "Script": {
+    "n": 15,
+    "kb": 170
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 3,
+    "kb": 8
+   }
+  },
+  "big": [
+   {
+    "url": "/listingiq-banners/listingiq-3.webp",
+    "type": "Image",
+    "kb": 267
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 324,
+  "lcpEl": "<span>Solve real estate challenges</span>",
+  "cls": 0,
+  "videos": [],
+  "imgs": 44,
+  "dom": 737
+ },
+ {
+  "vp": "mobile",
+  "route": "/solutions/ai-automation/",
+  "status": 200,
+  "loadMs": 292,
+  "requests": 36,
+  "kb": 2307,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 12
+   },
+   "Font": {
+    "n": 5,
+    "kb": 145
+   },
+   "Stylesheet": {
+    "n": 7,
+    "kb": 66
+   },
+   "Image": {
+    "n": 4,
+    "kb": 1901
+   },
+   "Script": {
+    "n": 16,
+    "kb": 174
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 2,
+    "kb": 8
+   }
+  },
+  "big": [
+   {
+    "url": "/solution-graphics/ai-automation.png",
+    "type": "Image",
+    "kb": 1804
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 256,
+  "lcpEl": "<img alt=\"Human-reviewed real estate automation workflow from lead intake through reporting\" width=\"1536\" height=\"1024\" decoding=\"async\" data-nimg=\"1\" style=\"co",
+  "cls": 0,
+  "videos": [],
+  "imgs": 35,
+  "dom": 657
+ },
+ {
+  "vp": "mobile",
+  "route": "/solutions/brokerage-operations/",
+  "status": 200,
+  "loadMs": 305,
+  "requests": 36,
+  "kb": 2400,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 12
+   },
+   "Stylesheet": {
+    "n": 7,
+    "kb": 66
+   },
+   "Font": {
+    "n": 5,
+    "kb": 145
+   },
+   "Image": {
+    "n": 4,
+    "kb": 1994
+   },
+   "Script": {
+    "n": 16,
+    "kb": 174
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 2,
+    "kb": 8
+   }
+  },
+  "big": [
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 292,
+  "lcpEl": "<img alt=\"Conceptual brokerage operations workspace in a modern real estate office\" width=\"1536\" height=\"1024\" decoding=\"async\" data-nimg=\"1\" style=\"color:trans",
+  "cls": 0,
+  "videos": [],
+  "imgs": 35,
+  "dom": 656
+ },
+ {
+  "vp": "mobile",
+  "route": "/solutions/immersive-experiences/",
+  "status": 200,
+  "loadMs": 400,
+  "requests": 36,
+  "kb": 3062,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 12
+   },
+   "Font": {
+    "n": 5,
+    "kb": 145
+   },
+   "Image": {
+    "n": 4,
+    "kb": 2656
+   },
+   "Stylesheet": {
+    "n": 7,
+    "kb": 66
+   },
+   "Script": {
+    "n": 16,
+    "kb": 174
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 2,
+    "kb": 8
+   }
+  },
+  "big": [
+   {
+    "url": "/solution-graphics/immersive-experiences.png",
+    "type": "Image",
+    "kb": 2559
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 384,
+  "lcpEl": "<img alt=\"Architectural visualization with an interactive spatial walkthrough path\" width=\"1536\" height=\"1024\" decoding=\"async\" data-nimg=\"1\" style=\"color:trans",
+  "cls": 0,
+  "videos": [],
+  "imgs": 35,
+  "dom": 655
+ },
+ {
+  "vp": "mobile",
+  "route": "/solutions/lead-generation/",
+  "status": 200,
+  "loadMs": 396,
+  "requests": 39,
+  "kb": 7357,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 14
+   },
+   "Stylesheet": {
+    "n": 7,
+    "kb": 66
+   },
+   "Image": {
+    "n": 7,
+    "kb": 6969
+   },
+   "Font": {
+    "n": 4,
+    "kb": 123
+   },
+   "Script": {
+    "n": 17,
+    "kb": 176
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 2,
+    "kb": 8
+   }
+  },
+  "big": [
+   {
+    "url": "/listingiq-hero-home.png",
+    "type": "Image",
+    "kb": 2693
+   },
+   {
+    "url": "/listingiq-screens/lead-map-private.png",
+    "type": "Image",
+    "kb": 1557
+   },
+   {
+    "url": "/listingiq-screens/overview-private.png",
+    "type": "Image",
+    "kb": 1482
+   },
+   {
+    "url": "/listingiq-screens/lead-pool-private.png",
+    "type": "Image",
+    "kb": 1140
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 320,
+  "lcpEl": "<img alt=\"White luxury suburban home\" decoding=\"async\" data-nimg=\"fill\" class=\"liq-hero-photo\" style=\"position:absolute;height:100%;width:100%;left:0;top:0;righ",
+  "cls": 0,
+  "videos": [],
+  "imgs": 42,
+  "dom": 648
+ },
+ {
+  "vp": "mobile",
+  "route": "/solutions/property-marketing/",
+  "status": 200,
+  "loadMs": 295,
+  "requests": 37,
+  "kb": 2672,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 12
+   },
+   "Stylesheet": {
+    "n": 7,
+    "kb": 66
+   },
+   "Image": {
+    "n": 4,
+    "kb": 2258
+   },
+   "Font": {
+    "n": 5,
+    "kb": 145
+   },
+   "Script": {
+    "n": 17,
+    "kb": 178
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 2,
+    "kb": 11
+   }
+  },
+  "big": [
+   {
+    "url": "/solution-graphics/property-marketing.png",
+    "type": "Image",
+    "kb": 2161
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 284,
+  "lcpEl": "<img alt=\"Premium property marketing presentation with staged interior, floor plan, video and immersive tour\" width=\"1536\" height=\"1024\" decoding=\"async\" data-n",
+  "cls": 0,
+  "videos": [],
+  "imgs": 35,
+  "dom": 659
+ },
+ {
+  "vp": "mobile",
+  "route": "/terms-conditions/",
+  "status": 200,
+  "loadMs": 258,
+  "requests": 34,
+  "kb": 497,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 11
+   },
+   "Image": {
+    "n": 3,
+    "kb": 97
+   },
+   "Font": {
+    "n": 5,
+    "kb": 145
+   },
+   "Stylesheet": {
+    "n": 7,
+    "kb": 66
+   },
+   "Script": {
+    "n": 15,
+    "kb": 169
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 2,
+    "kb": 8
+   }
+  },
+  "big": [],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 208,
+  "lcpEl": "<p>Welcome to Stagifi.com. By using our website, products or services, you agree to these Terms and Conditions. If you do not agree, you should stop using the w",
+  "cls": 0,
+  "videos": [],
+  "imgs": 34,
+  "dom": 613
+ },
+ {
+  "vp": "mobile",
+  "route": "/video-editing/",
+  "status": 200,
+  "loadMs": 261,
+  "requests": 44,
+  "kb": 634,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 12
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Font": {
+    "n": 9,
+    "kb": 220
+   },
+   "Image": {
+    "n": 7,
+    "kb": 154
+   },
+   "Script": {
+    "n": 16,
+    "kb": 173
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 2,
+    "kb": 7
+   }
+  },
+  "big": [],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 300,
+  "lcpEl": "<img src=\"/stagifi-logo-animated.webp\" alt=\"\" width=\"160\" height=\"75\">",
+  "cls": 0.0002,
+  "videos": [],
+  "imgs": 43,
+  "dom": 685
+ },
+ {
+  "vp": "mobile",
+  "route": "/virtual-renovation/",
+  "status": 200,
+  "loadMs": 301,
+  "requests": 62,
+  "kb": 2066,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 20
+   },
+   "Font": {
+    "n": 9,
+    "kb": 220
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Image": {
+    "n": 23,
+    "kb": 1569
+   },
+   "Script": {
+    "n": 17,
+    "kb": 178
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 3,
+    "kb": 11
+   }
+  },
+  "big": [
+   {
+    "url": "/images/services/virtual-renovation/download-4.png",
+    "type": "Image",
+    "kb": 374
+   },
+   {
+    "url": "/images/services/virtual-renovation/download-6.png",
+    "type": "Image",
+    "kb": 353
+   },
+   {
+    "url": "/images/services/virtual-renovation/vr-hero-before-1.webp",
+    "type": "Image",
+    "kb": 195
+   },
+   {
+    "url": "/images/services/virtual-renovation/VR-hero-1.webp",
+    "type": "Image",
+    "kb": 189
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 260,
+  "lcpEl": "<img src=\"/images/services/virtual-renovation/vr-hero-before-1.webp\" alt=\"\" class=\"relative h-full w-full object-cover transition-opacity duration-500 opacity-1",
+  "cls": 0,
+  "videos": [],
+  "imgs": 58,
+  "dom": 973
+ },
+ {
+  "vp": "mobile",
+  "route": "/virtual-staging/",
+  "status": 200,
+  "loadMs": 312,
+  "requests": 70,
+  "kb": 1298,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 20
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Font": {
+    "n": 9,
+    "kb": 220
+   },
+   "Image": {
+    "n": 31,
+    "kb": 801
+   },
+   "Script": {
+    "n": 17,
+    "kb": 178
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 3,
+    "kb": 12
+   }
+  },
+  "big": [],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 276,
+  "lcpEl": "<img src=\"/images/services/virtual-staging/VS-hero.webp\" alt=\"\" class=\"relative h-full w-full object-cover transition-opacity duration-500 opacity-100\">",
+  "cls": 0,
+  "videos": [],
+  "imgs": 63,
+  "dom": 1029
+ },
+ {
+  "vp": "mobile",
+  "route": "/virtual-staging-case-study-fairfield-chicago/",
+  "status": 200,
+  "loadMs": 284,
+  "requests": 47,
+  "kb": 825,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 10
+   },
+   "Image": {
+    "n": 4,
+    "kb": 380
+   },
+   "Font": {
+    "n": 5,
+    "kb": 145
+   },
+   "Stylesheet": {
+    "n": 7,
+    "kb": 66
+   },
+   "Script": {
+    "n": 22,
+    "kb": 189
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 7,
+    "kb": 34
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 384,
+  "lcpEl": "<img src=\"/stagifi-logo-animated.webp\" alt=\"\" width=\"160\" height=\"75\">",
+  "cls": 0,
+  "videos": [],
+  "imgs": 35,
+  "dom": 631
+ },
+ {
+  "vp": "mobile",
+  "route": "/virtual-staging-decluttering/",
+  "status": 200,
+  "loadMs": 288,
+  "requests": 48,
+  "kb": 719,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 18
+   },
+   "Font": {
+    "n": 9,
+    "kb": 220
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Image": {
+    "n": 9,
+    "kb": 223
+   },
+   "Script": {
+    "n": 17,
+    "kb": 178
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 3,
+    "kb": 12
+   }
+  },
+  "big": [],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 324,
+  "lcpEl": "<img src=\"/stagifi-logo-animated.webp\" alt=\"\" width=\"160\" height=\"75\">",
+  "cls": 0,
+  "videos": [],
+  "imgs": 44,
+  "dom": 876
+ },
+ {
+  "vp": "mobile",
+  "route": "/work/",
+  "status": 200,
+  "loadMs": 400,
+  "requests": 49,
+  "kb": 4737,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 13
+   },
+   "Image": {
+    "n": 15,
+    "kb": 4324
+   },
+   "Stylesheet": {
+    "n": 7,
+    "kb": 66
+   },
+   "Font": {
+    "n": 5,
+    "kb": 145
+   },
+   "Script": {
+    "n": 17,
+    "kb": 176
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 3,
+    "kb": 11
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 344,
+  "lcpEl": "<p class=\"lux-lead lux-a\">From intelligent software to immersive property visualization, explore how our work translates into real estate experiences.</p>",
+  "cls": 0,
+  "videos": [],
+  "imgs": 48,
+  "dom": 806
+ },
+ {
+  "vp": "mobile",
+  "route": "/work/3d-immersive-portfolio/",
+  "status": 200,
+  "loadMs": 272,
+  "requests": 52,
+  "kb": 8974,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 10
+   },
+   "Image": {
+    "n": 7,
+    "kb": 8522
+   },
+   "Font": {
+    "n": 5,
+    "kb": 145
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Script": {
+    "n": 23,
+    "kb": 193
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 7,
+    "kb": 35
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 364,
+  "lcpEl": "<img src=\"/stagifi-logo-animated.webp\" alt=\"\" width=\"160\" height=\"75\">",
+  "cls": 0,
+  "videos": [
+   {
+    "src": "http://localhost:3100/videos/Pharma_Demo_Stagifi_2_c3enmu.mp4",
+    "paused": true,
+    "readyState": 0,
+    "networkState": 1,
+    "error": null,
+    "preload": "none",
+    "autoplay": false,
+    "muted": false,
+    "mutedAttr": false
+   }
+  ],
+  "imgs": 38,
+  "dom": 616
+ },
+ {
+  "vp": "mobile",
+  "route": "/work/case-studies/",
+  "status": 200,
+  "loadMs": 296,
+  "requests": 48,
+  "kb": 1637,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 11
+   },
+   "Stylesheet": {
+    "n": 7,
+    "kb": 66
+   },
+   "Font": {
+    "n": 5,
+    "kb": 145
+   },
+   "Image": {
+    "n": 7,
+    "kb": 1197
+   },
+   "Script": {
+    "n": 21,
+    "kb": 188
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 6,
+    "kb": 29
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 320,
+  "lcpEl": "<img src=\"/clients/michael-kang.jpg\" alt=\"Michael Kang, Founder &amp; Team Lead, SpaceMatch Inc.\" loading=\"lazy\" width=\"365\" height=\"547\">",
+  "cls": 0,
+  "videos": [],
+  "imgs": 38,
+  "dom": 642
+ },
+ {
+  "vp": "mobile",
+  "route": "/work/fairfield-avenue-chicago/",
+  "status": 200,
+  "loadMs": 268,
+  "requests": 48,
+  "kb": 825,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 10
+   },
+   "Image": {
+    "n": 4,
+    "kb": 380
+   },
+   "Font": {
+    "n": 5,
+    "kb": 145
+   },
+   "Stylesheet": {
+    "n": 7,
+    "kb": 66
+   },
+   "Script": {
+    "n": 23,
+    "kb": 190
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 7,
+    "kb": 34
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 344,
+  "lcpEl": "<img src=\"/stagifi-logo-animated.webp\" alt=\"\" width=\"160\" height=\"75\">",
+  "cls": 0,
+  "videos": [],
+  "imgs": 35,
+  "dom": 630
+ },
+ {
+  "vp": "mobile",
+  "route": "/work/product-demonstrations/",
+  "status": 200,
+  "loadMs": 298,
+  "requests": 47,
+  "kb": 3736,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 13
+   },
+   "Stylesheet": {
+    "n": 7,
+    "kb": 66
+   },
+   "Font": {
+    "n": 5,
+    "kb": 145
+   },
+   "Image": {
+    "n": 5,
+    "kb": 3294
+   },
+   "Script": {
+    "n": 22,
+    "kb": 188
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 6,
+    "kb": 28
+   }
+  },
+  "big": [
+   {
+    "url": "/product-graphics/agent-hub.png",
+    "type": "Image",
+    "kb": 1715
+   },
+   {
+    "url": "/listingiq-screens/overview-private.png",
+    "type": "Image",
+    "kb": 1482
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 252,
+  "lcpEl": "<img alt=\"ListingIQ overview dashboard\" width=\"1760\" height=\"894\" decoding=\"async\" data-nimg=\"1\" style=\"color:transparent\" src=\"/listingiq-screens/overview-priv",
+  "cls": 0,
+  "videos": [],
+  "imgs": 37,
+  "dom": 740
+ },
+ {
+  "vp": "mobile",
+  "route": "/work/spacematch/",
+  "status": 200,
+  "loadMs": 337,
+  "requests": 39,
+  "kb": 543,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 15
+   },
+   "Stylesheet": {
+    "n": 7,
+    "kb": 66
+   },
+   "Font": {
+    "n": 5,
+    "kb": 145
+   },
+   "Image": {
+    "n": 5,
+    "kb": 125
+   },
+   "Script": {
+    "n": 18,
+    "kb": 180
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 2,
+    "kb": 11
+   }
+  },
+  "big": [],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 292,
+  "lcpEl": "<img src=\"/clients/michael-kang.jpg\" alt=\"Michael Kang, founder of SpaceMatch Inc.\" width=\"365\" height=\"547\">",
+  "cls": 0,
+  "videos": [],
+  "imgs": 38,
+  "dom": 952
+ },
+ {
+  "vp": "mobile",
+  "route": "/work/sunnyside-avenue-chicago/",
+  "status": 200,
+  "loadMs": 266,
+  "requests": 48,
+  "kb": 842,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 10
+   },
+   "Font": {
+    "n": 5,
+    "kb": 145
+   },
+   "Stylesheet": {
+    "n": 7,
+    "kb": 66
+   },
+   "Image": {
+    "n": 4,
+    "kb": 396
+   },
+   "Script": {
+    "n": 23,
+    "kb": 190
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 7,
+    "kb": 34
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 372,
+  "lcpEl": "<img src=\"/stagifi-logo-animated.webp\" alt=\"\" width=\"160\" height=\"75\">",
+  "cls": 0,
+  "videos": [],
+  "imgs": 35,
+  "dom": 629
+ },
+ {
+  "vp": "mobile",
+  "route": "/work/trumbull-avenue-chicago/",
+  "status": 200,
+  "loadMs": 274,
+  "requests": 48,
+  "kb": 1041,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 10
+   },
+   "Font": {
+    "n": 5,
+    "kb": 145
+   },
+   "Stylesheet": {
+    "n": 7,
+    "kb": 66
+   },
+   "Image": {
+    "n": 4,
+    "kb": 595
+   },
+   "Script": {
+    "n": 23,
+    "kb": 190
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 7,
+    "kb": 34
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 400,
+  "lcpEl": "<img src=\"/stagifi-logo-animated.webp\" alt=\"\" width=\"160\" height=\"75\">",
+  "cls": 0,
+  "videos": [],
+  "imgs": 35,
+  "dom": 629
+ },
+ {
+  "vp": "mobile",
+  "route": "/work/virtual-staging-portfolio/",
+  "status": 200,
+  "loadMs": 314,
+  "requests": 69,
+  "kb": 1408,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 13
+   },
+   "Font": {
+    "n": 5,
+    "kb": 145
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Image": {
+    "n": 27,
+    "kb": 959
+   },
+   "Script": {
+    "n": 22,
+    "kb": 188
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 5,
+    "kb": 34
+   }
+  },
+  "big": [],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 260,
+  "lcpEl": "<img src=\"/images/portfolio/swipe3After.webp\" alt=\"Open-plan living after virtual staging by Stagifi\" class=\"block h-full w-full object-cover\" draggable=\"false\"",
+  "cls": 0,
+  "videos": [],
+  "imgs": 54,
+  "dom": 926
+ },
+ {
+  "vp": "mobile",
+  "route": "/book-a-demo/",
+  "status": 200,
+  "loadMs": 413,
+  "requests": 49,
+  "kb": 7777,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 14
+   },
+   "Font": {
+    "n": 9,
+    "kb": 220
+   },
+   "Stylesheet": {
+    "n": 7,
+    "kb": 66
+   },
+   "Image": {
+    "n": 14,
+    "kb": 3382
+   },
+   "Media": {
+    "n": 1,
+    "kb": 3915
+   },
+   "Script": {
+    "n": 15,
+    "kb": 171
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 1,
+    "kb": 7
+   }
+  },
+  "big": [
+   {
+    "url": "/hero/chicago-aerial.webm",
+    "type": "Media",
+    "kb": 3915
+   },
+   {
+    "url": "/listingiq-screens/overview-private.png",
+    "type": "Image",
+    "kb": 1482
+   },
+   {
+    "url": "/listingiq-screens/lead-pool-private.png",
+    "type": "Image",
+    "kb": 1140
+   },
+   {
+    "url": "/images/interests/VR-hero-1.webp",
+    "type": "Image",
+    "kb": 189
+   }
+  ],
+  "media": [
+   {
+    "url": "/hero/chicago-aerial.webm",
+    "status": 206,
+    "mime": "video/webm",
+    "kb": 3915
+   }
+  ],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 288,
+  "lcpEl": "<video autoplay=\"\" muted=\"\" loop=\"\" playsinline=\"\" preload=\"metadata\" poster=\"/hero/chicago-aerial-poster.jpg\" disablepictureinpicture=\"\"><source src=\"/hero/chi",
+  "cls": 0,
+  "videos": [
+   {
+    "src": "http://localhost:3100/hero/chicago-aerial.webm",
+    "paused": false,
+    "readyState": 4,
+    "networkState": 1,
+    "error": null,
+    "preload": "metadata",
+    "autoplay": true,
+    "muted": true,
+    "mutedAttr": true
+   }
+  ],
+  "imgs": 55,
+  "dom": 794
+ },
+ {
+  "vp": "mobile",
+  "route": "/contact/",
+  "status": 200,
+  "loadMs": 275,
+  "requests": 34,
+  "kb": 1053,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 12
+   },
+   "Image": {
+    "n": 5,
+    "kb": 674
+   },
+   "Stylesheet": {
+    "n": 7,
+    "kb": 66
+   },
+   "Font": {
+    "n": 4,
+    "kb": 123
+   },
+   "Script": {
+    "n": 15,
+    "kb": 169
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 1,
+    "kb": 7
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/about3.webp",
+    "type": "Image",
+    "kb": 296
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 364,
+  "lcpEl": "<img src=\"/stagifi-logo-animated.webp\" alt=\"\" width=\"160\" height=\"75\">",
+  "cls": 0,
+  "videos": [],
+  "imgs": 36,
+  "dom": 640
+ },
+ {
+  "vp": "desktop",
+  "route": "/",
+  "status": 200,
+  "loadMs": 782,
+  "requests": 149,
+  "kb": 17774,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 21
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Font": {
+    "n": 6,
+    "kb": 167
+   },
+   "Image": {
+    "n": 45,
+    "kb": 13818
+   },
+   "Script": {
+    "n": 47,
+    "kb": 233
+   },
+   "Media": {
+    "n": 1,
+    "kb": 3268
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 199
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/hero/chicago-aerial.webm",
+    "type": "Media",
+    "kb": 3268
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/about3.webp",
+    "type": "Image",
+    "kb": 296
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [
+   {
+    "url": "/hero/chicago-aerial.webm",
+    "status": 206,
+    "mime": "video/webm",
+    "kb": 3268
+   }
+  ],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 696,
+  "lcpEl": "<video autoplay=\"\" muted=\"\" loop=\"\" playsinline=\"\" preload=\"metadata\" poster=\"/hero/chicago-aerial-poster.jpg\" disablepictureinpicture=\"\"><source src=\"/hero/chi",
+  "cls": 0.0003,
+  "videos": [
+   {
+    "src": "http://localhost:3100/hero/chicago-aerial.webm",
+    "paused": false,
+    "readyState": 4,
+    "networkState": 1,
+    "error": null,
+    "preload": "metadata",
+    "autoplay": true,
+    "muted": true,
+    "mutedAttr": true
+   }
+  ],
+  "imgs": 88,
+  "dom": 1359
+ },
+ {
+  "vp": "desktop",
+  "route": "/360-virtual-staging/",
+  "status": 200,
+  "loadMs": 444,
+  "requests": 146,
+  "kb": 14208,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 19
+   },
+   "Font": {
+    "n": 9,
+    "kb": 220
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Image": {
+    "n": 40,
+    "kb": 13469
+   },
+   "Script": {
+    "n": 47,
+    "kb": 233
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 198
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 512,
+  "lcpEl": "<img src=\"/stagifi-logo-animated.webp\" alt=\"\" width=\"160\" height=\"75\">",
+  "cls": 0.0003,
+  "videos": [],
+  "imgs": 50,
+  "dom": 816
+ },
+ {
+  "vp": "desktop",
+  "route": "/3d-architectural-visualization/",
+  "status": 200,
+  "loadMs": 2052,
+  "requests": 210,
+  "kb": 19171,
+  "byType": {
+   "Document": {
+    "n": 2,
+    "kb": 15
+   },
+   "Stylesheet": {
+    "n": 9,
+    "kb": 67
+   },
+   "Font": {
+    "n": 11,
+    "kb": 280
+   },
+   "Image": {
+    "n": 83,
+    "kb": 16595
+   },
+   "Script": {
+    "n": 51,
+    "kb": 1315
+   },
+   "Other": {
+    "n": 2,
+    "kb": 7
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 202
+   },
+   "XHR": {
+    "n": 12,
+    "kb": 690
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/images/services/3d-architectural-visualization/er2.png",
+    "type": "Image",
+    "kb": 1390
+   },
+   {
+    "url": "/virtual-tour/3882-s-martin-luther-king-drive/lib/tdvplayer.js?v=1737814174283",
+    "type": "Script",
+    "kb": 989
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/services/3d-architectural-visualization/ir1_21501adbe.png",
+    "type": "Image",
+    "kb": 398
+   },
+   {
+    "url": "/images/services/3d-architectural-visualization/er3.png",
+    "type": "Image",
+    "kb": 373
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 336,
+  "lcpEl": "<p>Send us your details, what services you need, and when you want it to be completed. We’ll get back to you ASAP.</p>",
+  "cls": 0.0003,
+  "videos": [],
+  "imgs": 51,
+  "dom": 760
+ },
+ {
+  "vp": "desktop",
+  "route": "/about/",
+  "status": 200,
+  "loadMs": 457,
+  "requests": 130,
+  "kb": 14082,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 11
+   },
+   "Font": {
+    "n": 6,
+    "kb": 167
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Image": {
+    "n": 27,
+    "kb": 13400
+   },
+   "Script": {
+    "n": 47,
+    "kb": 233
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 202
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/about1.webp",
+    "type": "Image",
+    "kb": 317
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/about3.webp",
+    "type": "Image",
+    "kb": 296
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 600,
+  "lcpEl": "<img src=\"/stagifi-logo-animated.webp\" alt=\"\" width=\"160\" height=\"75\">",
+  "cls": 0.0003,
+  "videos": [],
+  "imgs": 37,
+  "dom": 659
+ },
+ {
+  "vp": "desktop",
+  "route": "/about-us/",
+  "status": 200,
+  "loadMs": 419,
+  "requests": 130,
+  "kb": 14082,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 11
+   },
+   "Image": {
+    "n": 27,
+    "kb": 13400
+   },
+   "Font": {
+    "n": 6,
+    "kb": 167
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Script": {
+    "n": 47,
+    "kb": 233
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 202
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/about1.webp",
+    "type": "Image",
+    "kb": 317
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/about3.webp",
+    "type": "Image",
+    "kb": 296
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 580,
+  "lcpEl": "<img src=\"/stagifi-logo-animated.webp\" alt=\"\" width=\"160\" height=\"75\">",
+  "cls": 0.0003,
+  "videos": [],
+  "imgs": 37,
+  "dom": 660
+ },
+ {
+  "vp": "desktop",
+  "route": "/contact-us/",
+  "status": 200,
+  "loadMs": 391,
+  "requests": 129,
+  "kb": 13750,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 12
+   },
+   "Image": {
+    "n": 26,
+    "kb": 13084
+   },
+   "Font": {
+    "n": 5,
+    "kb": 145
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Script": {
+    "n": 48,
+    "kb": 235
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 206
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/about3.webp",
+    "type": "Image",
+    "kb": 296
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 560,
+  "lcpEl": "<img src=\"/stagifi-logo-animated.webp\" alt=\"\" width=\"160\" height=\"75\">",
+  "cls": 0.0003,
+  "videos": [],
+  "imgs": 36,
+  "dom": 640
+ },
+ {
+  "vp": "desktop",
+  "route": "/custom-software-development/",
+  "status": 200,
+  "loadMs": 449,
+  "requests": 135,
+  "kb": 14397,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 12
+   },
+   "Font": {
+    "n": 9,
+    "kb": 220
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Image": {
+    "n": 33,
+    "kb": 13670
+   },
+   "Script": {
+    "n": 43,
+    "kb": 225
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 202
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/images/services/service-template/download-4.png",
+    "type": "Image",
+    "kb": 250
+   },
+   {
+    "url": "/images/services/service-template/download-2.png",
+    "type": "Image",
+    "kb": 213
+   },
+   {
+    "url": "/images/services/service-template/download.png",
+    "type": "Image",
+    "kb": 195
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 416,
+  "lcpEl": "<img src=\"/images/services/custom-software-development/soft-dev-info.webp\" alt=\"\" class=\"h-auto w-full rounded-[10px]\">",
+  "cls": 0.001,
+  "videos": [],
+  "imgs": 43,
+  "dom": 690
+ },
+ {
+  "vp": "desktop",
+  "route": "/decluttering/",
+  "status": 200,
+  "loadMs": 443,
+  "requests": 156,
+  "kb": 14629,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 20
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Font": {
+    "n": 9,
+    "kb": 220
+   },
+   "Image": {
+    "n": 53,
+    "kb": 13895
+   },
+   "Script": {
+    "n": 44,
+    "kb": 226
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 200
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 360,
+  "lcpEl": "<img src=\"/images/services/decluttering/decluttering-hero-before.webp\" alt=\"\" class=\"relative h-full w-full object-cover transition-opacity duration-500 opacity",
+  "cls": 0.0004,
+  "videos": [],
+  "imgs": 63,
+  "dom": 1028
+ },
+ {
+  "vp": "desktop",
+  "route": "/digital-marketing/",
+  "status": 200,
+  "loadMs": 376,
+  "requests": 135,
+  "kb": 14369,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 12
+   },
+   "Font": {
+    "n": 9,
+    "kb": 220
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Image": {
+    "n": 33,
+    "kb": 13642
+   },
+   "Script": {
+    "n": 43,
+    "kb": 225
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 202
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/images/services/service-template/download-4.png",
+    "type": "Image",
+    "kb": 250
+   },
+   {
+    "url": "/images/services/service-template/download-2.png",
+    "type": "Image",
+    "kb": 213
+   },
+   {
+    "url": "/images/services/service-template/download.png",
+    "type": "Image",
+    "kb": 195
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 312,
+  "lcpEl": "<img src=\"/images/services/digital-marketing/digital-marketing-second-sec-995x1024.webp\" alt=\"\" class=\"h-auto w-full rounded-[10px]\">",
+  "cls": 0.0023,
+  "videos": [],
+  "imgs": 43,
+  "dom": 689
+ },
+ {
+  "vp": "desktop",
+  "route": "/favicon.ico/",
+  "status": 200,
+  "loadMs": 43,
+  "requests": 1,
+  "kb": 26,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 26
+   }
+  },
+  "big": [],
+  "media": [],
+  "failed": [],
+  "errors": [],
+  "lcp": 48,
+  "lcpEl": "<img style=\"display: block;-webkit-user-select: none;margin: auto;background-color: hsl(0, 0%, 90%);\" src=\"http://localhost:3100/favicon.ico\">",
+  "cls": 0,
+  "videos": [],
+  "imgs": 1,
+  "dom": 6
+ },
+ {
+  "vp": "desktop",
+  "route": "/graphic-design/",
+  "status": 200,
+  "loadMs": 401,
+  "requests": 135,
+  "kb": 14368,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 12
+   },
+   "Font": {
+    "n": 9,
+    "kb": 220
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Image": {
+    "n": 33,
+    "kb": 13641
+   },
+   "Script": {
+    "n": 43,
+    "kb": 225
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 202
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/images/services/graphic-design/download-3.png",
+    "type": "Image",
+    "kb": 249
+   },
+   {
+    "url": "/images/services/graphic-design/download-2.png",
+    "type": "Image",
+    "kb": 213
+   },
+   {
+    "url": "/images/services/graphic-design/download.png",
+    "type": "Image",
+    "kb": 195
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 336,
+  "lcpEl": "<img src=\"/images/services/graphic-design/graphics-page-second-995x1024.webp\" alt=\"\" class=\"h-auto w-full rounded-[10px]\">",
+  "cls": 0.0008,
+  "videos": [],
+  "imgs": 43,
+  "dom": 684
+ },
+ {
+  "vp": "desktop",
+  "route": "/help_support/",
+  "status": 200,
+  "loadMs": 391,
+  "requests": 128,
+  "kb": 13470,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 10
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Font": {
+    "n": 6,
+    "kb": 167
+   },
+   "Image": {
+    "n": 25,
+    "kb": 12788
+   },
+   "Script": {
+    "n": 47,
+    "kb": 233
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 204
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 320,
+  "lcpEl": "<h2>Send a support request.</h2>",
+  "cls": 0.0003,
+  "videos": [],
+  "imgs": 34,
+  "dom": 648
+ },
+ {
+  "vp": "desktop",
+  "route": "/idx/",
+  "status": 200,
+  "loadMs": 369,
+  "requests": 134,
+  "kb": 14338,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 13
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Font": {
+    "n": 9,
+    "kb": 220
+   },
+   "Image": {
+    "n": 32,
+    "kb": 13611
+   },
+   "Script": {
+    "n": 43,
+    "kb": 225
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 200
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/images/services/idx/download-3.png",
+    "type": "Image",
+    "kb": 249
+   },
+   {
+    "url": "/images/services/idx/download-2.png",
+    "type": "Image",
+    "kb": 213
+   },
+   {
+    "url": "/images/services/idx/download.png",
+    "type": "Image",
+    "kb": 195
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 404,
+  "lcpEl": "<img src=\"/stagifi-logo-animated.webp\" alt=\"\" width=\"160\" height=\"75\">",
+  "cls": 0.0009,
+  "videos": [],
+  "imgs": 42,
+  "dom": 735
+ },
+ {
+  "vp": "desktop",
+  "route": "/interactive-vr-simulations/",
+  "status": 200,
+  "loadMs": 424,
+  "requests": 130,
+  "kb": 13491,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 13
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Image": {
+    "n": 25,
+    "kb": 12788
+   },
+   "Font": {
+    "n": 7,
+    "kb": 189
+   },
+   "Script": {
+    "n": 47,
+    "kb": 233
+   },
+   "Media": {
+    "n": 1,
+    "kb": 0
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 200
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [
+   {
+    "url": "/videos/Pharma_Demo_Stagifi_2_c3enmu.mp4",
+    "status": 206,
+    "mime": "video/mp4",
+    "kb": 0
+   }
+  ],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 444,
+  "lcpEl": "<img src=\"/stagifi-logo-animated.webp\" alt=\"\" width=\"160\" height=\"75\">",
+  "cls": 0.0034,
+  "videos": [
+   {
+    "src": "http://localhost:3100/videos/Pharma_Demo_Stagifi_2_c3enmu.mp4",
+    "paused": true,
+    "readyState": 4,
+    "networkState": 1,
+    "error": null,
+    "preload": "metadata",
+    "autoplay": false,
+    "muted": false,
+    "mutedAttr": false
+   }
+  ],
+  "imgs": 34,
+  "dom": 686
+ },
+ {
+  "vp": "desktop",
+  "route": "/place-an-order/",
+  "status": 200,
+  "loadMs": 559,
+  "requests": 146,
+  "kb": 18292,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 12
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Image": {
+    "n": 39,
+    "kb": 13640
+   },
+   "Font": {
+    "n": 9,
+    "kb": 220
+   },
+   "Media": {
+    "n": 1,
+    "kb": 3915
+   },
+   "Script": {
+    "n": 47,
+    "kb": 233
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 203
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/hero/chicago-aerial.webm",
+    "type": "Media",
+    "kb": 3915
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/images/interests/VR-hero-1.webp",
+    "type": "Image",
+    "kb": 189
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [
+   {
+    "url": "/hero/chicago-aerial.webm",
+    "status": 206,
+    "mime": "video/webm",
+    "kb": 3915
+   }
+  ],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 412,
+  "lcpEl": "<video autoplay=\"\" muted=\"\" loop=\"\" playsinline=\"\" preload=\"metadata\" poster=\"/hero/chicago-aerial-poster.jpg\" disablepictureinpicture=\"\"><source src=\"/hero/chi",
+  "cls": 0.0003,
+  "videos": [
+   {
+    "src": "http://localhost:3100/hero/chicago-aerial.webm",
+    "paused": false,
+    "readyState": 4,
+    "networkState": 1,
+    "error": null,
+    "preload": "metadata",
+    "autoplay": true,
+    "muted": true,
+    "mutedAttr": true
+   }
+  ],
+  "imgs": 64,
+  "dom": 790
+ },
+ {
+  "vp": "desktop",
+  "route": "/privacy-policy/",
+  "status": 200,
+  "loadMs": 350,
+  "requests": 130,
+  "kb": 13475,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 11
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Image": {
+    "n": 25,
+    "kb": 12788
+   },
+   "Font": {
+    "n": 6,
+    "kb": 167
+   },
+   "Script": {
+    "n": 48,
+    "kb": 234
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 41,
+    "kb": 206
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 296,
+  "lcpEl": "<p>Stagifi LLC, through ListingIQ, may receive property and contact information from third-party real estate data providers. This may include names, property an",
+  "cls": 0.0003,
+  "videos": [],
+  "imgs": 34,
+  "dom": 628
+ },
+ {
+  "vp": "desktop",
+  "route": "/products/",
+  "status": 200,
+  "loadMs": 501,
+  "requests": 131,
+  "kb": 13555,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 12
+   },
+   "Image": {
+    "n": 29,
+    "kb": 12875
+   },
+   "Font": {
+    "n": 6,
+    "kb": 167
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Script": {
+    "n": 46,
+    "kb": 230
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 202
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 516,
+  "lcpEl": "<img src=\"/listingiq-banners/listingiq-1.webp\" alt=\"ListingIQ: leads that are ready to close\">",
+  "cls": 0.0003,
+  "videos": [],
+  "imgs": 45,
+  "dom": 771
+ },
+ {
+  "vp": "desktop",
+  "route": "/products/agent-hub/",
+  "status": 200,
+  "loadMs": 403,
+  "requests": 129,
+  "kb": 15185,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 14
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Image": {
+    "n": 26,
+    "kb": 14503
+   },
+   "Font": {
+    "n": 6,
+    "kb": 167
+   },
+   "Script": {
+    "n": 47,
+    "kb": 233
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 200
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/product-graphics/agent-hub.png",
+    "type": "Image",
+    "kb": 1715
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 328,
+  "lcpEl": "<img alt=\"Conceptual Agent Hub dashboard connecting real estate apps and automated workflows\" width=\"1760\" height=\"920\" decoding=\"async\" data-nimg=\"1\" style=\"co",
+  "cls": 0.0003,
+  "videos": [],
+  "imgs": 36,
+  "dom": 697
+ },
+ {
+  "vp": "desktop",
+  "route": "/products/listingiq/",
+  "status": 200,
+  "loadMs": 407,
+  "requests": 131,
+  "kb": 16937,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 14
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Image": {
+    "n": 28,
+    "kb": 16255
+   },
+   "Font": {
+    "n": 6,
+    "kb": 167
+   },
+   "Script": {
+    "n": 47,
+    "kb": 233
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 200
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/listingiq-screens/followups-private.png",
+    "type": "Image",
+    "kb": 1216
+   },
+   {
+    "url": "/listingiq-screens/lead-pool-private.png",
+    "type": "Image",
+    "kb": 1140
+   },
+   {
+    "url": "/listingiq-screens/campaigns-private.png",
+    "type": "Image",
+    "kb": 1111
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 292,
+  "lcpEl": "<img alt=\"ListingIQ: Not just leads. Leads that are ready to close.\" width=\"1760\" height=\"920\" decoding=\"async\" data-nimg=\"1\" style=\"color:transparent\" src=\"/li",
+  "cls": 0.0003,
+  "videos": [],
+  "imgs": 38,
+  "dom": 700
+ },
+ {
+  "vp": "desktop",
+  "route": "/resources/",
+  "status": 200,
+  "loadMs": 434,
+  "requests": 128,
+  "kb": 13470,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 12
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Font": {
+    "n": 6,
+    "kb": 167
+   },
+   "Image": {
+    "n": 25,
+    "kb": 12788
+   },
+   "Script": {
+    "n": 47,
+    "kb": 233
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 202
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 476,
+  "lcpEl": "<img src=\"/images/site/LivingRoomCam21.jpg\" alt=\"Architectural interior visualization\">",
+  "cls": 0.0003,
+  "videos": [],
+  "imgs": 45,
+  "dom": 757
+ },
+ {
+  "vp": "desktop",
+  "route": "/resources/ai-or-custom-staging/",
+  "status": 200,
+  "loadMs": 463,
+  "requests": 128,
+  "kb": 13471,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 12
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Font": {
+    "n": 6,
+    "kb": 167
+   },
+   "Image": {
+    "n": 25,
+    "kb": 12788
+   },
+   "Script": {
+    "n": 47,
+    "kb": 233
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 203
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 484,
+  "lcpEl": "<img src=\"/images/site/LivingRoomCam21.jpg\" alt=\"Architectural interior visualization\">",
+  "cls": 0.0003,
+  "videos": [],
+  "imgs": 45,
+  "dom": 756
+ },
+ {
+  "vp": "desktop",
+  "route": "/resources/connected-daily-workflow/",
+  "status": 200,
+  "loadMs": 466,
+  "requests": 128,
+  "kb": 13471,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 12
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Font": {
+    "n": 6,
+    "kb": 167
+   },
+   "Image": {
+    "n": 25,
+    "kb": 12788
+   },
+   "Script": {
+    "n": 47,
+    "kb": 233
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 203
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 480,
+  "lcpEl": "<img src=\"/images/site/LivingRoomCam21.jpg\" alt=\"Architectural interior visualization\">",
+  "cls": 0.0003,
+  "videos": [],
+  "imgs": 45,
+  "dom": 756
+ },
+ {
+  "vp": "desktop",
+  "route": "/resources/dormant-leads/",
+  "status": 200,
+  "loadMs": 399,
+  "requests": 128,
+  "kb": 13470,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 12
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Image": {
+    "n": 25,
+    "kb": 12788
+   },
+   "Font": {
+    "n": 6,
+    "kb": 167
+   },
+   "Script": {
+    "n": 47,
+    "kb": 233
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 202
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 448,
+  "lcpEl": "<img src=\"/images/site/LivingRoomCam21.jpg\" alt=\"Architectural interior visualization\">",
+  "cls": 0.0003,
+  "videos": [],
+  "imgs": 45,
+  "dom": 756
+ },
+ {
+  "vp": "desktop",
+  "route": "/resources/people-in-control-of-ai/",
+  "status": 200,
+  "loadMs": 442,
+  "requests": 128,
+  "kb": 13471,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 12
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Font": {
+    "n": 6,
+    "kb": 167
+   },
+   "Image": {
+    "n": 25,
+    "kb": 12788
+   },
+   "Script": {
+    "n": 47,
+    "kb": 233
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 203
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 460,
+  "lcpEl": "<img src=\"/images/site/LivingRoomCam21.jpg\" alt=\"Architectural interior visualization\">",
+  "cls": 0.0003,
+  "videos": [],
+  "imgs": 45,
+  "dom": 755
+ },
+ {
+  "vp": "desktop",
+  "route": "/resources/prepare-photos-for-staging/",
+  "status": 200,
+  "loadMs": 460,
+  "requests": 129,
+  "kb": 13475,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 12
+   },
+   "Font": {
+    "n": 6,
+    "kb": 167
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Image": {
+    "n": 25,
+    "kb": 12788
+   },
+   "Script": {
+    "n": 47,
+    "kb": 233
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 41,
+    "kb": 207
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 476,
+  "lcpEl": "<img src=\"/images/site/LivingRoomCam21.jpg\" alt=\"Architectural interior visualization\">",
+  "cls": 0.0003,
+  "videos": [],
+  "imgs": 45,
+  "dom": 756
+ },
+ {
+  "vp": "desktop",
+  "route": "/resources/product-demonstrations/",
+  "status": 200,
+  "loadMs": 521,
+  "requests": 129,
+  "kb": 13475,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 12
+   },
+   "Image": {
+    "n": 25,
+    "kb": 12788
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Font": {
+    "n": 6,
+    "kb": 167
+   },
+   "Script": {
+    "n": 47,
+    "kb": 233
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 41,
+    "kb": 207
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 540,
+  "lcpEl": "<img src=\"/images/site/LivingRoomCam21.jpg\" alt=\"Architectural interior visualization\">",
+  "cls": 0.0003,
+  "videos": [],
+  "imgs": 45,
+  "dom": 756
+ },
+ {
+  "vp": "desktop",
+  "route": "/services/",
+  "status": 200,
+  "loadMs": 483,
+  "requests": 133,
+  "kb": 13584,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 14
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Font": {
+    "n": 6,
+    "kb": 167
+   },
+   "Image": {
+    "n": 30,
+    "kb": 12901
+   },
+   "Script": {
+    "n": 47,
+    "kb": 233
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 201
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 500,
+  "lcpEl": "<span><em>Technology-driven results.</em></span>",
+  "cls": 0.0003,
+  "videos": [],
+  "imgs": 53,
+  "dom": 853
+ },
+ {
+  "vp": "desktop",
+  "route": "/solutions/",
+  "status": 200,
+  "loadMs": 447,
+  "requests": 128,
+  "kb": 13734,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 12
+   },
+   "Image": {
+    "n": 26,
+    "kb": 13055
+   },
+   "Font": {
+    "n": 6,
+    "kb": 167
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Script": {
+    "n": 46,
+    "kb": 230
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 202
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/listingiq-banners/listingiq-3.webp",
+    "type": "Image",
+    "kb": 267
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 468,
+  "lcpEl": "<span>Solve real estate challenges</span>",
+  "cls": 0.0003,
+  "videos": [],
+  "imgs": 44,
+  "dom": 739
+ },
+ {
+  "vp": "desktop",
+  "route": "/solutions/ai-automation/",
+  "status": 200,
+  "loadMs": 350,
+  "requests": 129,
+  "kb": 15274,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 12
+   },
+   "Image": {
+    "n": 26,
+    "kb": 14592
+   },
+   "Font": {
+    "n": 6,
+    "kb": 167
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Script": {
+    "n": 47,
+    "kb": 233
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 201
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/solution-graphics/ai-automation.png",
+    "type": "Image",
+    "kb": 1804
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 340,
+  "lcpEl": "<img alt=\"Human-reviewed real estate automation workflow from lead intake through reporting\" width=\"1536\" height=\"1024\" decoding=\"async\" data-nimg=\"1\" style=\"co",
+  "cls": 0.0003,
+  "videos": [],
+  "imgs": 35,
+  "dom": 656
+ },
+ {
+  "vp": "desktop",
+  "route": "/solutions/brokerage-operations/",
+  "status": 200,
+  "loadMs": 353,
+  "requests": 128,
+  "kb": 13469,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 12
+   },
+   "Font": {
+    "n": 6,
+    "kb": 167
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Image": {
+    "n": 25,
+    "kb": 12788
+   },
+   "Script": {
+    "n": 47,
+    "kb": 233
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 201
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 312,
+  "lcpEl": "<img alt=\"Conceptual brokerage operations workspace in a modern real estate office\" width=\"1536\" height=\"1024\" decoding=\"async\" data-nimg=\"1\" style=\"color:trans",
+  "cls": 0.0003,
+  "videos": [],
+  "imgs": 35,
+  "dom": 660
+ },
+ {
+  "vp": "desktop",
+  "route": "/solutions/immersive-experiences/",
+  "status": 200,
+  "loadMs": 378,
+  "requests": 129,
+  "kb": 16028,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 12
+   },
+   "Font": {
+    "n": 6,
+    "kb": 167
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Image": {
+    "n": 26,
+    "kb": 15346
+   },
+   "Script": {
+    "n": 47,
+    "kb": 233
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 201
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/immersive-experiences.png",
+    "type": "Image",
+    "kb": 2559
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 360,
+  "lcpEl": "<img alt=\"Architectural visualization with an interactive spatial walkthrough path\" width=\"1536\" height=\"1024\" decoding=\"async\" data-nimg=\"1\" style=\"color:trans",
+  "cls": 0.0003,
+  "videos": [],
+  "imgs": 35,
+  "dom": 657
+ },
+ {
+  "vp": "desktop",
+  "route": "/solutions/lead-generation/",
+  "status": 200,
+  "loadMs": 407,
+  "requests": 133,
+  "kb": 24856,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 14
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Image": {
+    "n": 33,
+    "kb": 24221
+   },
+   "Font": {
+    "n": 4,
+    "kb": 123
+   },
+   "Script": {
+    "n": 46,
+    "kb": 230
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 200
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/listingiq-hero-home.png",
+    "type": "Image",
+    "kb": 2693
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/listingiq-screens/lead-map-private.png",
+    "type": "Image",
+    "kb": 1557
+   },
+   {
+    "url": "/listingiq-screens/overview-private.png",
+    "type": "Image",
+    "kb": 1482
+   },
+   {
+    "url": "/listingiq-screens/followups-private.png",
+    "type": "Image",
+    "kb": 1216
+   },
+   {
+    "url": "/listingiq-screens/persona-private.png",
+    "type": "Image",
+    "kb": 1157
+   },
+   {
+    "url": "/listingiq-screens/lead-pool-private.png",
+    "type": "Image",
+    "kb": 1140
+   },
+   {
+    "url": "/listingiq-screens/campaigns-private.png",
+    "type": "Image",
+    "kb": 1111
+   },
+   {
+    "url": "/listingiq-screens/team-private.png",
+    "type": "Image",
+    "kb": 1076
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 296,
+  "lcpEl": "<img alt=\"White luxury suburban home\" decoding=\"async\" data-nimg=\"fill\" class=\"liq-hero-photo\" style=\"position:absolute;height:100%;width:100%;left:0;top:0;righ",
+  "cls": 0.0002,
+  "videos": [],
+  "imgs": 42,
+  "dom": 648
+ },
+ {
+  "vp": "desktop",
+  "route": "/solutions/property-marketing/",
+  "status": 200,
+  "loadMs": 373,
+  "requests": 129,
+  "kb": 15630,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 12
+   },
+   "Image": {
+    "n": 26,
+    "kb": 14949
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Font": {
+    "n": 6,
+    "kb": 167
+   },
+   "Script": {
+    "n": 47,
+    "kb": 233
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 201
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/property-marketing.png",
+    "type": "Image",
+    "kb": 2161
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 304,
+  "lcpEl": "<img alt=\"Premium property marketing presentation with staged interior, floor plan, video and immersive tour\" width=\"1536\" height=\"1024\" decoding=\"async\" data-n",
+  "cls": 0.0003,
+  "videos": [],
+  "imgs": 35,
+  "dom": 658
+ },
+ {
+  "vp": "desktop",
+  "route": "/terms-conditions/",
+  "status": 200,
+  "loadMs": 356,
+  "requests": 130,
+  "kb": 13474,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 11
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Font": {
+    "n": 6,
+    "kb": 167
+   },
+   "Image": {
+    "n": 25,
+    "kb": 12788
+   },
+   "Script": {
+    "n": 48,
+    "kb": 234
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 41,
+    "kb": 206
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 284,
+  "lcpEl": "<p>Welcome to Stagifi.com. By using our website, products or services, you agree to these Terms and Conditions. If you do not agree, you should stop using the w",
+  "cls": 0.0003,
+  "videos": [],
+  "imgs": 34,
+  "dom": 613
+ },
+ {
+  "vp": "desktop",
+  "route": "/video-editing/",
+  "status": 200,
+  "loadMs": 433,
+  "requests": 135,
+  "kb": 14373,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 12
+   },
+   "Font": {
+    "n": 9,
+    "kb": 220
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Image": {
+    "n": 33,
+    "kb": 13645
+   },
+   "Script": {
+    "n": 43,
+    "kb": 225
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 202
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/images/services/service-template/download-4.png",
+    "type": "Image",
+    "kb": 250
+   },
+   {
+    "url": "/images/services/service-template/download-2.png",
+    "type": "Image",
+    "kb": 213
+   },
+   {
+    "url": "/images/services/service-template/download.png",
+    "type": "Image",
+    "kb": 195
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 340,
+  "lcpEl": "<img src=\"/images/services/video-editing/vedio-editing-second-sec-995x1024.webp\" alt=\"\" class=\"h-auto w-full rounded-[10px]\">",
+  "cls": 0.0025,
+  "videos": [],
+  "imgs": 43,
+  "dom": 686
+ },
+ {
+  "vp": "desktop",
+  "route": "/virtual-renovation/",
+  "status": 200,
+  "loadMs": 442,
+  "requests": 148,
+  "kb": 14993,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 20
+   },
+   "Image": {
+    "n": 45,
+    "kb": 14259
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Font": {
+    "n": 9,
+    "kb": 220
+   },
+   "Script": {
+    "n": 44,
+    "kb": 226
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 200
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/services/virtual-renovation/download-4.png",
+    "type": "Image",
+    "kb": 374
+   },
+   {
+    "url": "/images/services/virtual-renovation/download-6.png",
+    "type": "Image",
+    "kb": 353
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/images/services/virtual-renovation/vr-hero-before-1.webp",
+    "type": "Image",
+    "kb": 195
+   },
+   {
+    "url": "/images/services/virtual-renovation/VR-hero-1.webp",
+    "type": "Image",
+    "kb": 189
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 380,
+  "lcpEl": "<img src=\"/images/services/virtual-renovation/vr-hero-before-1.webp\" alt=\"\" class=\"relative h-full w-full object-cover transition-opacity duration-500 opacity-1",
+  "cls": 0.0003,
+  "videos": [],
+  "imgs": 58,
+  "dom": 972
+ },
+ {
+  "vp": "desktop",
+  "route": "/virtual-staging/",
+  "status": 200,
+  "loadMs": 469,
+  "requests": 156,
+  "kb": 14225,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 20
+   },
+   "Image": {
+    "n": 53,
+    "kb": 13491
+   },
+   "Font": {
+    "n": 9,
+    "kb": 220
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Script": {
+    "n": 44,
+    "kb": 226
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 199
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 356,
+  "lcpEl": "<img src=\"/images/services/virtual-staging/VS-hero.webp\" alt=\"\" class=\"relative h-full w-full object-cover transition-opacity duration-500 opacity-100\">",
+  "cls": 0.0003,
+  "videos": [],
+  "imgs": 63,
+  "dom": 1033
+ },
+ {
+  "vp": "desktop",
+  "route": "/virtual-staging-case-study-fairfield-chicago/",
+  "status": 200,
+  "loadMs": 358,
+  "requests": 126,
+  "kb": 13467,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 10
+   },
+   "Font": {
+    "n": 6,
+    "kb": 167
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Image": {
+    "n": 25,
+    "kb": 12788
+   },
+   "Script": {
+    "n": 45,
+    "kb": 230
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 203
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 516,
+  "lcpEl": "<img src=\"/stagifi-logo-animated.webp\" alt=\"\" width=\"160\" height=\"75\">",
+  "cls": 0.0003,
+  "videos": [],
+  "imgs": 35,
+  "dom": 633
+ },
+ {
+  "vp": "desktop",
+  "route": "/virtual-staging-decluttering/",
+  "status": 200,
+  "loadMs": 419,
+  "requests": 134,
+  "kb": 13646,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 18
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Font": {
+    "n": 9,
+    "kb": 220
+   },
+   "Image": {
+    "n": 31,
+    "kb": 12914
+   },
+   "Script": {
+    "n": 44,
+    "kb": 226
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 199
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 468,
+  "lcpEl": "<img src=\"/stagifi-logo-animated.webp\" alt=\"\" width=\"160\" height=\"75\">",
+  "cls": 0.0004,
+  "videos": [],
+  "imgs": 44,
+  "dom": 877
+ },
+ {
+  "vp": "desktop",
+  "route": "/work/",
+  "status": 200,
+  "loadMs": 492,
+  "requests": 133,
+  "kb": 13583,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 13
+   },
+   "Font": {
+    "n": 6,
+    "kb": 167
+   },
+   "Image": {
+    "n": 30,
+    "kb": 12901
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Script": {
+    "n": 47,
+    "kb": 233
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 201
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 524,
+  "lcpEl": "<img src=\"/listingiq-banners/listingiq-2.webp\" alt=\"\">",
+  "cls": 0.0003,
+  "videos": [],
+  "imgs": 48,
+  "dom": 803
+ },
+ {
+  "vp": "desktop",
+  "route": "/work/3d-immersive-portfolio/",
+  "status": 200,
+  "loadMs": 376,
+  "requests": 129,
+  "kb": 13477,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 10
+   },
+   "Image": {
+    "n": 26,
+    "kb": 12795
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Font": {
+    "n": 6,
+    "kb": 167
+   },
+   "Script": {
+    "n": 47,
+    "kb": 233
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 204
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 600,
+  "lcpEl": "<img src=\"/stagifi-logo-animated.webp\" alt=\"\" width=\"160\" height=\"75\">",
+  "cls": 0.0003,
+  "videos": [
+   {
+    "src": "http://localhost:3100/videos/Pharma_Demo_Stagifi_2_c3enmu.mp4",
+    "paused": true,
+    "readyState": 0,
+    "networkState": 1,
+    "error": null,
+    "preload": "none",
+    "autoplay": false,
+    "muted": false,
+    "mutedAttr": false
+   }
+  ],
+  "imgs": 38,
+  "dom": 616
+ },
+ {
+  "vp": "desktop",
+  "route": "/work/case-studies/",
+  "status": 200,
+  "loadMs": 405,
+  "requests": 129,
+  "kb": 13490,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 11
+   },
+   "Image": {
+    "n": 26,
+    "kb": 12808
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Font": {
+    "n": 6,
+    "kb": 167
+   },
+   "Script": {
+    "n": 47,
+    "kb": 233
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 203
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 500,
+  "lcpEl": "<img src=\"/clients/michael-kang.jpg\" alt=\"Michael Kang, Founder &amp; Team Lead, SpaceMatch Inc.\" loading=\"lazy\" width=\"365\" height=\"547\">",
+  "cls": 0.0003,
+  "videos": [],
+  "imgs": 38,
+  "dom": 644
+ },
+ {
+  "vp": "desktop",
+  "route": "/work/fairfield-avenue-chicago/",
+  "status": 200,
+  "loadMs": 353,
+  "requests": 126,
+  "kb": 13466,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 10
+   },
+   "Font": {
+    "n": 6,
+    "kb": 167
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Image": {
+    "n": 25,
+    "kb": 12788
+   },
+   "Script": {
+    "n": 45,
+    "kb": 230
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 203
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 480,
+  "lcpEl": "<img src=\"/stagifi-logo-animated.webp\" alt=\"\" width=\"160\" height=\"75\">",
+  "cls": 0.0003,
+  "videos": [],
+  "imgs": 35,
+  "dom": 631
+ },
+ {
+  "vp": "desktop",
+  "route": "/work/product-demonstrations/",
+  "status": 200,
+  "loadMs": 388,
+  "requests": 130,
+  "kb": 16667,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 13
+   },
+   "Font": {
+    "n": 6,
+    "kb": 167
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Image": {
+    "n": 27,
+    "kb": 15985
+   },
+   "Script": {
+    "n": 47,
+    "kb": 233
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 201
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/product-graphics/agent-hub.png",
+    "type": "Image",
+    "kb": 1715
+   },
+   {
+    "url": "/listingiq-screens/overview-private.png",
+    "type": "Image",
+    "kb": 1482
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 320,
+  "lcpEl": "<img alt=\"ListingIQ overview dashboard\" width=\"1760\" height=\"894\" decoding=\"async\" data-nimg=\"1\" style=\"color:transparent\" src=\"/listingiq-screens/overview-priv",
+  "cls": 0.0003,
+  "videos": [],
+  "imgs": 37,
+  "dom": 740
+ },
+ {
+  "vp": "desktop",
+  "route": "/work/spacematch/",
+  "status": 200,
+  "loadMs": 489,
+  "requests": 132,
+  "kb": 13509,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 15
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Font": {
+    "n": 6,
+    "kb": 167
+   },
+   "Image": {
+    "n": 27,
+    "kb": 12815
+   },
+   "Script": {
+    "n": 48,
+    "kb": 237
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 41,
+    "kb": 206
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 372,
+  "lcpEl": "<img src=\"/clients/michael-kang.jpg\" alt=\"Michael Kang, founder of SpaceMatch Inc.\" width=\"365\" height=\"547\">",
+  "cls": 0.0003,
+  "videos": [],
+  "imgs": 38,
+  "dom": 951
+ },
+ {
+  "vp": "desktop",
+  "route": "/work/sunnyside-avenue-chicago/",
+  "status": 200,
+  "loadMs": 360,
+  "requests": 126,
+  "kb": 13467,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 10
+   },
+   "Font": {
+    "n": 6,
+    "kb": 167
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Image": {
+    "n": 25,
+    "kb": 12788
+   },
+   "Script": {
+    "n": 45,
+    "kb": 230
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 204
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 492,
+  "lcpEl": "<img src=\"/stagifi-logo-animated.webp\" alt=\"\" width=\"160\" height=\"75\">",
+  "cls": 0.0003,
+  "videos": [],
+  "imgs": 35,
+  "dom": 626
+ },
+ {
+  "vp": "desktop",
+  "route": "/work/trumbull-avenue-chicago/",
+  "status": 200,
+  "loadMs": 357,
+  "requests": 126,
+  "kb": 13467,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 10
+   },
+   "Image": {
+    "n": 25,
+    "kb": 12788
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Font": {
+    "n": 6,
+    "kb": 167
+   },
+   "Script": {
+    "n": 45,
+    "kb": 230
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 204
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 532,
+  "lcpEl": "<img src=\"/stagifi-logo-animated.webp\" alt=\"\" width=\"160\" height=\"75\">",
+  "cls": 0.0003,
+  "videos": [],
+  "imgs": 35,
+  "dom": 630
+ },
+ {
+  "vp": "desktop",
+  "route": "/work/virtual-staging-portfolio/",
+  "status": 200,
+  "loadMs": 456,
+  "requests": 149,
+  "kb": 14237,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 13
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Font": {
+    "n": 6,
+    "kb": 167
+   },
+   "Image": {
+    "n": 46,
+    "kb": 13552
+   },
+   "Script": {
+    "n": 47,
+    "kb": 233
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 202
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 380,
+  "lcpEl": "<img src=\"/images/portfolio/swipe3After.webp\" alt=\"Open-plan living after virtual staging by Stagifi\" class=\"block h-full w-full object-cover\" draggable=\"false\"",
+  "cls": 0.0013,
+  "videos": [],
+  "imgs": 54,
+  "dom": 929
+ },
+ {
+  "vp": "desktop",
+  "route": "/book-a-demo/",
+  "status": 200,
+  "loadMs": 520,
+  "requests": 144,
+  "kb": 23378,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 14
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Image": {
+    "n": 36,
+    "kb": 18718
+   },
+   "Font": {
+    "n": 9,
+    "kb": 220
+   },
+   "Script": {
+    "n": 48,
+    "kb": 236
+   },
+   "Media": {
+    "n": 1,
+    "kb": 3915
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 206
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/hero/chicago-aerial.webm",
+    "type": "Media",
+    "kb": 3915
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/listingiq-screens/lead-map-private.png",
+    "type": "Image",
+    "kb": 1557
+   },
+   {
+    "url": "/listingiq-screens/overview-private.png",
+    "type": "Image",
+    "kb": 1482
+   },
+   {
+    "url": "/listingiq-screens/persona-private.png",
+    "type": "Image",
+    "kb": 1157
+   },
+   {
+    "url": "/listingiq-screens/lead-pool-private.png",
+    "type": "Image",
+    "kb": 1140
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   }
+  ],
+  "media": [
+   {
+    "url": "/hero/chicago-aerial.webm",
+    "status": 206,
+    "mime": "video/webm",
+    "kb": 3915
+   }
+  ],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 444,
+  "lcpEl": "<video autoplay=\"\" muted=\"\" loop=\"\" playsinline=\"\" preload=\"metadata\" poster=\"/hero/chicago-aerial-poster.jpg\" disablepictureinpicture=\"\"><source src=\"/hero/chi",
+  "cls": 0.0003,
+  "videos": [
+   {
+    "src": "http://localhost:3100/hero/chicago-aerial.webm",
+    "paused": false,
+    "readyState": 4,
+    "networkState": 1,
+    "error": null,
+    "preload": "metadata",
+    "autoplay": true,
+    "muted": true,
+    "mutedAttr": true
+   }
+  ],
+  "imgs": 55,
+  "dom": 799
+ },
+ {
+  "vp": "desktop",
+  "route": "/contact/",
+  "status": 200,
+  "loadMs": 360,
+  "requests": 129,
+  "kb": 13750,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 12
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 66
+   },
+   "Image": {
+    "n": 26,
+    "kb": 13084
+   },
+   "Font": {
+    "n": 5,
+    "kb": 145
+   },
+   "Script": {
+    "n": 48,
+    "kb": 235
+   },
+   "Other": {
+    "n": 1,
+    "kb": 2
+   },
+   "Fetch": {
+    "n": 40,
+    "kb": 206
+   }
+  },
+  "big": [
+   {
+    "url": "/images/site/er2.png",
+    "type": "Image",
+    "kb": 5049
+   },
+   {
+    "url": "/images/site/er1.png",
+    "type": "Image",
+    "kb": 3047
+   },
+   {
+    "url": "/solution-graphics/brokerage-operations.png",
+    "type": "Image",
+    "kb": 1897
+   },
+   {
+    "url": "/images/site/upscale_212892924.webp",
+    "type": "Image",
+    "kb": 498
+   },
+   {
+    "url": "/images/site/LivingRoomCam21.jpg",
+    "type": "Image",
+    "kb": 322
+   },
+   {
+    "url": "/images/site/2121.webp",
+    "type": "Image",
+    "kb": 299
+   },
+   {
+    "url": "/images/site/about3.webp",
+    "type": "Image",
+    "kb": 296
+   },
+   {
+    "url": "/images/site/main_1741853347_QI0gWBuGpD-1024x976.webp",
+    "type": "Image",
+    "kb": 282
+   },
+   {
+    "url": "/images/site/about2.webp",
+    "type": "Image",
+    "kb": 281
+   },
+   {
+    "url": "/listingiq-banners/listingiq-2.webp",
+    "type": "Image",
+    "kb": 174
+   },
+   {
+    "url": "/listingiq-banners/listingiq-1.webp",
+    "type": "Image",
+    "kb": 172
+   }
+  ],
+  "media": [],
+  "failed": [],
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED",
+   "Failed to load resource: net::ERR_FAILED"
+  ],
+  "lcp": 520,
+  "lcpEl": "<img src=\"/stagifi-logo-animated.webp\" alt=\"\" width=\"160\" height=\"75\">",
+  "cls": 0.0003,
+  "videos": [],
+  "imgs": 36,
+  "dom": 641
+ }
+]
