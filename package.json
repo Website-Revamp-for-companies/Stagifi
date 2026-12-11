@@ -7,7 +7,9 @@
     "build": "NEXT_DIST_DIR=.next next build",
     "start": "NEXT_DIST_DIR=.next next start",
     "lint": "eslint",
-    "theme:dark": "node scripts/build-dark-theme.mjs"
+    "theme:dark": "node scripts/build-dark-theme.mjs",
+    "test:e2e": "playwright test",
+    "optimize:images": "node scripts/optimize-images.mjs"
   },
   "dependencies": {
     "@fontsource/roboto": "^5.3.1",
@@ -19,6 +21,7 @@
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3",
+    "@playwright/test": "^1.66.0",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",

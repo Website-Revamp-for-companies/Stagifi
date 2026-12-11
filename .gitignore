@@ -44,3 +44,7 @@ next-env.d.ts
 # Local build and temporary files
 /.next-solutions/
 /tmp/
+
+# Playwright
+/tests/report/
+/test-results/

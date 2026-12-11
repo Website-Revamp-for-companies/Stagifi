@@ -21,8 +21,8 @@ async function worker() {
     const page = await ctx.newPage();
     try {
       await page.goto(base + r, { waitUntil: "load", timeout: 60000 });
-      await page.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 600) { window.scrollTo(0, y); await new Promise((res) => setTimeout(res, 60)); } window.scrollTo(0, 0); });
-      await page.evaluate(() => Promise.all([...document.images].map((im) => im.complete ? 0 : new Promise((res) => { im.onload = im.onerror = res; setTimeout(res, 5000); }))));
+      await page.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 500) { window.scrollTo({ top: y, behavior: "instant" }); await new Promise((res) => setTimeout(res, 120)); } window.scrollTo({ top: 0, behavior: "instant" }); });
+      await page.evaluate(() => Promise.all([...document.images].map((im) => im.complete ? 0 : new Promise((res) => { im.onload = im.onerror = res; setTimeout(res, 15000); }))));
       // freeze carousels/marquees/videos so the comparison is about layout, not timing
       await page.addStyleTag({ content: "*,*::before,*::after{animation-play-state:paused!important;transition:none!important;caret-color:transparent!important} video{visibility:hidden!important} .swiper-wrapper{transform:none!important}" });
       await page.waitForTimeout(800);
