@@ -52,6 +52,9 @@ function Bars({ data, fmt, unit, id }: { data: Point[]; fmt: (v: number) => stri
     <div className="gc-plot">
       <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-labelledby={`${id}-title`} onMouseLeave={() => setHover(null)}>
         <defs>
+          <linearGradient id={`${id}-gold`} x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" className="gc-s1" /><stop offset=".45" className="gc-s2" /><stop offset="1" className="gc-s3" />
+          </linearGradient>
           <pattern id={`${id}-hatch`} width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
             <rect width="6" height="6" className="gc-hatch-bg" />
             <line x1="0" y1="0" x2="0" y2="6" className="gc-hatch-line" strokeWidth="2.5" />
@@ -74,8 +77,9 @@ function Bars({ data, fmt, unit, id }: { data: Point[]; fmt: (v: number) => stri
             <g key={d.x}>
               <path
                 d={`M${x},${top + h} V${top + r} Q${x},${top} ${x + r},${top} H${x + bw - r} Q${x + bw},${top} ${x + bw},${top + r} V${top + h} Z`}
-                className={`gc-bar ${hover === i ? "is-hover" : ""}`}
-                style={isPartial ? { fill: `url(#${id}-hatch)`, stroke: "var(--gc-mark)", strokeWidth: 1.5 } : undefined}
+                className={`gc-bar ${hover === i ? "is-hover" : ""} ${i === peak ? "is-peak" : ""}`}
+                fill={`url(#${id}-gold)`}
+                style={{ "--i": i, ...(isPartial ? { fill: `url(#${id}-hatch)`, stroke: "var(--gc-mark)", strokeWidth: 1.5 } : {}) } as React.CSSProperties}
               />
               {labelled.has(i) && <text x={x + bw / 2} y={top - 8} textAnchor="middle" className="gc-value">{fmt(v)}</text>}
               <text x={x + bw / 2} y={H - PAD.b + 18} textAnchor="middle" className="gc-axis">{d.x}{isPartial ? "*" : ""}</text>
@@ -119,14 +123,22 @@ function Line({ data, unit, id, area = false }: { data: Point[]; unit: string; i
   return (
     <div className="gc-plot">
       <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-labelledby={`${id}-title`} onMouseLeave={() => setHover(null)}>
+        <defs>
+          <linearGradient id={`${id}-stroke`} x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" className="gc-s3" /><stop offset=".6" className="gc-s2" /><stop offset="1" className="gc-s1" />
+          </linearGradient>
+          <linearGradient id={`${id}-fill`} x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" className="gc-s-fade" /><stop offset="1" className="gc-s-none" />
+          </linearGradient>
+        </defs>
         {t.map((v) => (
           <g key={v}>
             <line x1={PAD.l} x2={W - PAD.r} y1={sy(v)} y2={sy(v)} className={v === 0 ? "gc-base" : "gc-grid"} />
             <text x={PAD.l - 8} y={sy(v) + 4} textAnchor="end" className="gc-axis">{fmtInt(v)}</text>
           </g>
         ))}
-        {area && <path d={`${path} L${sx(last)},${sy(0)} L${sx(0)},${sy(0)} Z`} className="gc-area" />}
-        <path d={path} className="gc-line" />
+        {area && <path d={`${path} L${sx(last)},${sy(0)} L${sx(0)},${sy(0)} Z`} className="gc-area" fill={`url(#${id}-fill)`} />}
+        <path d={path} className="gc-line" stroke={`url(#${id}-stroke)`} pathLength={1} />
         {hover != null && <line x1={sx(hover)} x2={sx(hover)} y1={PAD.t} y2={PAD.t + innerH} className="gc-cross" />}
         {pts.map((p, i) => (
           <g key={p.x}>
@@ -154,7 +166,7 @@ function Line({ data, unit, id, area = false }: { data: Point[]; unit: string; i
 
 function Card({ id, title, sub, children }: { id: string; title: string; sub: string; children: React.ReactNode }) {
   return (
-    <figure className="gc-card">
+    <figure className="gc-card" data-reveal="up">
       <figcaption>
         <h3 id={`${id}-title`}>{title}</h3>
         <p>{sub}</p>
@@ -180,7 +192,7 @@ export default function GrowthCharts() {
     <section className="gc" aria-labelledby="growth-title">
       <div className="v2-wrap">
         <p className="v2-eyebrow">Growth, year by year</p>
-        <h2 id="growth-title">{multiple}× more closed sale sides in three years.</h2>
+        <h2 id="growth-title"><em>{multiple}×</em> more closed sale sides in three years.</h2>
         <p className="gc-intro">
           From {first.sides} sale sides in {first.year} to a record {record.sides} in {record.year}. Hover or tab through a chart for each year’s figure.
         </p>
