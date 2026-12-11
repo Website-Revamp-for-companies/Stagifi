@@ -1,0 +1,151 @@
+/* SpaceMatch client story: motion, media and layout on top of the shared .cs-* case-study styles. */
+
+/* ---------- Hero: Chicago aerial footage, staged entrance, floating proof badges ---------- */
+.csx-hero{position:relative;isolation:isolate;overflow:hidden}
+.csx-hero > .v2-wrap{position:relative;z-index:2}
+.csx-hero .lux-video{z-index:0}
+.csx-hero .lux-video video{animation:csx-drift 30s ease-in-out infinite alternate;transform-origin:70% 40%}
+/* Copy sits on the left: keep that side solid enough to read, let the city show on the right. */
+.csx-hero .lux-video-shade{background:
+  linear-gradient(90deg,var(--v2-bg) 0%,color-mix(in srgb,var(--v2-bg) 92%,transparent) 38%,color-mix(in srgb,var(--v2-bg) 55%,transparent) 68%,color-mix(in srgb,var(--v2-bg) 30%,transparent) 100%),
+  linear-gradient(180deg,color-mix(in srgb,var(--v2-bg) 30%,transparent) 0%,transparent 40%,var(--v2-bg) 100%)}
+.csx-hero-glow{position:absolute;z-index:1;inset:auto -10% -40% auto;width:min(70vw,820px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--v2-blue) 26%,transparent),transparent 65%);filter:blur(30px);pointer-events:none;animation:csx-breathe 9s ease-in-out infinite}
+
+.csx-hero-copy > *{animation:csx-rise .9s var(--v2-ease,cubic-bezier(.22,1,.36,1)) both}
+.csx-hero-copy > :nth-child(1){animation-delay:.05s}
+.csx-hero-copy > :nth-child(2){animation-delay:.15s;animation-name:csx-rise-solid}
+.csx-hero-copy > :nth-child(3){animation-delay:.3s}
+.csx-hero-copy > :nth-child(4){animation-delay:.42s}
+.csx-hero h1 em{background:linear-gradient(100deg,#1d5fd0 0%,#3b8bf5 35%,#22b5e6 50%,#3b8bf5 65%,#1d5fd0 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:csx-sheen 7s ease-in-out 1.2s infinite}
+
+.csx-portrait-wrap{position:relative;justify-self:center;width:min(100%,380px);animation:csx-rise .95s var(--v2-ease,cubic-bezier(.22,1,.36,1)) .2s both}
+.csx-portrait-wrap .cs-portrait{position:relative;z-index:1;width:100%;transition:transform .6s var(--v2-ease,ease)}
+.csx-portrait-wrap:hover .cs-portrait{transform:translateY(-6px) rotate(-.6deg)}
+.csx-ring{position:absolute;z-index:0;inset:-10px;border-radius:30px;background:conic-gradient(from var(--csx-a,0deg),#236cc8,#22b5e6,transparent 40%,transparent 60%,#3b8bf5,#236cc8);filter:blur(1px);opacity:.75;animation:csx-spin 8s linear infinite}
+.csx-ring::after{content:"";position:absolute;inset:4px;border-radius:26px;background:var(--v2-bg)}
+@property --csx-a{syntax:"<angle>";inherits:false;initial-value:0deg}
+
+.csx-badge{position:absolute;z-index:2;display:flex;align-items:center;gap:10px;margin:0;border:1px solid color-mix(in srgb,var(--v2-blue) 22%,transparent);border-radius:16px;background:color-mix(in srgb,var(--v2-panel,#fff) 86%,transparent);padding:10px 14px;box-shadow:0 18px 40px rgba(16,29,48,.16);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:var(--v2-ink);font-size:12px;line-height:1.3}
+.csx-badge b{color:var(--v2-blue);font-size:22px;font-weight:850;letter-spacing:-.03em;white-space:nowrap}
+.csx-badge span{color:var(--v2-muted);font-weight:600}
+.csx-badge-a{top:9%;left:-14%;animation:csx-pop .7s var(--v2-ease,ease) .7s both,csx-float 6s ease-in-out 1.4s infinite}
+.csx-badge-b{top:44%;right:-16%;animation:csx-pop .7s var(--v2-ease,ease) .9s both,csx-float 7s ease-in-out 1.6s infinite reverse}
+.csx-badge-b b{color:#f5a623;font-size:14px;letter-spacing:1px}
+
+/* ---------- Stats band: count-up numbers on a slow moving light ---------- */
+.csx-stats{position:relative;overflow:hidden;isolation:isolate}
+.csx-stats::before{content:"";position:absolute;z-index:-1;inset:-50%;background:
+  radial-gradient(circle at 20% 30%,rgba(255,255,255,.16),transparent 30%),
+  radial-gradient(circle at 80% 70%,rgba(34,181,230,.28),transparent 32%);animation:csx-wander 18s ease-in-out infinite alternate}
+.csx-stats li{position:relative;padding-left:18px}
+.csx-stats li::before{content:"";position:absolute;left:0;top:4px;bottom:4px;width:2px;border-radius:2px;background:linear-gradient(180deg,#fff,rgba(255,255,255,.15))}
+.csx-stats strong{font-variant-numeric:tabular-nums}
+/* CountUp renders spans inside the number: keep them out of the band's label styling. */
+.csx-stats strong .count-up,.csx-stats strong .count-up > span[aria-hidden]{display:inline;margin:0;font-size:inherit;opacity:1;white-space:pre}
+
+/* ---------- 3D visualization mosaic ---------- */
+.csx-3d{padding:clamp(64px,8vw,110px) 0;background:linear-gradient(180deg,var(--v2-bg),#eef5fd)}
+.csx-3d-head{max-width:760px}
+.csx-3d-head h2{margin:8px 0 14px;font-size:clamp(32px,3.6vw,48px);font-weight:760;line-height:1.05}
+.csx-3d-head p{margin:0;color:var(--v2-muted);font-size:clamp(16px,1.2vw,18px);line-height:1.7}
+.csx-mosaic{display:grid;grid-template-columns:2fr 1fr 1fr;grid-auto-rows:clamp(170px,18vw,250px);gap:14px;margin-top:36px}
+.csx-mosaic figure{position:relative;margin:0;overflow:hidden;border-radius:18px;background:#0f203c;box-shadow:0 20px 50px rgba(34,94,170,.14)}
+.csx-mosaic figure.is-lg{grid-row:span 2}
+.csx-mosaic figure:nth-child(2){grid-column:span 2}
+.csx-mosaic img{display:block;width:100%;height:100%;object-fit:cover;transform:scale(1.04);transition:transform 1.4s var(--v2-ease,ease)}
+.csx-mosaic figure:nth-child(4) img{background:#fff;object-fit:contain;transform:none}
+.csx-mosaic figure.is-in img{animation:csx-kenburns 1.8s var(--v2-ease,ease) both}
+.csx-mosaic figure:hover img{transform:scale(1.1)}
+.csx-mosaic figure::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(10,22,42,.78));pointer-events:none}
+.csx-mosaic figcaption{position:absolute;z-index:1;left:16px;bottom:14px;display:grid;gap:2px;color:#fff;transition:transform .5s var(--v2-ease,ease)}
+.csx-mosaic figcaption span{font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.8}
+.csx-mosaic figcaption strong{font-size:17px;font-weight:740;letter-spacing:-.02em}
+.csx-mosaic figure:hover figcaption{transform:translateY(-4px)}
+
+/* ---------- Service cards with media ---------- */
+.cs-service-grid article{overflow:hidden;transition:transform .4s var(--v2-ease,ease),box-shadow .4s var(--v2-ease,ease),border-color .3s}
+.cs-service-grid article:hover{transform:translateY(-6px);border-color:color-mix(in srgb,var(--v2-blue) 45%,transparent);box-shadow:0 26px 54px rgba(34,94,170,.16)}
+.csx-card-media{position:relative;margin:-28px -28px 22px;aspect-ratio:16/8;overflow:hidden;background:#0f203c}
+.csx-card-media img{display:block;width:100%;height:100%;object-fit:cover;transform:scale(1.04);transition:transform 1.2s var(--v2-ease,ease)}
+.cs-service-grid article:hover .csx-card-media img{transform:scale(1.1)}
+.csx-card-media span{position:absolute;top:14px;left:14px;border-radius:999px;background:rgba(255,255,255,.94);padding:4px 11px;color:#101d30;font-size:12px;font-weight:800;letter-spacing:.06em}
+.cs-service-grid article a{transition:gap .3s,color .2s}
+.cs-service-grid article a:hover{text-decoration:underline;text-underline-offset:4px}
+
+/* ---------- Before/after comparison ---------- */
+.csx-compare-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 24px;margin-top:48px}
+.csx-compare-head h3{margin:0;font-size:clamp(22px,2vw,28px);font-weight:760}
+.csx-compare-head p{margin:0;color:var(--v2-muted);font-size:14px}
+.csx-compare{margin-top:18px}
+.csx-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.csx-tabs button{border:1px solid #cfe1fb;border-radius:999px;background:#fff;padding:8px 16px;color:var(--v2-ink);font:inherit;font-size:14px;font-weight:650;cursor:pointer;transition:background .25s,color .25s,border-color .25s,transform .25s}
+.csx-tabs button:hover{transform:translateY(-2px);border-color:var(--v2-blue)}
+.csx-tabs button.is-on{border-color:var(--v2-blue);background:var(--v2-blue);color:#fff}
+.csx-tabs button:focus-visible{outline:3px solid var(--v2-blue);outline-offset:2px}
+.csx-compare-frame{position:relative;overflow:hidden;border-radius:20px;box-shadow:0 30px 70px rgba(34,94,170,.2)}
+.csx-compare-slider{width:100%;aspect-ratio:16/8.5;animation:csx-fade .6s ease both}
+.csx-pill{position:absolute;top:14px;border-radius:999px;background:rgba(255,255,255,.94);padding:5px 12px;color:#101d30;font-size:12.5px;font-weight:750;pointer-events:none;transition:opacity .4s}
+.csx-pill-before{left:14px}
+.csx-pill-after{right:14px;background:var(--v2-blue,#236cc8);color:#fff}
+.csx-hint{position:absolute;left:50%;bottom:16px;display:flex;align-items:center;gap:8px;transform:translateX(-50%);border-radius:999px;background:rgba(10,22,42,.72);padding:7px 14px;color:#fff;font-size:12.5px;font-weight:650;pointer-events:none;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:opacity .4s}
+.csx-hint i{font-style:normal;animation:csx-nudge 1.6s ease-in-out infinite}
+.csx-compare-frame:is(:hover,:focus-within) :is(.csx-hint,.csx-pill){opacity:0}
+
+/* ---------- Case link with photo and result ---------- */
+.csx-case{grid-template-columns:150px minmax(0,1fr) auto;align-items:center;gap:20px;padding:12px 22px 12px 12px}
+.csx-case-img{display:block;aspect-ratio:4/3;overflow:hidden;border-radius:12px}
+.csx-case-img img{display:block;width:100%;height:100%;object-fit:cover;transition:transform 1s var(--v2-ease,ease)}
+.csx-case:hover .csx-case-img img{transform:scale(1.08)}
+.cs-case-link.csx-case span{color:inherit;font-size:inherit;font-weight:inherit;text-transform:none;letter-spacing:normal}
+.csx-case-body{display:grid;gap:4px}
+.cs-case-link.csx-case .csx-case-label{color:var(--v2-muted);font-size:12.5px;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.csx-case-body em{color:var(--v2-muted);font-size:13.5px;font-style:normal}
+.cs-case-link.csx-case .csx-case-result{display:grid;justify-items:center;gap:2px;max-width:150px;border-radius:14px;background:#eef5fd;padding:12px 16px;color:var(--v2-muted);font-size:11.5px;line-height:1.3;text-align:center}
+.csx-case-result b{display:block;color:var(--v2-blue);font-size:26px;font-weight:850;letter-spacing:-.03em}
+
+/* ---------- Dark theme ---------- */
+:root[data-theme="dark"] .csx-3d{background:linear-gradient(180deg,var(--v2-bg),#0f203c)}
+:root[data-theme="dark"] .csx-tabs button:not(.is-on){border-color:var(--v2-line);background:var(--v2-panel)}
+:root[data-theme="dark"] .cs-case-link.csx-case .csx-case-result{background:rgba(255,255,255,.05)}
+:root[data-theme="dark"] .csx-badge{box-shadow:0 18px 40px rgba(0,0,0,.4)}
+:root[data-theme="dark"] :is(.csx-badge-a b,.csx-case-result b){color:#78baff}
+:root[data-theme="dark"] .csx-hero h1 em{background-image:linear-gradient(100deg,#5aa2ff 0%,#8cc4ff 35%,#5fe0ff 50%,#8cc4ff 65%,#5aa2ff 100%)}
+
+/* ---------- Keyframes ---------- */
+@keyframes csx-rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+/* The headline is the page's largest paint: move it, never hide it. */
+@keyframes csx-rise-solid{from{transform:translateY(22px)}to{transform:none}}
+@keyframes csx-pop{from{opacity:0;transform:translateY(14px) scale(.9)}to{opacity:1;transform:none}}
+@keyframes csx-float{0%,100%{translate:0 0}50%{translate:0 -9px}}
+@keyframes csx-spin{to{--csx-a:360deg}}
+@keyframes csx-sheen{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+@keyframes csx-drift{from{transform:scale(1.04)}to{transform:scale(1.14) translate(-1.5%,1%)}}
+@keyframes csx-breathe{0%,100%{opacity:.7;transform:scale(1)}50%{opacity:1;transform:scale(1.08)}}
+@keyframes csx-wander{from{transform:translate(-4%,-3%) rotate(0)}to{transform:translate(4%,3%) rotate(8deg)}}
+@keyframes csx-kenburns{from{transform:scale(1.18)}to{transform:scale(1.04)}}
+@keyframes csx-fade{from{opacity:.35}to{opacity:1}}
+@keyframes csx-nudge{0%,100%{transform:translateX(-3px)}50%{transform:translateX(3px)}}
+
+/* ---------- Responsive ---------- */
+@media(max-width:1100px){.csx-badge-a{left:-6%}.csx-badge-b{right:-6%}}
+@media(max-width:900px){
+  .csx-hero .lux-video-shade{background:linear-gradient(180deg,color-mix(in srgb,var(--v2-bg) 88%,transparent) 0%,color-mix(in srgb,var(--v2-bg) 70%,transparent) 55%,var(--v2-bg) 100%)}
+  .csx-badge-a{left:-4%}.csx-badge-b{right:-4%}
+  .csx-mosaic{grid-template-columns:1fr 1fr;grid-auto-rows:clamp(150px,34vw,240px)}
+  .csx-mosaic figure.is-lg,.csx-mosaic figure:nth-child(2){grid-column:span 2;grid-row:auto}
+}
+@media(max-width:640px){
+  .csx-badge{padding:8px 11px}.csx-badge b{font-size:18px}
+  .csx-badge-a{left:-2%;top:4%}.csx-badge-b{right:-2%;top:auto;bottom:22%}
+  .csx-case{grid-template-columns:1fr;padding:12px}
+  .cs-case-link.csx-case .csx-case-result{max-width:none;grid-auto-flow:column;justify-content:start;align-items:baseline;gap:10px}
+  .csx-compare-slider{aspect-ratio:4/3}
+}
+
+/* ---------- Reduced motion and offscreen sections ---------- */
+@media(prefers-reduced-motion:reduce){
+  .csx-hero-copy > *,.csx-portrait-wrap,.csx-badge,.csx-ring,.csx-hero-glow,.csx-hero h1 em,.csx-hero .lux-video video,.csx-stats::before,.csx-mosaic figure.is-in img,.csx-hint i,.csx-compare-slider{animation:none!important}
+  .csx-portrait-wrap .cs-portrait,.csx-mosaic img,.csx-card-media img,.csx-case-img img,.cs-service-grid article{transition:none!important}
+}
+[data-offscreen] :is(.csx-ring,.csx-badge,.csx-hero-glow,.csx-hint i),[data-offscreen].csx-stats::before{animation-play-state:paused}
+.csx-3d-note{margin:14px 0 0;color:var(--v2-muted);font-size:13px}
