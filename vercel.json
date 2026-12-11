@@ -2,5 +2,5 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": "nextjs",
   "installCommand": "npm ci --include=dev",
-  "buildCommand": "npm run build"
+  "buildCommand": "echo BUILD_DIRECTORY && pwd && echo NPM_PROJECT_ROOT && npm prefix && npm run build && echo BUILD_MANIFEST_LOCATIONS && find /vercel/path0 -maxdepth 5 -name routes-manifest.json"
 }
