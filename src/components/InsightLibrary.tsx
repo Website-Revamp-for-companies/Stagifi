@@ -1,9 +1,9 @@
 "use client";
-/* eslint-disable @next/next/no-img-element */
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { insights } from "@/lib/insights";
 import { pictures, rooms } from "@/lib/experience";
+import Img from "@/components/Img";
 
 /** Cover image for each insight category. */
 const covers: Record<string, string> = {
@@ -57,7 +57,7 @@ export default function InsightLibrary({ focus }: { focus?: string }) {
       <div className="rs-grid">
         {shown.map((i, j) => (
           <article key={i.slug} id={i.slug} className={`rs-card ${target?.slug === i.slug ? "is-target" : ""}`}>
-            <div className="v2-card-media"><img src={covers[i.category] ?? pictures.render} alt="" loading="lazy" /><span className="rs-chip">{i.category}</span></div>
+            <div className="v2-card-media"><Img src={covers[i.category] ?? pictures.render} alt="" sizes="(max-width: 700px) 94vw, (max-width: 1100px) 50vw, 34vw" /><span className="rs-chip">{i.category}</span></div>
             <div className="rs-card-body">
               <p className="v2-card-index">Guide {String(j + 1).padStart(2, "0")}</p>
               <h3>{i.title}</h3>

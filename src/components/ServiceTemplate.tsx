@@ -49,7 +49,7 @@ export type ServicePageData = {
  * grey CTA band, "More Services" slider.
  */
 export default function ServiceTemplate({ d }: { d: ServicePageData }) {
-  const more = d.moreServices ?? ["download-4.png", "download.png", "download-1.png", "download-2.png", "download-3.png"].map((f) => `${U}/${f}`);
+  const more = d.moreServices ?? ["download-4.webp", "download.png", "download-1.png", "download-2.webp", "download-3.webp"].map((f) => `${U}/${f}`);
   return (
     <>
       <Section pad="py-20">

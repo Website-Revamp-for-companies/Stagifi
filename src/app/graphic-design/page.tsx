@@ -27,7 +27,7 @@ export default function Page() {
         ),
         ctaText:
           "From concept to creation, our graphic design services bring your brand’s vision to life with eye-catching visuals that make a lasting impression. Elevate your identity with designs tailored to your unique style.",
-        moreServices: ["download.png", "download-1.png", "download-2.png", "download-3.png", "download-4.png"].map((f) => `${U}/${f}`),
+        moreServices: ["download.png", "download-1.png", "download-2.webp", "download-3.webp", "download-4.webp"].map((f) => `${U}/${f}`),
       }}
     />
   );

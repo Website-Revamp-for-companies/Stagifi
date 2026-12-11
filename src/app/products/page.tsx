@@ -1,10 +1,10 @@
-/* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
 import type { CSSProperties } from "react";
 import Link from "next/link";
 import { HeroMotion } from "@/components/Intro";
 import { PhraseMarquee } from "@/components/PhraseMarquee";
 import SReveal from "@/components/SReveal";
+import Img from "@/components/Img";
 
 export const metadata: Metadata = {
   title: "Real Estate Technology Products | Stagifi",
@@ -51,8 +51,8 @@ export default function ProductsPage() {
           <p className="lux-lead lux-a">Explore intelligent platforms that help real estate professionals uncover opportunities, manage daily operations and make better-informed decisions.</p>
           <div className="v2-button-row lux-actions lux-a"><Link className="v2-button" href="/book-a-demo/">Book a Product Demo <span aria-hidden>↗</span></Link><a className="v2-button v2-button-secondary" href="#compare">Compare Products <span aria-hidden>↓</span></a></div>
           <div className="lux-stage lux-a"><div className="lux-visual lux-duo">
-            <figure><img src="/listingiq-banners/listingiq-1.webp" alt="ListingIQ: leads that are ready to close" /><figcaption>ListingIQ</figcaption></figure>
-            <figure><img src="/home-cards/agent-hub.webp" alt="Agent Hub workspace" /><figcaption>Agent Hub</figcaption></figure>
+            <figure><Img src="/listingiq-banners/listingiq-1.webp" alt="ListingIQ: leads that are ready to close" sizes="(max-width: 900px) 50vw, 34vw" loading="eager" /><figcaption>ListingIQ</figcaption></figure>
+            <figure><Img src="/home-cards/agent-hub.webp" alt="Agent Hub workspace" sizes="(max-width: 900px) 50vw, 34vw" loading="eager" /><figcaption>Agent Hub</figcaption></figure>
           </div></div>
         </div>
       </HeroMotion>
@@ -64,7 +64,7 @@ export default function ProductsPage() {
         <div className="pp-rows">
           {products.map((p, i) => (
             <article key={p.name} className={`pp-row ${i % 2 ? "is-flip" : ""}`}>
-              <Link href={p.href} className="pp-media" data-reveal={i % 2 ? "right" : "left"} aria-label={p.cta}><img src={p.img} alt={p.alt} loading="lazy" /><span className="pp-badge">{p.index}</span></Link>
+              <Link href={p.href} className="pp-media" data-reveal={i % 2 ? "right" : "left"} aria-label={p.cta}><Img src={p.img} alt={p.alt} sizes="(max-width: 900px) 94vw, 50vw" /><span className="pp-badge">{p.index}</span></Link>
               <div className="pp-copy" data-reveal={i % 2 ? "left" : "right"} style={d(120)}>
                 <p className="v2-card-index">{p.index} / {p.kicker}</p>
                 <h3>{p.name}</h3>
@@ -83,7 +83,7 @@ export default function ProductsPage() {
         <div className="v2-workflow">
           {screens.map((s, i) => (
             <article key={s.title} data-reveal="up" style={d(i * 110)}>
-              <div className="v2-card-media"><img src={s.img} alt={`ListingIQ ${s.title.toLowerCase()} screen`} loading="lazy" /></div>
+              <div className="v2-card-media"><Img src={s.img} alt={`ListingIQ ${s.title.toLowerCase()} screen`} sizes="(max-width: 700px) 94vw, (max-width: 1100px) 50vw, 34vw" /></div>
               <div><b>{String(i + 1).padStart(2, "0")} / ListingIQ</b><h3>{s.title}</h3><p>{s.body}</p></div>
             </article>
           ))}
@@ -95,7 +95,7 @@ export default function ProductsPage() {
         <div className="v2-capability-grid">
           {startingPoints.map((s, i) => (
             <Link key={s.need} href={s.href} className="v2-capability-card" data-reveal="up" style={d(i * 110)}>
-              <div className="v2-card-media"><img src={s.img} alt={s.alt} loading="lazy" /><span>{String(i + 1).padStart(2, "0")}</span></div>
+              <div className="v2-card-media"><Img src={s.img} alt={s.alt} sizes="(max-width: 700px) 94vw, (max-width: 1100px) 50vw, 34vw" /><span>{String(i + 1).padStart(2, "0")}</span></div>
               <div className="v2-capability-body"><p>{s.need}</p><h3>{s.answer}</h3><b aria-hidden>↗</b></div>
             </Link>
           ))}

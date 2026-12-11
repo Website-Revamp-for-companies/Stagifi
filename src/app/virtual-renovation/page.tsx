@@ -7,8 +7,8 @@ import { servicePrices } from "@/lib/site";
 
 export const metadata: Metadata = { title: "Virtual Renovation - STAGIFI" };
 
-const A = "/images/services/virtual-renovation/download-4.png";
-const B = "/images/services/virtual-renovation/download-6.png";
+const A = "/images/services/virtual-renovation/download-4.webp";
+const B = "/images/services/virtual-renovation/download-6.webp";
 
 export default function Page() {
   return (

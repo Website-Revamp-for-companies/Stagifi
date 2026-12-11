@@ -91,7 +91,7 @@ export const productsMenu: MegaGroup[] = [
     title: "Solutions", subtitle: "Outcomes for real estate teams", accent: "#1b9fd1",
     items: [
       { label: "Lead Generation", href: "/solutions/lead-generation/", description: "Seller intelligence & prospecting", image: "/home-cards/lead-generation.webp" },
-      { label: "Brokerage Operations", href: "/solutions/brokerage-operations/", description: "Run the office with less admin", image: "/solution-graphics/brokerage-operations.png" },
+      { label: "Brokerage Operations", href: "/solutions/brokerage-operations/", description: "Run the office with less admin", image: "/solution-graphics/brokerage-operations.webp" },
       { label: "Property Marketing", href: "/solutions/property-marketing/", description: "Listings that stand out everywhere", image: "/home-cards/property-marketing.webp" },
       { label: "AI & Workflow Automation", href: "/solutions/ai-automation/", description: "Automate follow-ups and busywork", image: "/home-cards/ai-automation.webp" },
       { label: "Immersive Experiences", href: "/solutions/immersive-experiences/", description: "3D, VR and virtual tours", image: "/home-cards/immersive.webp" },

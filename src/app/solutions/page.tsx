@@ -1,10 +1,10 @@
-/* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
 import type { CSSProperties } from "react";
 import Link from "next/link";
 import { HeroMotion } from "@/components/Intro";
 import { PhraseMarquee } from "@/components/PhraseMarquee";
 import SReveal from "@/components/SReveal";
+import Img from "@/components/Img";
 
 export const metadata: Metadata = {
   title: "PropTech Solutions for Real Estate Businesses | Stagifi",
@@ -38,7 +38,7 @@ export default function SolutionsPage() {
           <p className="lux-lead lux-a">Find the right combination of proprietary products, AI-enabled workflows and specialized services for your business.</p>
           <div className="v2-button-row lux-actions lux-a"><Link className="v2-button" href="/contact/">Discuss Your Requirements <span aria-hidden>↗</span></Link><a className="v2-button v2-button-secondary" href="#solutions">Explore Solutions <span aria-hidden>↓</span></a></div>
           <div className="lux-stage lux-a"><div className="lux-visual lux-mosaic">
-            {solutions.map((s) => <figure key={s.title}><img src={s.img} alt="" /><figcaption>{s.title}</figcaption></figure>)}
+            {solutions.map((s) => <figure key={s.title}><Img src={s.img} alt="" sizes="(max-width: 900px) 50vw, 40vw" loading="eager" /><figcaption>{s.title}</figcaption></figure>)}
           </div></div>
         </div>
       </HeroMotion>
@@ -50,7 +50,7 @@ export default function SolutionsPage() {
         <div className="sl-bento">
           {solutions.map((s, i) => (
             <Link key={s.title} href={s.href} className={`sl-tile ${i === 0 ? "is-feature" : ""}`} data-reveal="up" style={d((i % 3) * 110)}>
-              <img src={s.img} alt={s.alt} loading="lazy" />
+              <Img src={s.img} alt={s.alt} sizes="(max-width: 700px) 94vw, (max-width: 1100px) 50vw, 60vw" />
               <div className="sl-tile-copy">
                 <span className="sl-tile-tag">{String(i + 1).padStart(2, "0")} · {s.tag}</span>
                 <h3>{s.title}</h3>

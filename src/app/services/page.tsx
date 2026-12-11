@@ -1,4 +1,3 @@
-/* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
 import type { CSSProperties } from "react";
 import Link from "next/link";
@@ -8,6 +7,7 @@ import StagingShowcase from "@/components/StagingShowcase";
 import SReveal from "@/components/SReveal";
 import { servicePrices, services } from "@/lib/site";
 import { pictures, rooms } from "@/lib/experience";
+import Img from "@/components/Img";
 
 export const metadata: Metadata = {
   title: "Real Estate Technology & Digital Services | Stagifi",
@@ -71,7 +71,7 @@ export default function ServicesPage() {
           <div className="v2-button-row lux-actions lux-a"><a className="v2-button" href="#services">Find Your Service <span aria-hidden>↓</span></a><Link className="v2-button v2-button-secondary" href="/contact/">Discuss a Project <span aria-hidden>↗</span></Link></div>
           <div className="lux-stage lux-a"><div className="lux-visual lux-mosaic">
             {["/virtual-staging/", "/3d-architectural-visualization/", "/custom-software-development/", "/virtual-renovation/", "/digital-marketing/"].map((href) => (
-              <figure key={href}><img src={visuals[href].img} alt="" /><figcaption>{byHref.get(href)?.label}</figcaption></figure>
+              <figure key={href}><Img src={visuals[href].img} alt="" sizes="(max-width: 900px) 50vw, 40vw" loading="eager" /><figcaption>{byHref.get(href)?.label}</figcaption></figure>
             ))}
           </div></div>
         </div>
@@ -89,7 +89,7 @@ export default function ServicesPage() {
                 if (!s) return null;
                 return (
                   <Link key={href} href={href} className={`sl-tile ${i === 0 ? "is-feature" : ""}`} data-reveal="up" style={d((i % 3) * 110)}>
-                    <img src={visuals[href].img} alt={`${s.label} example`} loading="lazy" />
+                    <Img src={visuals[href].img} alt={`${s.label} example`} sizes="(max-width: 700px) 94vw, (max-width: 1100px) 50vw, 60vw" />
                     <div className="sl-tile-copy">
                       <span className="sl-tile-tag">{visuals[href].tag}</span>
                       {servicePrices[href] && <span className="sl-tile-tag sl-tile-price">{servicePrices[href].short}</span>}

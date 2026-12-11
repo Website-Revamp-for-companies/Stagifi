@@ -70,9 +70,9 @@ const products: Record<string, ProductData> = {
       { title: "Handoff", text: "Bring a qualified lead to your team with the conversation and context intact." },
     ],
     gallery: [
-      { src: "/listingiq-screens/lead-pool-private.png", alt: "Anonymized ListingIQ lead pool", label: "Lead signals" },
-      { src: "/listingiq-screens/campaigns-private.png", alt: "Anonymized ListingIQ campaign testing workspace", label: "A/B testing" },
-      { src: "/listingiq-screens/followups-private.png", alt: "Anonymized ListingIQ nurture conversation", label: "Nurture and handoff" },
+      { src: "/listingiq-screens/lead-pool-private.webp", alt: "Anonymized ListingIQ lead pool", label: "Lead signals" },
+      { src: "/listingiq-screens/campaigns-private.webp", alt: "Anonymized ListingIQ campaign testing workspace", label: "A/B testing" },
+      { src: "/listingiq-screens/followups-private.webp", alt: "Anonymized ListingIQ nurture conversation", label: "Nurture and handoff" },
     ],
     galleryTitle: "One continuous seller journey.",
     galleryText: "Move from discovery to experimentation and conversation without losing the history behind the opportunity.",
@@ -89,7 +89,7 @@ const products: Record<string, ProductData> = {
     eyebrow: "Agent Hub / Unified Real Estate Operations",
     title: "All your real estate work. One simple Agent Hub.",
     intro: "Centralize the tools, apps and workflows your team uses every day. Automate repetitive, time-consuming tasks and manage leads, listings, marketing, clients and team operations from one clear dashboard.",
-    heroImage: "/product-graphics/agent-hub.png",
+    heroImage: "/product-graphics/agent-hub.webp",
     heroAlt: "Conceptual Agent Hub dashboard connecting real estate apps and automated workflows",
     signal: "One connected starting point for agents, teams and brokerage leaders",
     challenges: [
@@ -114,7 +114,7 @@ const products: Record<string, ProductData> = {
       { title: "Operate", text: "Give the team one clear place to start, act and understand what needs attention." },
     ],
     gallery: [
-      { src: "/product-graphics/agent-hub.png", alt: "Agent Hub unified dashboard concept", label: "Unified dashboard" },
+      { src: "/product-graphics/agent-hub.webp", alt: "Agent Hub unified dashboard concept", label: "Unified dashboard" },
     ],
     galleryTitle: "A simpler front door to the whole business.",
     galleryText: "The Hub does not ask your team to remember where everything lives. It brings the relevant apps, resources and workflows into one clear operating layer. Connection depth and automation depend on the systems and permissions available.",
@@ -147,7 +147,7 @@ export default function ProductLandingPage({ route }: { route: string }) {
             <div className="sl-actions"><Link href={leadLinks.demo(product.name as "ListingIQ" | "Agent Hub")} className="v2-button">Book a Demo <FaArrowRight aria-hidden /></Link><a href="#product-capabilities" className="v2-button v2-button-secondary">Explore the Product</a></div>
             <p className="sl-signal"><FaCheck aria-hidden /> {product.signal}</p>
           </div>
-          <figure className={`pl-hero-visual sl-reveal ${product.heroClass ?? ""}`}><Image src={product.heroImage} alt={product.heroAlt} width={1760} height={920} priority sizes="(max-width: 900px) 92vw, 52vw" /></figure>
+          <figure className={`pl-hero-visual sl-reveal ${product.heroClass ?? ""}`}><Image src={product.heroImage} alt={product.heroAlt} width={1760} height={920} priority sizes="(max-width: 900px) 92vw, 52vw" unoptimized={product.heroImage.includes("/listingiq-banners/")} /></figure>
         </div>
       </section>
 

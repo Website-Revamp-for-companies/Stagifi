@@ -4,6 +4,7 @@ import { ImageCarousel } from "@/components/Carousels";
 import LeadBand from "@/components/LeadBand";
 import { leadLinks } from "@/lib/site";
 import { LivePreviewSection, PageHero, ProcessSection, TestimonialsSection } from "@/components/sections";
+import ResponsiveImg from "@/components/Img";
 
 export const metadata: Metadata = { title: "3D Architectural Visualization - STAGIFI" };
 
@@ -19,8 +20,8 @@ const steps = [
 ];
 
 function Img({ src, className = "" }: { src: string; className?: string }) {
-  // eslint-disable-next-line @next/next/no-img-element
-  return <img src={src} alt="" loading="lazy" className={`h-full w-full object-cover ${className}`} />;
+   
+  return <ResponsiveImg src={src} alt="" className={`h-full w-full object-cover ${className}`} sizes="(max-width: 900px) 94vw, 50vw" />;
 }
 
 export default function Page() {
@@ -51,10 +52,10 @@ export default function Page() {
           <SectionTitle lh="leading-[40px]">Exterior Renders</SectionTitle>
           <div className="mx-auto grid max-w-[1260px] gap-5 pt-5 md:grid-cols-2">
             <div className="grid gap-5">
-              <Img src={`${C}/er1.png`} />
-              <Img src={`${C}/er2.png`} />
+              <Img src={`${C}/er1.webp`} />
+              <Img src={`${C}/er2.webp`} />
             </div>
-            <Img src={`${C}/er3.png`} />
+            <Img src={`${C}/er3.webp`} />
           </div>
         </Container>
       </Section>
@@ -63,7 +64,7 @@ export default function Page() {
         <Container>
           <SectionTitle lh="leading-[40px]">Interior Renders</SectionTitle>
           <div className="mx-auto grid max-w-[1380px] items-stretch gap-5 pt-5 md:grid-cols-[447fr_402fr_447fr]">
-            <Img src={`${C}/ir1_21501adbe.png`} />
+            <Img src={`${C}/ir1_21501adbe.webp`} />
             <div className="grid gap-5">
               <Img src={`${C}/LivingRoomCam21.jpg`} />
               <Img src={`${U}/ir3.webp`} />

@@ -1,4 +1,3 @@
-/* eslint-disable @next/next/no-img-element */
 import type { CSSProperties } from "react";
 import Link from "next/link";
 import { HeroMotion } from "@/components/Intro";
@@ -7,6 +6,7 @@ import InsightLibrary from "@/components/InsightLibrary";
 import { insights } from "@/lib/insights";
 import { pictures, rooms } from "@/lib/experience";
 import SReveal from "@/components/SReveal";
+import Img from "@/components/Img";
 
 
 const d = (ms: number) => ({ "--d": `${ms}ms` }) as CSSProperties;
@@ -28,8 +28,8 @@ export default function ResourcesView({ focus }: { focus?: string }) {
           <p className="lux-lead lux-a">Practical guidance for property marketing, intelligent workflows and the technology shaping the real estate business.</p>
           <div className="v2-button-row lux-actions lux-a"><a className="v2-button" href="#library">Browse the Library <span aria-hidden>↓</span></a><Link className="v2-button v2-button-secondary" href="/help_support/">Get Support <span aria-hidden>↗</span></Link></div>
           <div className="lux-stage lux-a"><div className="lux-visual lux-duo">
-            <figure><img src={pictures.render} alt="Architectural interior visualization" /><figcaption>Property marketing</figcaption></figure>
-            <figure><img src="/home-cards/ai-automation.webp" alt="AI workflow interface" /><figcaption>AI in real estate</figcaption></figure>
+            <figure><Img src={pictures.render} alt="Architectural interior visualization" sizes="(max-width: 900px) 50vw, 34vw" loading="eager" /><figcaption>Property marketing</figcaption></figure>
+            <figure><Img src="/home-cards/ai-automation.webp" alt="AI workflow interface" sizes="(max-width: 900px) 50vw, 34vw" loading="eager" /><figcaption>AI in real estate</figcaption></figure>
           </div></div>
         </div>
       </HeroMotion>
@@ -46,7 +46,7 @@ export default function ResourcesView({ focus }: { focus?: string }) {
         <div className="v2-capability-grid">
           {more.map((s, i) => (
             <Link key={s.href} href={s.href} className="v2-capability-card" data-reveal="up" style={d(i * 110)}>
-              <div className="v2-card-media"><img src={s.img} alt={s.alt} loading="lazy" /><span>{String(i + 1).padStart(2, "0")}</span></div>
+              <div className="v2-card-media"><Img src={s.img} alt={s.alt} sizes="(max-width: 700px) 94vw, (max-width: 1100px) 50vw, 34vw" /><span>{String(i + 1).padStart(2, "0")}</span></div>
               <div className="v2-capability-body"><p>{s.need}</p><h3>{s.answer}</h3><b aria-hidden>↗</b></div>
             </Link>
           ))}

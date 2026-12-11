@@ -61,11 +61,13 @@ export default function BeforeAfter({
       aria-valuetext={`${Math.round(pos)}% before shown`}
       style={{ touchAction: "pan-y", cursor: "ew-resize" }}
     >
+      {/* Originals on purpose: staging comparisons are small, already-compressed WebPs (≈40 KB) that
+          re-encoding would only enlarge or soften. Lazy, so pages with many sliders load them as reached. */}
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={after} alt={altAfter} className="block h-full w-full object-cover" draggable={false} />
+      <img src={after} alt={altAfter} className="block h-full w-full object-cover" draggable={false} loading="lazy" decoding="async" />
       <div className="absolute inset-0" style={{ clipPath: `inset(0 ${100 - pos}% 0 0)` }}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={before} alt={altBefore} className="block h-full w-full object-cover" draggable={false} />
+        <img src={before} alt={altBefore} className="block h-full w-full object-cover" draggable={false} loading="lazy" decoding="async" />
       </div>
 
       {/* hover overlay + labels */}

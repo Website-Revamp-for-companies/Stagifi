@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { FaAngleDown, FaArrowRight, FaBars, FaTimes } from "react-icons/fa";
@@ -15,6 +16,13 @@ export default function Header() {
   const [expanded, setExpanded] = useState<string | null>(null);
   /** Label of the open mega menu, or null. */
   const [mega, setMega] = useState<string | null>(null);
+  /**
+   * Mega menus that have been opened at least once. A closed panel is only hidden with CSS
+   * (its links stay in the HTML for crawlers), so its thumbnails are not rendered and its
+   * links are not prefetched until the visitor first opens it. Without this every desktop
+   * page downloaded all ~40 menu images and prefetched every menu route on load.
+   */
+  const [megaSeen, setMegaSeen] = useState<ReadonlySet<string>>(() => new Set());
   const [logo, setLogo] = useState(SITE.logo);
   const closeTimer = useRef<number | undefined>(undefined);
   const headerRef = useRef<HTMLElement>(null);
@@ -31,6 +39,10 @@ export default function Header() {
     mo.observe(root, { attributes: true, attributeFilter: ["class"] });
     return () => mo.disconnect();
   }, []);
+
+  useEffect(() => {
+    if (mega && !megaSeen.has(mega)) setMegaSeen((seen) => new Set(seen).add(mega));
+  }, [mega, megaSeen]);
 
   // Close menus on navigation.
   useEffect(() => { setMega(null); setOpen(false); }, [pathname]);
@@ -90,6 +102,7 @@ export default function Header() {
 
         {mainNav.filter((item) => item.mega).map((item) => {
           const isOpen = mega === item.label;
+          const seen = isOpen || megaSeen.has(item.label);
           const groups = item.mega!;
           return (
             <div key={item.label} id={`v2-mega-${item.label.replace(/\W+/g, "-").toLowerCase()}`} className={`v2-mega ${isOpen ? "is-open" : ""}`} style={{ "--cols": groups.length } as React.CSSProperties} onMouseEnter={() => openMega(item.label)} onMouseLeave={closeMegaSoon} aria-hidden={!isOpen}>
@@ -102,10 +115,9 @@ export default function Header() {
                     <ul>
                       {group.items.map((it) => (
                         <li key={it.label}>
-                          <Link href={it.href} tabIndex={isOpen ? 0 : -1} className={pathname === norm(it.href) ? "current" : ""}>
+                          <Link href={it.href} prefetch={isOpen ? null : false} tabIndex={isOpen ? 0 : -1} className={pathname === norm(it.href) ? "current" : ""}>
                             <span className="v2-mega-thumb">
-                              {/* eslint-disable-next-line @next/next/no-img-element */}
-                              {it.image && <img src={it.image} alt="" loading="lazy" />}
+                              {it.image && seen && <Image src={it.image} alt="" width={46} height={46} sizes="46px" />}
                             </span>
                             <span className="v2-mega-text"><strong>{it.label}</strong><small>{it.description}</small>{it.price && <span className="v2-mega-price">{it.price}</span>}</span>
                             <FaArrowRight className="v2-mega-arrow" aria-hidden />
@@ -113,7 +125,7 @@ export default function Header() {
                         </li>
                       ))}
                     </ul>
-                    <Link href={group.cta.href} className="v2-mega-cta" tabIndex={isOpen ? 0 : -1}>{group.cta.label} <FaArrowRight aria-hidden /></Link>
+                    <Link href={group.cta.href} prefetch={isOpen ? null : false} className="v2-mega-cta" tabIndex={isOpen ? 0 : -1}>{group.cta.label} <FaArrowRight aria-hidden /></Link>
                   </section>
                 ))}
               </div>

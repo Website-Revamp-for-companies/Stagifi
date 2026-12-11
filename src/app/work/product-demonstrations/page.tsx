@@ -13,12 +13,12 @@ export const metadata: Metadata = {
 
 const S = "/listingiq-screens";
 const listingIQTour: TourStep[] = [
-  { id: "overview", label: "Overview", title: "See the whole pipeline at a glance.", text: "Campaigns, leads contacted, replies and pipeline outcomes on one dashboard, so you know where seller conversations stand today.", points: ["Campaign and reply performance", "Leads contacted, replied and qualified", "Pipeline outcomes for the workspace"], src: `${S}/overview-private.png`, alt: "ListingIQ overview dashboard with campaign, reply and pipeline totals" },
-  { id: "lead-pool", label: "Lead Pool", title: "Bring every potential seller into one list.", text: "Import your database, filter by stage, owner or score, and pick the leads worth reaching out to now.", points: ["Drag and drop CSV or Excel import", "Filters for stage, owner and score", "Bulk selection for campaigns"], src: `${S}/lead-pool-private.png`, alt: "ListingIQ lead pool table with sample leads, scores and stages" },
-  { id: "lead-map", label: "Lead Map", title: "Find seller opportunities by neighborhood.", text: "Switch the lead pool to a map to see where opportunities cluster and draw an area to focus a campaign.", points: ["Clustered map of your lead pool", "Draw a polygon to select an area", "Apply the map area as a filter"], src: `${S}/lead-map-private.png`, alt: "ListingIQ lead map with clusters of leads across a city" },
-  { id: "persona", label: "AI Persona", title: "Outreach that sounds like you.", text: "Build your AI Persona from a short questionnaire so messages keep your tone, answers and way of talking to sellers.", points: ["Guided Persona template", "Upload the completed document", "Preview and apply before sending"], src: `${S}/persona-private.png`, alt: "ListingIQ screen for creating an AI Persona document in four steps" },
-  { id: "campaigns", label: "Campaigns", title: "Test messages and keep what works.", text: "Run A/B variants side by side and compare sends, replies and reply rate before rolling out the winner.", points: ["A/B/n message variants", "Sends, replies and reply rate per variant", "Drafts and live campaigns in one place"], src: `${S}/campaigns-private.png`, alt: "ListingIQ campaigns list comparing A and B variants by reply rate" },
-  { id: "follow-ups", label: "Follow-ups", title: "Hand qualified sellers to your team with context.", text: "Every conversation keeps its history, status and next step, so the agent who takes over knows exactly where things stand.", points: ["Full conversation history per lead", "Status and suggested next step", "Hand off to the right agent"], src: `${S}/followups-private.png`, alt: "ListingIQ follow-up inbox with a sample seller conversation" },
+  { id: "overview", label: "Overview", title: "See the whole pipeline at a glance.", text: "Campaigns, leads contacted, replies and pipeline outcomes on one dashboard, so you know where seller conversations stand today.", points: ["Campaign and reply performance", "Leads contacted, replied and qualified", "Pipeline outcomes for the workspace"], src: `${S}/overview-private.webp`, alt: "ListingIQ overview dashboard with campaign, reply and pipeline totals" },
+  { id: "lead-pool", label: "Lead Pool", title: "Bring every potential seller into one list.", text: "Import your database, filter by stage, owner or score, and pick the leads worth reaching out to now.", points: ["Drag and drop CSV or Excel import", "Filters for stage, owner and score", "Bulk selection for campaigns"], src: `${S}/lead-pool-private.webp`, alt: "ListingIQ lead pool table with sample leads, scores and stages" },
+  { id: "lead-map", label: "Lead Map", title: "Find seller opportunities by neighborhood.", text: "Switch the lead pool to a map to see where opportunities cluster and draw an area to focus a campaign.", points: ["Clustered map of your lead pool", "Draw a polygon to select an area", "Apply the map area as a filter"], src: `${S}/lead-map-private.webp`, alt: "ListingIQ lead map with clusters of leads across a city" },
+  { id: "persona", label: "AI Persona", title: "Outreach that sounds like you.", text: "Build your AI Persona from a short questionnaire so messages keep your tone, answers and way of talking to sellers.", points: ["Guided Persona template", "Upload the completed document", "Preview and apply before sending"], src: `${S}/persona-private.webp`, alt: "ListingIQ screen for creating an AI Persona document in four steps" },
+  { id: "campaigns", label: "Campaigns", title: "Test messages and keep what works.", text: "Run A/B variants side by side and compare sends, replies and reply rate before rolling out the winner.", points: ["A/B/n message variants", "Sends, replies and reply rate per variant", "Drafts and live campaigns in one place"], src: `${S}/campaigns-private.webp`, alt: "ListingIQ campaigns list comparing A and B variants by reply rate" },
+  { id: "follow-ups", label: "Follow-ups", title: "Hand qualified sellers to your team with context.", text: "Every conversation keeps its history, status and next step, so the agent who takes over knows exactly where things stand.", points: ["Full conversation history per lead", "Status and suggested next step", "Hand off to the right agent"], src: `${S}/followups-private.webp`, alt: "ListingIQ follow-up inbox with a sample seller conversation" },
 ];
 
 const agentHubSteps = [
@@ -44,7 +44,7 @@ export default function Page() {
           </div>
           <figure className="pd-hero-screen">
             <div className="pt-chrome" aria-hidden><i /><i /><i /><span>ListingIQ · sample workspace</span></div>
-            <Image src={`${S}/overview-private.png`} alt="ListingIQ overview dashboard" width={1760} height={894} priority sizes="(max-width: 900px) 94vw, 56vw" />
+            <Image src={`${S}/overview-private.webp`} alt="ListingIQ overview dashboard" width={1760} height={894} priority sizes="(max-width: 900px) 94vw, 56vw" />
           </figure>
         </div>
       </section>
@@ -65,7 +65,7 @@ export default function Page() {
       <section className="pd-section pd-hub">
         <div className="v2-wrap pd-hub-grid">
           <figure className="pd-hub-visual">
-            <Image src="/product-graphics/agent-hub.png" alt="Concept of the Agent Hub dashboard connecting real estate apps" width={1536} height={1024} sizes="(max-width: 900px) 94vw, 48vw" />
+            <Image src="/product-graphics/agent-hub.webp" alt="Concept of the Agent Hub dashboard connecting real estate apps" width={1536} height={1024} sizes="(max-width: 900px) 94vw, 48vw" />
             <figcaption>Concept visual. The live demo shows your own connected apps.</figcaption>
           </figure>
           <div>

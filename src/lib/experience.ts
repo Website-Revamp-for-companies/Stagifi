@@ -4,8 +4,8 @@ export const pictures = {
   team: `${C}/about3.webp`,
   interior: `${C}/about2.webp`,
   vision: `${C}/about1.webp`,
-  architecture: `${C}/er1.png`,
-  architecture2: `${C}/er2.png`,
+  architecture: `${C}/er1.webp`,
+  architecture2: `${C}/er2.webp`,
   render: `${C}/LivingRoomCam21.jpg`,
   floor: `${U}/fp1.webp`,
 };

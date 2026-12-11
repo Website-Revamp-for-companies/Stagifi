@@ -1,4 +1,3 @@
-/* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
 import type { CSSProperties } from "react";
 import Link from "next/link";
@@ -7,6 +6,7 @@ import { PhraseMarquee } from "@/components/PhraseMarquee";
 import StagingShowcase from "@/components/StagingShowcase";
 import { cases, pictures, rooms } from "@/lib/experience";
 import SReveal from "@/components/SReveal";
+import Img from "@/components/Img";
 
 export const metadata: Metadata = {
   title: "Our Work | Stagifi",
@@ -52,8 +52,8 @@ export default function WorkPage() {
           <p className="lux-lead lux-a">From intelligent software to immersive property visualization, explore how our work translates into real estate experiences.</p>
           <div className="v2-button-row lux-actions lux-a"><a className="v2-button" href="#portfolio">Explore the Work <span aria-hidden>↓</span></a><Link className="v2-button v2-button-secondary" href="/contact/">Discuss a Project <span aria-hidden>↗</span></Link></div>
           <div className="lux-stage lux-a"><div className="lux-visual lux-mosaic">
-            {categories.map((c) => <figure key={c.href}><img src={c.img} alt="" /><figcaption>{c.name}</figcaption></figure>)}
-            <figure><img src={cases[2].image} alt="" /><figcaption>{cases[2].name}</figcaption></figure>
+            {categories.map((c) => <figure key={c.href}><Img src={c.img} alt="" sizes="(max-width: 900px) 50vw, 26vw" loading="eager" /><figcaption>{c.name}</figcaption></figure>)}
+            <figure><Img src={cases[2].image} alt="" sizes="(max-width: 900px) 50vw, 26vw" loading="eager" /><figcaption>{cases[2].name}</figcaption></figure>
           </div></div>
         </div>
       </HeroMotion>
@@ -65,7 +65,7 @@ export default function WorkPage() {
         <div className="pp-rows">
           {categories.map((c, i) => (
             <article key={c.href} className={`pp-row ${i % 2 ? "is-flip" : ""}`}>
-              <Link href={c.href} className="pp-media" data-reveal={i % 2 ? "right" : "left"} aria-label={c.cta}><img src={c.img} alt={c.alt} loading="lazy" /><span className="pp-badge">{String(i + 1).padStart(2, "0")}</span></Link>
+              <Link href={c.href} className="pp-media" data-reveal={i % 2 ? "right" : "left"} aria-label={c.cta}><Img src={c.img} alt={c.alt} sizes="(max-width: 900px) 94vw, 50vw" /><span className="pp-badge">{String(i + 1).padStart(2, "0")}</span></Link>
               <div className="pp-copy" data-reveal={i % 2 ? "left" : "right"} style={d(120)}>
                 <p className="v2-card-index">{String(i + 1).padStart(2, "0")} / {c.kicker}</p>
                 <h3>{c.name}</h3>
@@ -84,7 +84,7 @@ export default function WorkPage() {
         <div className="v2-capability-grid">
           {cases.map((c, i) => (
             <Link key={c.href} href={c.href} className="v2-capability-card" data-reveal="up" style={d(i * 110)}>
-              <div className="v2-card-media"><img src={c.image} alt={`${c.name}, Chicago`} loading="lazy" /><span>{String(i + 1).padStart(2, "0")}</span></div>
+              <div className="v2-card-media"><Img src={c.image} alt={`${c.name}, Chicago`} sizes="(max-width: 700px) 94vw, (max-width: 1100px) 50vw, 34vw" /><span>{String(i + 1).padStart(2, "0")}</span></div>
               <div className="v2-capability-body"><p>{c.address}</p><h3>{c.name}</h3><b aria-hidden>↗</b></div>
             </Link>
           ))}

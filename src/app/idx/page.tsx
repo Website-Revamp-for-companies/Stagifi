@@ -33,7 +33,7 @@ export default function Page() {
           </>
         ),
         ctaText: "Unlock the full potential of your real estate business with a professionally designed, IDX-integrated website.",
-        moreServices: ["download.png", "download-1.png", "download-2.png", "download-3.png", "download-4.png"].map((f) => `${U}/${f}`),
+        moreServices: ["download.png", "download-1.png", "download-2.webp", "download-3.webp", "download-4.webp"].map((f) => `${U}/${f}`),
       }}
     />
   );
