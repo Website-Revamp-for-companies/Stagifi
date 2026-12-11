@@ -39,7 +39,8 @@
   radial-gradient(circle at 80% 70%,rgba(34,181,230,.28),transparent 32%);animation:csx-wander 18s ease-in-out infinite alternate}
 .csx-stats li{position:relative;padding-left:18px}
 .csx-stats li::before{content:"";position:absolute;left:0;top:4px;bottom:4px;width:2px;border-radius:2px;background:linear-gradient(180deg,#fff,rgba(255,255,255,.15))}
-.csx-stats strong{font-variant-numeric:tabular-nums}
+.cs-stats.csx-stats ul{grid-template-columns:repeat(5,minmax(0,1fr))}
+.csx-stats strong{font-variant-numeric:tabular-nums;white-space:nowrap}
 /* CountUp renders spans inside the number: keep them out of the band's label styling. */
 .csx-stats strong .count-up,.csx-stats strong .count-up > span[aria-hidden]{display:inline;margin:0;font-size:inherit;opacity:1;white-space:pre}
 
@@ -127,7 +128,8 @@
 @keyframes csx-nudge{0%,100%{transform:translateX(-3px)}50%{transform:translateX(3px)}}
 
 /* ---------- Responsive ---------- */
-@media(max-width:1100px){.csx-badge-a{left:-6%}.csx-badge-b{right:-6%}}
+@media(max-width:1100px){.csx-badge-a{left:-6%}.csx-badge-b{right:-6%}.cs-stats.csx-stats ul{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:640px){.cs-stats.csx-stats ul{grid-template-columns:repeat(2,minmax(0,1fr))}.csx-stats li:first-child{grid-column:span 2}}
 @media(max-width:900px){
   .csx-hero .lux-video-shade{background:linear-gradient(180deg,color-mix(in srgb,var(--v2-bg) 88%,transparent) 0%,color-mix(in srgb,var(--v2-bg) 70%,transparent) 55%,var(--v2-bg) 100%)}
   .csx-badge-a{left:-4%}.csx-badge-b{right:-4%}

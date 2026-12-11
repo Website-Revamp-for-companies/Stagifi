@@ -14,10 +14,10 @@ export const spaceMatch = {
   photo: "/clients/michael-kang.jpg",
   headshot: "/clients/michael-kang-headshot.jpg",
   headline: "Stagifi is the reason SpaceMatch grew.",
-  shortQuote: "Once Stagifi was behind our marketing, our listings stopped looking like everyone else’s.",
+  shortQuote: "We turned concepts into sales to high-quality 3D visuals, our property was sold long before construction even started",
   quote: [
     "I’ll say it plainly: SpaceMatch’s growth runs on Stagifi.",
-    "Once Stagifi was behind our marketing, our listings stopped looking like everyone else’s. 3D visualization let us sell projects before the foundation was poured. Virtual staging turned vacant, stale listings into contracts in days. That success brought sellers, then investors, then agents. Our team grew from 8 agents to 22, with 600+ closed sales and 128 five-star reviews.",
+    "We turned concepts into sales to high-quality 3D visuals, our property was sold long before construction even started. 3D visualization let us sell projects before the foundation was poured. Virtual staging turned vacant, stale listings into contracts in days. That success brought sellers, then investors, then agents. Our team grew from 8 agents to 22, with 600+ closed sales and 128 five-star reviews.",
     "Every dollar of growth since then has Stagifi in it. That’s why I built it into a company, so other teams can do what we did.",
   ],
   stats: [
@@ -37,7 +37,7 @@ export const spaceMatch = {
  * 2026 is partial: CB closings to Oct 23; Real Broker closings since Nov 9 are not in the records.
  */
 export const spaceMatchYears = [
-  { year: 2014, sides: null, volume: null, agents: null, reviews: 0, milestones: ["Michael Kang enters real estate"] },
+  { year: 2014, sides: null, volume: null, agents: null, reviews: 0, milestones: ["Michael Kang enters real estate and connected with Stagifi"] },
   { year: 2015, sides: null, volume: null, agents: null, reviews: 0, milestones: ["First MLS closing"] },
   { year: 2016, sides: null, volume: null, agents: null, reviews: 0, milestones: [] },
   { year: 2017, sides: null, volume: null, agents: null, reviews: 0, milestones: [] },

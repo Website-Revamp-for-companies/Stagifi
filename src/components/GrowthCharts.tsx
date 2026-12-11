@@ -234,7 +234,7 @@ export default function GrowthCharts() {
             </Card>
           </div>
         )}
-        <p className="gc-note">* {partial.year} covers {partial.note} only, before the move to Real Broker; shown striped. A dash means no verified record. Sources are listed above.</p>
+        <p className="gc-note">* {partial.year} covers {partial.note} only, before the move to Real Broker; shown striped. A dash means no verified record.</p>
 
         <h3 className="gc-tl-title">Milestones</h3>
         <ol className="gc-timeline">

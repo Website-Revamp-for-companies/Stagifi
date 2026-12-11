@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import type React from "react";
 import Link from "next/link";
-import { WorkNav } from "@/components/Experience";
 import LeadBand from "@/components/LeadBand";
 import GrowthCharts from "@/components/GrowthCharts";
 import HeroVideo from "@/components/HeroVideo";
@@ -18,6 +17,9 @@ export const metadata: Metadata = {
   title: "Client Story: SpaceMatch Inc., Chicago | Stagifi",
   description: "How SpaceMatch Inc. grew from 37 to 168 closed sale sides a year and $231M+ in sales volume since 2021 with Stagifi virtual staging and 3D visualization.",
 };
+
+/** SpaceMatch only: the team grew from Michael alone to 23 agents. */
+const teamGrowth = { value: "1 → 23", label: "SpaceMatch team growth, agents" };
 
 const fairfield = cases.find((c) => c.href === "/work/fairfield-avenue-chicago/");
 
@@ -58,16 +60,13 @@ export default function Page() {
         </div>
       </section>
 
-      <WorkNav />
-
       <section className="cs-stats csx-stats" aria-label={`${s.company} results`}>
         <div className="v2-wrap">
-          <ul>{s.stats.map((x, n) => (
+          <ul>{[teamGrowth, ...s.stats].map((x, n) => (
             <li key={x.label} data-reveal="up" style={{ "--d": `${n * 110}ms` } as React.CSSProperties}>
               <strong><CountUp value={x.value} /></strong><span>{x.label}</span>
             </li>
           ))}</ul>
-          <p className="cs-source">{s.source}</p>
         </div>
       </section>
 
