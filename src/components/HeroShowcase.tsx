@@ -5,12 +5,12 @@ import Link from "next/link";
 import "./hero-showcase.css";
 
 /*
- * Home hero showcase: a glass app window that plays short scenes explaining what ListingIQ and
- * Agent Hub do. Scenes are built in code around real home photos and generated headshots; they are
+ * Home hero showcase: a glass app window that plays short scenes explaining what Agent Hub and
+ * ListingIQ do. Scenes are built in code around real home photos and generated headshots; they are
  * illustrations, not product screenshots, and follow the light/dark theme.
  *
  * Playback: the active step's progress bar is a CSS animation; when it ends the next scene plays
- * (after ListingIQ's last scene, Agent Hub starts, and so on). Hover or focus pauses it. Each scene
+ * (after Agent Hub's last scene, ListingIQ starts, and so on). Hover or focus pauses it. Each scene
  * remounts when shown, so its own animations replay. With reduced motion nothing animates, every
  * scene shows its finished state, and there is no autoplay.
  */
@@ -351,7 +351,8 @@ const agentHub: Product = {
   ],
 };
 
-const products = [listingIQ, agentHub];
+/** Agent Hub leads: it is the first tab and the first story to play. */
+const products = [agentHub, listingIQ];
 
 export default function HeroShowcase() {
   const [at, setAt] = useState({ p: 0, s: 0 });
