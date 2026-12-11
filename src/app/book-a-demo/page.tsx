@@ -3,6 +3,7 @@ import Link from "next/link";
 import Reveal from "@/components/Reveal";
 import DemoForm from "@/components/DemoForm";
 import HeroVideo from "@/components/HeroVideo";
+import { HERO_AERIAL } from "@/lib/media";
 import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -12,12 +13,12 @@ export const metadata: Metadata = {
 
 /** Real ListingIQ screens (sample workspace, anonymized data) for the moving reel. */
 const screens = [
-  { src: "/listingiq-screens/overview-private.png", label: "Overview" },
-  { src: "/listingiq-screens/lead-pool-private.png", label: "Lead Pool" },
-  { src: "/listingiq-screens/lead-map-private.png", label: "Lead Map" },
-  { src: "/listingiq-screens/persona-private.png", label: "AI Persona" },
-  { src: "/listingiq-screens/campaigns-private.png", label: "Campaigns" },
-  { src: "/listingiq-screens/followups-private.png", label: "Follow-ups" },
+  { src: "/listingiq-screens/overview-private.webp", label: "Overview" },
+  { src: "/listingiq-screens/lead-pool-private.webp", label: "Lead Pool" },
+  { src: "/listingiq-screens/lead-map-private.webp", label: "Lead Map" },
+  { src: "/listingiq-screens/persona-private.webp", label: "AI Persona" },
+  { src: "/listingiq-screens/campaigns-private.webp", label: "Campaigns" },
+  { src: "/listingiq-screens/followups-private.webp", label: "Follow-ups" },
 ];
 
 const expect = [
@@ -32,7 +33,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ p
   return (
     <>
       <section className="po-hero df-hero">
-        <HeroVideo src="/hero/chicago-aerial" poster="/hero/chicago-aerial-poster.jpg" />
+        <HeroVideo {...HERO_AERIAL} />
         <span className="po-hero-shade" aria-hidden />
         <div className="v2-wrap po-hero-grid">
           <div className="po-copy">

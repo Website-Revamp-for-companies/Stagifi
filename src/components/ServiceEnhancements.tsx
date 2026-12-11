@@ -1,6 +1,8 @@
-/* eslint-disable @next/next/no-img-element */
 import BeforeAfter from "./BeforeAfter";
+import DemoVideo from "./DemoVideo";
+import { PHARMA_DEMO } from "@/lib/media";
 import LivePreview from "./LivePreview";
+import Img from "./Img";
 import V2Testimonials from "./V2Testimonials";
 
 const U = "/images/services/gallery";
@@ -64,14 +66,14 @@ const serviceMedia: Record<string, ServiceMedia> = {
   },
   "/services/architectural-visualization/": {
     title: "Architecture presented before it is built",
-    gallery: [{ src: `${C}/er1.png`, alt: "Exterior architectural rendering" }, { src: `${C}/LivingRoomCam21.jpg`, alt: "Interior architectural rendering" }, { src: SG("fp2.webp"), alt: "Rendered 3D floor plan" }],
+    gallery: [{ src: `${C}/er1.webp`, alt: "Exterior architectural rendering" }, { src: `${C}/LivingRoomCam21.jpg`, alt: "Interior architectural rendering" }, { src: SG("fp2.webp"), alt: "Rendered 3D floor plan" }],
     tour: "/virtual-tour/3882-s-martin-luther-king-drive/index.html",
     process: process([["Share the project brief", "Provide plans, references, intended audience, output requirements and timeline."], ["Model the architecture", "Build the approved geometry and camera views from the supplied source information."], ["Apply materials and lighting", "Develop surfaces, landscaping, furnishings and lighting around the design intent."], ["Render and review", "Prepare review imagery, gather consolidated feedback and make agreed refinements."], ["Deliver final assets", "Export the approved stills, floor plans or interactive experience in the required formats."]]),
   },
   "/services/vr-simulations/": {
     title: "Interactive simulations designed around real workflows",
-    gallery: [{ src: `${C}/photo-1600607687939-ce8a6c25118c-1.webp`, alt: "Immersive simulated environment" }, { src: SG("3D_architectural_visualization_hero.webp"), alt: "Detailed virtual environment" }, { src: `${C}/ir1_21501adbe.png`, alt: "Interactive interior environment" }],
-    video: "/videos/Pharma_Demo_Stagifi_2_c3enmu.mp4",
+    gallery: [{ src: `${C}/photo-1600607687939-ce8a6c25118c-1.webp`, alt: "Immersive simulated environment" }, { src: SG("3D_architectural_visualization_hero.webp"), alt: "Detailed virtual environment" }, { src: `${C}/ir1_21501adbe.webp`, alt: "Interactive interior environment" }],
+    video: PHARMA_DEMO.src,
     process: process([["Define the learning objective", "Identify the real-world task, decisions, users and measurable training outcome."], ["Map the experience", "Translate the workflow into scenes, interactions, feedback and completion logic."], ["Build the simulation", "Create the environment, interface and interactive behaviors for the target hardware."], ["Test with users", "Validate usability, sequence accuracy, performance and the reporting experience."], ["Deploy and support", "Package the approved experience and provide agreed deployment guidance."]]),
   },
   "/services/software-development/": {
@@ -96,7 +98,7 @@ const serviceMedia: Record<string, ServiceMedia> = {
   },
   "/services/video-editing/": {
     title: "Video stories edited for attention and clarity",
-    gallery: [{ src: SG("vedio-editing-second-sec-995x1024.webp"), alt: "Professional video editing workspace" }, { src: SG("graphics-image-5-263x300.webp"), alt: "Branded video title design" }, { src: SG("download-3.png"), alt: "Real estate visual content" }],
+    gallery: [{ src: SG("vedio-editing-second-sec-995x1024.webp"), alt: "Professional video editing workspace" }, { src: SG("graphics-image-5-263x300.webp"), alt: "Branded video title design" }, { src: SG("download-3.webp"), alt: "Real estate visual content" }],
     process: process([["Brief the story", "Define the audience, channel, desired action, duration and reference style."], ["Review the footage", "Organize source material and identify the strongest sequence for the intended message."], ["Build the edit", "Shape pacing, transitions, graphics and narrative into a cohesive first cut."], ["Finish sound and color", "Balance audio, music, color and on-screen elements for consistent presentation."], ["Review and export", "Apply agreed feedback and deliver the approved formats for each destination."]]),
   },
 };
@@ -114,10 +116,10 @@ export default function ServiceEnhancements({ route }: { route: string }) {
 
       <section className="v2-service-media"><div className="v2-wrap"><p className="v2-eyebrow">Selected work</p><h2>{data.title}</h2>
         {data.comparison && <div className="v2-service-comparison"><BeforeAfter before={data.comparison.before} after={data.comparison.after} altBefore={data.comparison.beforeAlt} altAfter={data.comparison.afterAlt} className="v2-service-before-after" /><div><span>Interactive comparison</span><h3>Move the divider to explore the transformation.</h3><p>Every altered property image should be accurately disclosed when it is used in marketing.</p></div></div>}
-        <div className="v2-service-gallery">{data.gallery.map((image, index) => <figure key={image.src} className={index === 0 ? "featured" : ""}><img src={image.src} alt={image.alt} loading="lazy" /><figcaption>{image.alt}</figcaption></figure>)}</div>
+        <div className="v2-service-gallery">{data.gallery.map((image, index) => <figure key={image.src} className={index === 0 ? "featured" : ""}><Img src={image.src} alt={image.alt} sizes={index === 0 ? "(max-width: 900px) 94vw, 60vw" : "(max-width: 900px) 94vw, 34vw"} /><figcaption>{image.alt}</figcaption></figure>)}</div>
       </div></section>
 
-      {(data.tour || data.video) && <section className="v2-service-experience"><div className="v2-wrap"><p className="v2-eyebrow">Interactive experience</p><h2>{data.video ? "See the work in motion." : "Step inside the experience."}</h2><p>{data.video ? "Watch an approved Stagifi demonstration to understand how detailed environments and sequences come together." : "Open the approved tour and explore how space, navigation and presentation work together."}</p>{data.video ? <video controls preload="metadata" playsInline src={data.video} /> : <LivePreview src={data.tour!} />}</div></section>}
+      {(data.tour || data.video) && <section className="v2-service-experience"><div className="v2-wrap"><p className="v2-eyebrow">Interactive experience</p><h2>{data.video ? "See the work in motion." : "Step inside the experience."}</h2><p>{data.video ? "Watch an approved Stagifi demonstration to understand how detailed environments and sequences come together." : "Open the approved tour and explore how space, navigation and presentation work together."}</p>{data.video ? <DemoVideo src={data.video} poster={PHARMA_DEMO.poster} label="Stagifi interactive simulation demonstration" /> : <LivePreview src={data.tour!} />}</div></section>}
 
       <section className="v2-service-process"><div className="v2-wrap"><p className="v2-eyebrow">Our process</p><h2>A clear path from brief to delivery.</h2><div className="v2-process-grid">{data.process.map((step, index) => <article key={step.title}><span>{String(index + 1).padStart(2, "0")}</span><h3>{step.title}</h3><p>{step.text}</p></article>)}</div></div></section>
 

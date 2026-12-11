@@ -3,6 +3,7 @@ import Reveal from "@/components/Reveal";
 import OrderForm from "@/components/OrderForm";
 import ProofStrip from "@/components/ProofStrip";
 import HeroVideo from "@/components/HeroVideo";
+import { HERO_AERIAL } from "@/lib/media";
 import BeforeAfter from "@/components/BeforeAfter";
 import { SITE } from "@/lib/site";
 import { portfolio } from "@/lib/portfolio";
@@ -27,7 +28,7 @@ export default function Page() {
   return (
     <>
       <section className="po-hero">
-        <HeroVideo src="/hero/chicago-aerial" poster="/hero/chicago-aerial-poster.jpg" />
+        <HeroVideo {...HERO_AERIAL} />
         <span className="po-hero-shade" aria-hidden />
         <div className="v2-wrap po-hero-grid">
           <div className="po-copy">

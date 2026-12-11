@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import DemoVideo from "@/components/DemoVideo";
+import { PHARMA_DEMO } from "@/lib/media";
 import Reveal from "@/components/Reveal";
 import { Badge, Button, Container, Rich, Section, SectionTitle } from "@/components/ui";
 
@@ -115,11 +117,11 @@ export default function Page() {
             </p>
           </Reveal>
           <div className="mt-6 overflow-hidden rounded-[21px] border-[3px] border-primary">
-            <video
-              controls
-              preload="metadata"
-              className="block w-full"
-              src="/videos/Pharma_Demo_Stagifi_2_c3enmu.mp4"
+            <DemoVideo
+              className="block h-auto w-full"
+              src={PHARMA_DEMO.src}
+              poster={PHARMA_DEMO.poster}
+              label="Walkthrough of the Stagifi VR pharmaceutical training simulation"
             />
           </div>
         </div>

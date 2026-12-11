@@ -9,10 +9,12 @@ import HeroShowcase from "@/components/HeroShowcase";
 import V2Testimonials from "@/components/V2Testimonials";
 import { HeroMotion } from "@/components/Intro";
 import HeroVideo from "@/components/HeroVideo";
+import { HERO_AERIAL } from "@/lib/media";
 import { PhraseMarquee } from "@/components/PhraseMarquee";
 import { clientLogos } from "@/lib/site";
 import { cases, pictures, rooms } from "@/lib/experience";
 import SReveal from "@/components/SReveal";
+import Img from "@/components/Img";
 
 export const metadata: Metadata = {
   title: "Stagifi | AI-Powered PropTech Products & Real Estate Solutions",
@@ -48,7 +50,7 @@ const capabilities = [
 export default function Home() {
   return (
     <div className="v2-home">
-      <HeroMotion className="v2-home-hero lux-has-video"><HeroVideo src="/hero/chicago-aerial" poster="/hero/chicago-aerial-poster.jpg" /><div className="lux-bg" aria-hidden><span className="lux-orb lux-orb-a" /><span className="lux-orb lux-orb-b" /><span className="lux-grid" /></div>
+      <HeroMotion className="v2-home-hero lux-has-video"><HeroVideo {...HERO_AERIAL} /><div className="lux-bg" aria-hidden><span className="lux-orb lux-orb-a" /><span className="lux-orb lux-orb-b" /><span className="lux-grid" /></div>
         <div className="v2-wrap lux-inner" id="home">
           <p className="lux-kicker lux-a"><span />PropTech · AI · Proprietary Platforms<span /></p>
           <h1 className="lux-title"><span className="lux-line"><span>Intelligence</span></span><span className="lux-line"><span>Behind <em>Real Estate.</em></span></span></h1>
@@ -62,7 +64,7 @@ export default function Home() {
       <PhraseMarquee label="What Stagifi delivers" items={pillars} />
 
       <SReveal className="v2-service-about v2-screen" id="about"><div className="v2-wrap">
-        <div className="v2-img-frame" data-reveal="left"><img src={pictures.team} alt="Stagifi team at work" loading="lazy" /></div>
+        <div className="v2-img-frame" data-reveal="left"><Img src={pictures.team} alt="Stagifi team at work" sizes="(max-width: 900px) 94vw, 50vw" style={{ width: "100%" }} /></div>
         <div data-reveal="right" style={d(120)}>
           <p className="v2-eyebrow">About Stagifi</p>
           <h2 className="v2-heading">Real estate expertise. <span className="v2-grad">Technology-driven</span> thinking.</h2>
@@ -78,7 +80,7 @@ export default function Home() {
         <div className="v2-product-grid">
           {products.map((p, i) => (
             <article key={p.name} className="v2-product-card" data-reveal="up" style={d(i * 140)}>
-              <div className="v2-card-media"><img src={p.img} alt={p.alt} loading="lazy" /></div>
+              <div className="v2-card-media"><Img src={p.img} alt={p.alt} sizes="(max-width: 900px) 94vw, 50vw" /></div>
               <div className="v2-product-body">
                 <p className="v2-card-index">{p.index}</p><h3>{p.name}</h3><h4>{p.tagline}</h4><p>{p.body}</p>
                 <Link className="v2-card-link" href={p.href}>{p.cta} <span aria-hidden>↗</span></Link>
@@ -95,7 +97,7 @@ export default function Home() {
         <div className="v2-capability-grid">
           {capabilities.map((c, i) => (
             <Link key={c.title} href={c.href} className="v2-capability-card" data-reveal="up" style={d((i % 3) * 110)}>
-              <div className="v2-card-media"><img src={c.img} alt={c.alt} loading="lazy" /><span>{String(i + 1).padStart(2, "0")}</span></div>
+              <div className="v2-card-media"><Img src={c.img} alt={c.alt} sizes="(max-width: 700px) 94vw, (max-width: 1100px) 50vw, 34vw" /><span>{String(i + 1).padStart(2, "0")}</span></div>
               <div className="v2-capability-body"><h3>{c.title}</h3><p>{c.body}</p><b aria-hidden>↗</b></div>
             </Link>
           ))}
@@ -107,11 +109,11 @@ export default function Home() {
         <div className="v2-section-head" data-reveal="up"><p className="v2-eyebrow">Explore further</p><h2 className="v2-heading">See the work. <span className="v2-grad">Learn the thinking.</span></h2><p className="v2-section-intro">Real projects that show what our technology delivers, and practical guides on the ideas behind it.</p></div>
         <div className="v2-story-grid">
         <Link href="/work/" className="v2-story-card" data-reveal="left">
-          <img src={cases[0].image} alt="Virtually staged Sunnyside Avenue property" loading="lazy" />
+          <Img src={cases[0].image} alt="Virtually staged Sunnyside Avenue property" sizes="(max-width: 900px) 94vw, 50vw" />
           <div><p className="v2-eyebrow">Our work</p><h3>See technology in action.</h3><p>Explore property transformations, architectural visualization and the digital platforms we develop for real estate workflows.</p><span className="v2-card-link">View Our Work <span aria-hidden>↗</span></span></div>
         </Link>
         <Link href="/resources/" className="v2-story-card" data-reveal="right" style={d(120)}>
-          <img src={pictures.interior} alt="Visualized modern living space" loading="lazy" />
+          <Img src={pictures.interior} alt="Visualized modern living space" sizes="(max-width: 900px) 94vw, 50vw" />
           <div><p className="v2-eyebrow">Resources</p><h3>Ideas for a smarter real estate business.</h3><p>Explore practical perspectives on property marketing, intelligent workflows, visualization and the technology shaping real estate.</p><span className="v2-card-link">Explore Insights <span aria-hidden>↗</span></span></div>
         </Link>
       </div>
@@ -122,7 +124,7 @@ export default function Home() {
         <div className="v2-workflow">
           {workflow.map((w, i) => (
             <article key={w.step} data-reveal="up" style={d(i * 110)}>
-              <div className="v2-card-media"><img src={w.img} alt={w.alt} loading="lazy" /></div>
+              <div className="v2-card-media"><Img src={w.img} alt={w.alt} sizes="(max-width: 700px) 94vw, (max-width: 1100px) 50vw, 25vw" /></div>
               <div><b>{w.step}</b><h3>{w.title}</h3><p>{w.body}</p></div>
             </article>
           ))}
