@@ -360,7 +360,13 @@ export default function HeroShowcase() {
   const next = () => setAt(({ p, s }) => (s + 1 < products[p].scenes.length ? { p, s: s + 1 } : { p: (p + 1) % products.length, s: 0 }));
 
   // Warm the cache so later scenes do not pop in while their photos load.
-  useEffect(() => { preload.forEach((src) => { const i = new Image(); i.src = src; }); }, []);
+  // Warm the later scenes' images once the page has loaded, so they never compete with the first paint.
+  useEffect(() => {
+    const warm = () => preload.forEach((src) => { const i = new Image(); i.decoding = "async"; i.src = src; });
+    if (document.readyState === "complete") { const t = window.setTimeout(warm, 500); return () => window.clearTimeout(t); }
+    window.addEventListener("load", warm, { once: true });
+    return () => window.removeEventListener("load", warm);
+  }, []);
 
   return (
     <div className="hs">

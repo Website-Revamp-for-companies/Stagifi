@@ -1,6 +1,7 @@
 "use client";
 /* eslint-disable @next/next/no-img-element */
-import { useRef } from "react";
+import { useEffect, useRef } from "react";
+import { useInView } from "@/lib/useInView";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay, Pagination, A11y } from "swiper/modules";
 import type { Swiper as SwiperT } from "swiper";
@@ -14,9 +15,17 @@ export default function V2Testimonials({
   heading = "What clients say about working with Stagifi.",
 }: { eyebrow?: string; heading?: string }) {
   const swiper = useRef<SwiperT | null>(null);
+  const band = useRef<HTMLElement>(null);
+  const visible = useInView(band, { margin: "0px" });
+  // Autoplay only while the band is on screen.
+  useEffect(() => {
+    const auto = swiper.current?.autoplay;
+    if (!auto) return;
+    if (visible) { if (!auto.running) auto.start(); } else if (auto.running) auto.stop();
+  }, [visible]);
   const slides = testimonials.length < 6 ? [...testimonials, ...testimonials] : testimonials;
   return (
-    <section className="v2-testimonials">
+    <section ref={band} className="v2-testimonials">
       <div className="v2-wrap">
         <div className="v2-testimonial-head">
           <div data-reveal="up">

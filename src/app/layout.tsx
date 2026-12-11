@@ -8,7 +8,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import FloatingWidgets from "@/components/FloatingWidgets";
 import { RevealObserver } from "@/components/Motion";
-import { IntroLoader } from "@/components/Intro";
+import { IntroLoader, introInitScript } from "@/components/Intro";
 import { SITE } from "@/lib/site";
 import { themeInitScript } from "@/components/ThemeToggle";
 
@@ -29,6 +29,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         {/* Sets data-theme before first paint, so there is no flash of the wrong theme. */}
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
+        {/* Shows the branded intro once per visit rather than on every full page load. */}
+        <script dangerouslySetInnerHTML={{ __html: introInitScript }} />
       </head>
       <body>
         <IntroLoader />

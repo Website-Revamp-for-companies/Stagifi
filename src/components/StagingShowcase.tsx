@@ -12,6 +12,7 @@
  * the `images` map below.
  */
 import { useEffect, useRef, useState } from "react";
+import { useInView } from "@/lib/useInView";
 import { rooms } from "@/lib/experience";
 
 const STYLES = [
@@ -40,6 +41,10 @@ export default function StagingShowcase({ autoplayMs = 3500, initialRoom = "bedr
   const [paused, setPaused] = useState(false);
   const [loaded, setLoaded] = useState<Record<string, boolean>>({});
   const timer = useRef<ReturnType<typeof setInterval> | undefined>(undefined);
+  const rootRef = useRef<HTMLDivElement>(null);
+  // Start preloading a little before the showcase is reached; run autoplay only while it is on screen.
+  const near = useInView(rootRef, { margin: "600px", once: true });
+  const visible = useInView(rootRef, { margin: "0px" });
 
   const markLoaded = (key: string) => setLoaded((l) => (l[key] ? l : { ...l, [key]: true }));
   const current = ROOMS.find((r) => r.id === room) ?? ROOMS[0];
@@ -47,19 +52,21 @@ export default function StagingShowcase({ autoplayMs = 3500, initialRoom = "bedr
 
   // Autoplay through styles (original ↔ staged); pauses on hover/interaction
   useEffect(() => {
-    if (!autoplayMs || paused) return;
+    if (!autoplayMs || paused || !visible) return;
     if (window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) return;
     timer.current = setInterval(() => setStyleIdx((i) => (i + 1) % STYLES.length), autoplayMs);
     return () => clearInterval(timer.current);
-  }, [autoplayMs, paused]);
+  }, [autoplayMs, paused, visible]);
 
   // Preload every room's images so switching is instant
   useEffect(() => {
+    if (!near) return;
     ROOMS.forEach((r) => STYLES.forEach((s) => { const im = new Image(); im.src = r.images[s.id]; }));
-  }, []);
+  }, [near]);
 
   return (
     <div
+      ref={rootRef}
       className="relative w-full overflow-hidden rounded-2xl bg-neutral-200 shadow-xl"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}

@@ -1,25 +1,31 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { useInView } from "@/lib/useInView";
 import { FaCaretRight, FaCaretUp } from "react-icons/fa";
 import BeforeAfter from "./BeforeAfter";
 import Reveal from "./Reveal";
+import Img from "@/components/Img";
 
 /** Hero image that cross-fades between images every 2s (Elementor image carousel, fade effect). */
 export function FadeSlider({ images, interval = 2000, className = "" }: { images: string[]; interval?: number; className?: string }) {
   const [i, setI] = useState(0);
+  const ref = useRef<HTMLDivElement>(null);
+  const visible = useInView(ref, { margin: "0px" });
   useEffect(() => {
+    if (!visible) return; // no re-renders while scrolled away
     const t = setInterval(() => setI((v) => (v + 1) % images.length), interval + 500);
     return () => clearInterval(t);
-  }, [images.length, interval]);
+  }, [images.length, interval, visible]);
   return (
-    <div className={`relative overflow-hidden rounded-[10px] ${className}`}>
+    <div ref={ref} className={`relative overflow-hidden rounded-[10px] ${className}`}>
       {images.map((src, n) => (
         // eslint-disable-next-line @next/next/no-img-element
         <img
           key={src}
           src={src}
           alt=""
+          fetchPriority={n === 0 ? "high" : "low"}
           className={`${n === 0 ? "relative" : "absolute inset-0"} h-full w-full object-cover transition-opacity duration-500 ${n === i ? "opacity-100" : "opacity-0"}`}
         />
       ))}
@@ -112,8 +118,8 @@ export function FilterGallery({
           .filter((i) => i.cat === active)
           .map((i) => (
             <div key={i.img} className="group relative aspect-[460/479] overflow-hidden">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={i.img} alt={i.title} loading="lazy" className="h-full w-full object-cover" />
+              { }
+              <Img src={i.img} alt={i.title} className="h-full w-full object-cover" sizes="(max-width: 700px) 94vw, (max-width: 1100px) 50vw, 34vw" />
               <div className="absolute inset-0 flex translate-y-full items-center justify-center bg-black/70 opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">
                 <h2 className="text-[20px] font-semibold text-white">{i.title}</h2>
               </div>

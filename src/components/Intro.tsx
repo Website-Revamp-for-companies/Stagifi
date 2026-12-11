@@ -13,10 +13,23 @@ const S_SAFE_R = 27;
  * overlay never blocks the page even if hydration is slow; JS only removes it
  * from the DOM afterwards and flags `html.intro-done` for the hero timeline.
  */
+/** localStorage key holding when the intro last played. */
+const INTRO_KEY = "stagifi-intro";
+/** Within this window after the intro played, further full page loads skip it. */
+const INTRO_REPEAT_MS = 30 * 60 * 1000;
+
+/**
+ * Runs in <head> before first paint: if the intro already played during this visit, marks the
+ * page so CSS never shows it and the hero starts immediately (html.intro-skip + intro-done);
+ * otherwise records that it is playing now.
+ */
+export const introInitScript = `(function(){try{var t=+localStorage.getItem('${INTRO_KEY}');if(t&&Date.now()-t<${INTRO_REPEAT_MS}){document.documentElement.classList.add('intro-skip','intro-done')}else{localStorage.setItem('${INTRO_KEY}',String(Date.now()))}}catch(e){}})()`;
+
 export function IntroLoader() {
   const [mounted, setMounted] = useState(true);
   useEffect(() => {
     const root = document.documentElement;
+    if (root.classList.contains("intro-skip")) { setMounted(false); return; }
     // Final S scale: the S window just covers the viewport (CSS falls back to 60).
     root.style.setProperty("--lux-s-end", String(Math.max(4, (Math.hypot(window.innerWidth, window.innerHeight) / 2 + 8) / S_SAFE_R)));
     const done = window.setTimeout(() => root.classList.add("intro-done"), INTRO_MS);

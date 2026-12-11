@@ -101,8 +101,18 @@ export default function SReveal({ children, className = "", id, as: Tag = "secti
     const release = () => { released = true; schedule(); };
 
     update();
-    window.addEventListener("scroll", schedule, { passive: true });
-    window.addEventListener("resize", schedule);
+    // Only follow scrolling while the section is within a screen of the viewport. Further away
+    // nothing is drawn, so each section no longer measures itself on every scroll frame.
+    let listening = false;
+    const listen = (on: boolean) => {
+      if (on === listening) return;
+      listening = on;
+      if (on) { window.addEventListener("scroll", schedule, { passive: true }); window.addEventListener("resize", schedule); }
+      else { window.removeEventListener("scroll", schedule); window.removeEventListener("resize", schedule); }
+      schedule(); // settle the final state on entering or leaving the range
+    };
+    const near = new IntersectionObserver(([entry]) => listen(entry.isIntersecting), { rootMargin: "100% 0px 100% 0px" });
+    near.observe(root);
     const resize = "ResizeObserver" in window ? new ResizeObserver(schedule) : undefined;
     resize?.observe(root);
     motion.addEventListener("change", schedule);
@@ -110,8 +120,9 @@ export default function SReveal({ children, className = "", id, as: Tag = "secti
 
     return () => {
       cancelAnimationFrame(frame);
-      window.removeEventListener("scroll", schedule);
-      window.removeEventListener("resize", schedule);
+      near.disconnect();
+      listen(false);
+      cancelAnimationFrame(frame);
       resize?.disconnect();
       motion.removeEventListener("change", schedule);
       root.removeEventListener("focusin", release);
