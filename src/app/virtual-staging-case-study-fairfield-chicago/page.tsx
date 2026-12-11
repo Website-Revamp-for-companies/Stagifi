@@ -21,7 +21,7 @@ export default function Page() {
         <div className="mt-8 grid overflow-hidden rounded-[15px] bg-white md:grid-cols-[456px_1fr]">
           <div
             className="min-h-[320px] bg-cover bg-center"
-            style={{ backgroundImage: "url(https://stagifi.com/wp-content/uploads/2026/01/main_1741853347_QI0gWBuGpD.webp)" }}
+            style={{ backgroundImage: "url(/images/work/fairfield-case-study/main_1741853347_QI0gWBuGpD.webp)" }}
           />
           <div className="p-6 md:px-6 md:py-8">
             <h2 className="text-[20px] font-bold text-ink">The Challenge</h2>

@@ -1,15 +1,17 @@
 import type { Metadata } from "next";
 import StagingTemplate from "@/components/StagingTemplate";
 import { stagingFaq } from "@/lib/content";
+import { servicePrices } from "@/lib/site";
 
 export const metadata: Metadata = { title: "Virtual Staging & Decluttering - STAGIFI" };
 
-const A = "https://res.cloudinary.com/dqy1khwtp/images/w_1024,h_504,c_scale/f_auto,q_auto/v1777409185/download-4/download-4.jpg";
-const B = "https://res.cloudinary.com/dqy1khwtp/images/w_1024,h_504,c_scale/f_auto,q_auto/v1777409175/download-6/download-6.jpg";
+const A = "/images/services/virtual-staging-decluttering/download-4.jpg";
+const B = "/images/services/virtual-staging-decluttering/download-6.jpg";
 
 export default function Page() {
   return (
     <StagingTemplate
+      price={servicePrices["/virtual-staging-decluttering/"]}
       d={{
         hero: {
           title: (

@@ -3,8 +3,8 @@ import BeforeAfter from "./BeforeAfter";
 import LivePreview from "./LivePreview";
 import V2Testimonials from "./V2Testimonials";
 
-const U = "https://stagifi.com/wp-content/uploads/2026/01";
-const C = "https://res.cloudinary.com/dqy1khwtp/images/f_auto,q_auto";
+const U = "/images/services/gallery";
+const C = "/images/services/gallery";
 const SG = (name: string) => `${U}/${name}`;
 
 type Step = { title: string; text: string };
@@ -28,8 +28,8 @@ const serviceMedia: Record<string, ServiceMedia> = {
   },
   "/services/virtual-staging/ai/": {
     title: "AI-assisted staging for efficient visual preparation",
-    gallery: [{ src: `${C}/v1779107974/heroHomeAfter-sm/heroHomeAfter-sm.webp`, alt: "AI-assisted staged bedroom" }, { src: SG("swipe3After.webp"), alt: "AI-assisted open-plan staging" }, { src: SG("swipe4After.webp"), alt: "AI-assisted living room staging" }],
-    comparison: { before: `${C}/v1779107979/heroHomeImg-sm/heroHomeImg-sm.webp`, after: `${C}/v1779107974/heroHomeAfter-sm/heroHomeAfter-sm.webp`, beforeAlt: "Bedroom before digital staging", afterAlt: "Bedroom after AI-assisted digital staging" },
+    gallery: [{ src: `${C}/heroHomeAfter-sm.webp`, alt: "AI-assisted staged bedroom" }, { src: SG("swipe3After.webp"), alt: "AI-assisted open-plan staging" }, { src: SG("swipe4After.webp"), alt: "AI-assisted living room staging" }],
+    comparison: { before: `${C}/heroHomeImg-sm.webp`, after: `${C}/heroHomeAfter-sm.webp`, beforeAlt: "Bedroom before digital staging", afterAlt: "Bedroom after AI-assisted digital staging" },
     process: process([["Submit eligible images", "Provide well-lit photographs and identify each room's intended use."], ["Set the staging brief", "Select the preferred furnishing direction and note fixed architectural features."], ["Generate and curate", "AI-assisted concepts are prepared and reviewed for visual consistency and usability."], ["Quality review", "We check the selected imagery before preparing the final marketing files."], ["Receive and disclose", "Download the approved files and disclose digital staging wherever required."]]),
   },
   "/services/virtual-staging/custom/": {
@@ -46,32 +46,32 @@ const serviceMedia: Record<string, ServiceMedia> = {
   },
   "/services/virtual-renovation/": {
     title: "Visualize renovation potential before construction",
-    gallery: [{ src: "https://stagifi.com/wp-content/uploads/2025/12/download-4.png", alt: "Virtual renovation concept" }, { src: "https://stagifi.com/wp-content/uploads/2025/12/download-6.png", alt: "Renovated interior visualization" }, { src: SG("vsm3-after.webp"), alt: "Property after virtual renovation" }],
+    gallery: [{ src: "/images/services/gallery/download-4.png", alt: "Virtual renovation concept" }, { src: "/images/services/gallery/download-6.png", alt: "Renovated interior visualization" }, { src: SG("vsm3-after.webp"), alt: "Property after virtual renovation" }],
     comparison: { before: SG("vsm1-before.webp"), after: SG("vsm1-after.webp"), beforeAlt: "Room before virtual renovation", afterAlt: "Room after virtual renovation" },
     process: process([["Capture the existing space", "Provide photographs, plans and the physical details that must remain accurate."], ["Define the renovation", "Choose the surfaces, fixtures, colors and spatial changes to visualize."], ["Build the concept", "The proposed improvements are applied with coordinated materials, lighting and perspective."], ["Review the design", "Check the concept and consolidate any agreed visual refinements."], ["Present the potential", "Receive finished imagery suitable for planning and property marketing."]]),
   },
   "/services/virtual-staging-decluttering/": {
     title: "From occupied and cluttered to clean and staged",
-    gallery: [{ src: `${C}/v1777409185/download-4/download-4.jpg`, alt: "Living room staging and decluttering" }, { src: `${C}/v1777409175/download-6/download-6.jpg`, alt: "Dining room staging and decluttering" }, { src: SG("vsm4-after.webp"), alt: "Decluttered and staged room" }],
+    gallery: [{ src: `${C}/download-4.jpg`, alt: "Living room staging and decluttering" }, { src: `${C}/download-6.jpg`, alt: "Dining room staging and decluttering" }, { src: SG("vsm4-after.webp"), alt: "Decluttered and staged room" }],
     comparison: { before: SG("dcm1-before.webp"), after: SG("dcm1-after.webp"), beforeAlt: "Room before decluttering and staging", afterAlt: "Room after decluttering and staging" },
     process: process([["Send occupied-room photos", "Upload the listing photographs and identify the room purpose."], ["Confirm removals", "Mark personal items and movable objects that should be digitally removed."], ["Rebuild and stage", "Surfaces are reconstructed before coordinated furniture and decor are added."], ["Review the complete scene", "Check both the cleanup and staging direction in one consolidated review."], ["Receive listing imagery", "Download the approved, presentation-ready files with appropriate staging disclosure."]]),
   },
   "/services/360-virtual-staging/": {
     title: "Explore a property experience from every angle",
-    gallery: [{ src: `${C}/v1777436773/photo-1600607687939-ce8a6c25118c-1/photo-1600607687939-ce8a6c25118c-1.webp`, alt: "360-degree property experience" }, { src: SG("bring-After-0.webp"), alt: "Staged 360 living space" }, { src: SG("bring-After-2-990x1024.webp"), alt: "Staged 360 property interior" }],
-    tour: "https://virtualtour.stagifi.com/3882-s-martin-luther-king-drive/",
+    gallery: [{ src: `${C}/photo-1600607687939-ce8a6c25118c-1.webp`, alt: "360-degree property experience" }, { src: SG("bring-After-0.webp"), alt: "Staged 360 living space" }, { src: SG("bring-After-2-990x1024.webp"), alt: "Staged 360 property interior" }],
+    tour: "/virtual-tour/3882-s-martin-luther-king-drive/index.html",
     process: process([["Define the experience", "Confirm the property, audience, platform and scenes the tour needs to communicate."], ["Prepare panoramic assets", "Provide compatible 360-degree imagery or coordinate the required visual source files."], ["Stage and assemble", "Spaces are visually prepared and connected into a navigable experience."], ["Test the journey", "Navigation, scene quality and device behavior are reviewed before release."], ["Publish and share", "Receive the approved tour link or agreed deployment package."]]),
   },
   "/services/architectural-visualization/": {
     title: "Architecture presented before it is built",
-    gallery: [{ src: `${C}/v1777414091/er1/er1.png`, alt: "Exterior architectural rendering" }, { src: `${C}/v1777409194/LivingRoomCam21/LivingRoomCam21.jpg`, alt: "Interior architectural rendering" }, { src: SG("fp2.webp"), alt: "Rendered 3D floor plan" }],
-    tour: "https://virtualtour.stagifi.com/3882-s-martin-luther-king-drive/",
+    gallery: [{ src: `${C}/er1.png`, alt: "Exterior architectural rendering" }, { src: `${C}/LivingRoomCam21.jpg`, alt: "Interior architectural rendering" }, { src: SG("fp2.webp"), alt: "Rendered 3D floor plan" }],
+    tour: "/virtual-tour/3882-s-martin-luther-king-drive/index.html",
     process: process([["Share the project brief", "Provide plans, references, intended audience, output requirements and timeline."], ["Model the architecture", "Build the approved geometry and camera views from the supplied source information."], ["Apply materials and lighting", "Develop surfaces, landscaping, furnishings and lighting around the design intent."], ["Render and review", "Prepare review imagery, gather consolidated feedback and make agreed refinements."], ["Deliver final assets", "Export the approved stills, floor plans or interactive experience in the required formats."]]),
   },
   "/services/vr-simulations/": {
     title: "Interactive simulations designed around real workflows",
-    gallery: [{ src: `${C}/v1777436773/photo-1600607687939-ce8a6c25118c-1/photo-1600607687939-ce8a6c25118c-1.webp`, alt: "Immersive simulated environment" }, { src: SG("3D_architectural_visualization_hero.webp"), alt: "Detailed virtual environment" }, { src: `${C}/v1777414064/ir1_21501adbe/ir1_21501adbe.png`, alt: "Interactive interior environment" }],
-    video: "https://res.cloudinary.com/dqy1khwtp/video/upload/v1778667185/Pharma_Demo_Stagifi_2_c3enmu.mp4",
+    gallery: [{ src: `${C}/photo-1600607687939-ce8a6c25118c-1.webp`, alt: "Immersive simulated environment" }, { src: SG("3D_architectural_visualization_hero.webp"), alt: "Detailed virtual environment" }, { src: `${C}/ir1_21501adbe.png`, alt: "Interactive interior environment" }],
+    video: "/videos/Pharma_Demo_Stagifi_2_c3enmu.mp4",
     process: process([["Define the learning objective", "Identify the real-world task, decisions, users and measurable training outcome."], ["Map the experience", "Translate the workflow into scenes, interactions, feedback and completion logic."], ["Build the simulation", "Create the environment, interface and interactive behaviors for the target hardware."], ["Test with users", "Validate usability, sequence accuracy, performance and the reporting experience."], ["Deploy and support", "Package the approved experience and provide agreed deployment guidance."]]),
   },
   "/services/software-development/": {

@@ -7,6 +7,7 @@ export default function Page() {
   return (
     <ServiceTemplate
       d={{
+        service: "Video Editing",
         title: (
           <>
             Video <span>Editing</span>
@@ -17,7 +18,7 @@ export default function Page() {
         splitTitle: "Engage, Entertain, and Inspire",
         splitHtml:
           "<h5><strong>Our Process</strong></h5><ol><li><b>Consultation &amp; Planning:</b> We begin by discussing your goals, audience, and style preferences to understand your vision.</li><li><b>Footage Review &amp; Editing:</b> Our editors carefully review your raw footage, selecting the best clips to craft a cohesive and engaging story.</li><li><b>Effects, Transitions, &amp; Sound:</b> We enhance your video with smooth transitions, visual effects, music, and voiceovers that match the tone of your message.</li><li><b>Final Revisions &amp; Delivery:</b> We provide you with the final cut for review, making adjustments as needed before delivering the finished product in your preferred format.</li></ol><p><strong>Our expert editors help captivate your audience and ensure your message resonates through every frame.</strong></p>",
-        splitImage: "https://stagifi.com/wp-content/uploads/2026/01/vedio-editing-second-sec-995x1024.webp",
+        splitImage: "/images/services/video-editing/vedio-editing-second-sec-995x1024.webp",
         ctaTitle: (
           <>
             Tell Your Story <span>for Through Stunning Visuals</span>

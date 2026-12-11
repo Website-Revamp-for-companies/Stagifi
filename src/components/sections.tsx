@@ -92,7 +92,7 @@ export function TestimonialsSection({ bg = "gradient" as const }: { bg?: "gradie
 export function CtaSection({
   title,
   text,
-  cta = { label: "Get Started", href: "/contact-us/" },
+  cta = { label: "Get Started", href: "/contact/#enquiry" },
   bg = "soft",
 }: {
   title: ReactNode;

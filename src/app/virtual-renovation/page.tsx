@@ -1,14 +1,19 @@
 import type { Metadata } from "next";
-import StagingTemplate, { up } from "@/components/StagingTemplate";
+import StagingTemplate from "@/components/StagingTemplate";
+
+/** This page's images, in public/images/services/virtual-renovation/. */
+const up = (f: string) => `/images/services/virtual-renovation/${f}`;
+import { servicePrices } from "@/lib/site";
 
 export const metadata: Metadata = { title: "Virtual Renovation - STAGIFI" };
 
-const A = "https://stagifi.com/wp-content/uploads/2025/12/download-4.png";
-const B = "https://stagifi.com/wp-content/uploads/2025/12/download-6.png";
+const A = "/images/services/virtual-renovation/download-4.png";
+const B = "/images/services/virtual-renovation/download-6.png";
 
 export default function Page() {
   return (
     <StagingTemplate
+      price={servicePrices["/virtual-renovation/"]}
       d={{
         hero: {
           title: (

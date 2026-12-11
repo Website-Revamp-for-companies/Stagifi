@@ -1,6 +1,8 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { getContentPage, type ContentPage as ContentPageData } from "@/lib/content-pages";
+import SolutionLandingPage, { hasSolutionLandingPage } from "./SolutionLandingPage";
+import ProductLandingPage, { hasProductLandingPage } from "./ProductLandingPage";
 
 type Section = {
   label?: string;
@@ -152,6 +154,9 @@ function renderLines(lines: string[]) {
 }
 
 export function ContentPage({ page }: { page: ContentPageData }) {
+  if (hasProductLandingPage(page.route)) return <ProductLandingPage route={page.route} />;
+  if (hasSolutionLandingPage(page.route)) return <SolutionLandingPage route={page.route} />;
+
   const sections = sectionsFromBody(page.body);
   const hero = sections[0];
   const h1Line = hero?.lines.find((line) => line.startsWith("# "));

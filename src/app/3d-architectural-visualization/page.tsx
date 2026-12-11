@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
 import { Container, Section, SectionTitle } from "@/components/ui";
 import { ImageCarousel } from "@/components/Carousels";
-import { CtaSection, LivePreviewSection, PageHero, ProcessSection, TestimonialsSection } from "@/components/sections";
+import LeadBand from "@/components/LeadBand";
+import { leadLinks } from "@/lib/site";
+import { LivePreviewSection, PageHero, ProcessSection, TestimonialsSection } from "@/components/sections";
 
 export const metadata: Metadata = { title: "3D Architectural Visualization - STAGIFI" };
 
-const C = "https://res.cloudinary.com/dqy1khwtp/images";
-const U = "https://stagifi.com/wp-content/uploads/2026/01";
+const C = "/images/services/3d-architectural-visualization";
+const U = "/images/services/3d-architectural-visualization";
 
 const steps = [
   { title: "Send It In", text: "Send us your details, what services you need, and when you want it to be completed. We’ll get back to you ASAP." },
@@ -31,7 +33,7 @@ export default function Page() {
           </>
         }
         html="<p>Blueprints and paper floorplans? They don’t sell. But a lifelike 3D render? That’s what realtors are after and for that reason, we come up with our wholesome 3D architectural visualization services. Be it Exterior rendering, Interior Rendering, or 3D Floor Plans, we render them all.</p>"
-        cta={{ label: "Contact Us Today", href: "/contact-us/" }}
+        cta={{ label: "Get a Free Quote", href: leadLinks.quote("3D Architectural Visualization") }}
         image={`${U}/3D_architectural_visualization_hero.webp`}
         imageAlt="3D architectural visualization"
       />
@@ -42,17 +44,17 @@ export default function Page() {
         steps={steps}
       />
 
-      <LivePreviewSection src="https://virtualtour.stagifi.com/3882-s-martin-luther-king-drive/" />
+      <LivePreviewSection src="/virtual-tour/3882-s-martin-luther-king-drive/index.html" />
 
       <Section id="exteriorrenders">
         <Container>
           <SectionTitle lh="leading-[40px]">Exterior Renders</SectionTitle>
           <div className="mx-auto grid max-w-[1260px] gap-5 pt-5 md:grid-cols-2">
             <div className="grid gap-5">
-              <Img src={`${C}/w_1024,h_587,c_scale/f_auto,q_auto/v1777414091/er1/er1.png`} />
-              <Img src={`${C}/w_1024,h_584,c_scale/f_auto,q_auto/v1777414107/er2/er2.png`} />
+              <Img src={`${C}/er1.png`} />
+              <Img src={`${C}/er2.png`} />
             </div>
-            <Img src={`${C}/w_894,h_1024,c_scale/f_auto,q_auto/v1777414076/er3/er3.png`} />
+            <Img src={`${C}/er3.png`} />
           </div>
         </Container>
       </Section>
@@ -61,9 +63,9 @@ export default function Page() {
         <Container>
           <SectionTitle lh="leading-[40px]">Interior Renders</SectionTitle>
           <div className="mx-auto grid max-w-[1380px] items-stretch gap-5 pt-5 md:grid-cols-[447fr_402fr_447fr]">
-            <Img src={`${C}/w_935,h_1024,c_scale/f_auto,q_auto/v1777414064/ir1_21501adbe/ir1_21501adbe.png`} />
+            <Img src={`${C}/ir1_21501adbe.png`} />
             <div className="grid gap-5">
-              <Img src={`${C}/w_1024,h_641,c_scale/f_auto,q_auto/v1777409194/LivingRoomCam21/LivingRoomCam21.jpg`} />
+              <Img src={`${C}/LivingRoomCam21.jpg`} />
               <Img src={`${U}/ir3.webp`} />
             </div>
             <Img src={`${U}/ir4-1.webp`} />
@@ -88,12 +90,11 @@ export default function Page() {
 
       <TestimonialsSection />
 
-      <CtaSection
-        title={
-          <>
-            Get Stagifi-ed. <span>Get Sold.</span>
-          </>
-        }
+      <LeadBand
+        title={<>See it before it is built.</>}
+        primary={{ label: "Get a Free Quote", href: leadLinks.quote("3D Architectural Visualization") }}
+        secondary={{ label: "See 3D Work", href: "/work/3d-immersive-portfolio/" }}
+        proofItems={["clients", "regions"]}
         text="Why wait for construction when you can see it now? Get Stagifi-ed today with Photorealistic Rendering!"
       />
     </>

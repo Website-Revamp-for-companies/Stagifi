@@ -2,12 +2,13 @@ import type { Metadata } from "next";
 import ServiceTemplate from "@/components/ServiceTemplate";
 
 export const metadata: Metadata = { title: "Real Estate IDX Website Integration Services | STAGIFI" };
-const U = "https://stagifi.com/wp-content/uploads/2026/01";
+const U = "/images/services/idx";
 
 export default function Page() {
   return (
     <ServiceTemplate
       d={{
+        service: "Idx Website",
         badge: "Unlock the Power of Real Estate with an",
         title: (
           <>
@@ -16,7 +17,7 @@ export default function Page() {
         ),
         intro:
           "<p>Our IDX websites pull live data from the MLS, giving your visitors up-to-date property listings with accurate information about availability, pricing, and property details. Clients can easily search by neighborhood, price, property type, and more, ensuring they find the right home faster.</p>",
-        heroCta: { label: "Contact Us Today", href: "/contact-us/" },
+        heroCta: { label: "Get a Free Quote", href: "/contact/#enquiry" },
         splitTitle: "Features of Our IDX Websites",
         features: [
           { icon: "far-clone", title: "Real-Time MLS Listings", desc: "Our IDX websites pull live data from the MLS, giving your visitors up-to-date property listings with accurate information about availability, pricing, and property details." },

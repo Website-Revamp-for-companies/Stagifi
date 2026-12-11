@@ -1,27 +1,42 @@
 import type { Metadata } from "next";
 import Script from "next/script";
+import { Inter } from "next/font/google";
 import "./globals.css";
+import "./theme-dark.css";
+import "./theme-dark-manual.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import FloatingWidgets from "@/components/FloatingWidgets";
+import { RevealObserver } from "@/components/Motion";
+import { IntroLoader } from "@/components/Intro";
 import { SITE } from "@/lib/site";
+import { themeInitScript } from "@/components/ThemeToggle";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: { default: "Stagifi | Intelligence Behind Real Estate", template: "%s" },
   description:
     "Stagifi develops AI-powered PropTech products, real estate platforms, virtual staging and immersive digital solutions.",
-  icons: { icon: "https://stagifi.com/wp-content/uploads/2025/12/download-1-1.png", apple: "https://stagifi.com/wp-content/uploads/2025/12/download-1-1.png" },
+  icons: { icon: "/images/brand/download-1-1.png", apple: "/images/brand/download-1-1.png" },
 };
+
+/** Inter is the site typeface (the .v2-* and page templates name it); without this it was never loaded. */
+const inter = Inter({ subsets: ["latin"], display: "swap", variable: "--font-inter" });
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en-US">
+    <html lang="en-US" className={inter.variable} suppressHydrationWarning>
+      <head>
+        {/* Sets data-theme before first paint, so there is no flash of the wrong theme. */}
+        <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
+      </head>
       <body>
+        <IntroLoader />
         <Header />
         <main>{children}</main>
         <Footer />
         <FloatingWidgets />
+        <RevealObserver />
 
         {/* Third-party scripts carried over from the WordPress site */}
         <Script src={`https://www.googletagmanager.com/gtag/js?id=${SITE.gaId}`} strategy="afterInteractive" />

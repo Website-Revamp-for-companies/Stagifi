@@ -4,8 +4,11 @@ import { Badge, Button, Container, FeatureCard, Rich, Section, SectionTitle } fr
 import type { IconName } from "./icons";
 import { FilterGallery } from "./interactive";
 import { ImageCarousel } from "./Carousels";
+import LeadBand from "./LeadBand";
+import ProofStrip from "./ProofStrip";
+import { leadLinks } from "@/lib/site";
 
-const U = "https://stagifi.com/wp-content/uploads/2026/01";
+const U = "/images/services/service-template";
 
 export const galleryFilters = [
   { key: "idx", label: "IDX Integrated Website" },
@@ -25,6 +28,8 @@ export const galleryItems = [
 ];
 
 export type ServicePageData = {
+  /** Service name as listed in lib/site `services`; preselects it in the enquiry form. */
+  service: string;
   badge?: string;
   title: ReactNode;
   intro: string;
@@ -60,11 +65,10 @@ export default function ServiceTemplate({ d }: { d: ServicePageData }) {
           <Reveal anim="fadeInUp">
             <Rich html={d.intro} className="mt-4 text-muted" />
           </Reveal>
-          {d.heroCta && (
-            <Reveal anim="fadeInUp" className="mt-6 flex justify-center">
-              <Button href={d.heroCta.href}>{d.heroCta.label}</Button>
-            </Reveal>
-          )}
+          <Reveal anim="fadeInUp" className="mt-6 flex flex-wrap justify-center gap-3">
+            <Button href={leadLinks.quote(d.service)}>{d.heroCta?.label ?? "Get a Free Quote"}</Button>
+          </Reveal>
+          <ProofStrip items={["clients", "regions"]} className="stg-proof" />
         </div>
       </Section>
 
@@ -99,16 +103,13 @@ export default function ServiceTemplate({ d }: { d: ServicePageData }) {
         </Container>
       </Section>
 
-      <Section bg="soft">
-        <Container>
-          <SectionTitle maxW="max-w-[1100px]" sub={d.ctaText}>
-            {d.ctaTitle}
-          </SectionTitle>
-          <div className="mt-5 flex justify-center">
-            <Button href="/contact-us/">Get Started</Button>
-          </div>
-        </Container>
-      </Section>
+      <LeadBand
+        title={d.ctaTitle}
+        text={d.ctaText}
+        primary={{ label: "Get a Free Quote", href: leadLinks.quote(d.service) }}
+        secondary={{ label: "See Our Work", href: "/work/" }}
+        proofItems={["clients", "regions"]}
+      />
 
       <Section>
         <Container>

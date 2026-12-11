@@ -2,12 +2,13 @@ import type { Metadata } from "next";
 import ServiceTemplate from "@/components/ServiceTemplate";
 
 export const metadata: Metadata = { title: "Professional Graphic Design & Branding Services | STAGIFI" };
-const U = "https://stagifi.com/wp-content/uploads/2026/01";
+const U = "/images/services/graphic-design";
 
 export default function Page() {
   return (
     <ServiceTemplate
       d={{
+        service: "Graphic Design",
         title: (
           <>
             Graphic <span>Design </span>

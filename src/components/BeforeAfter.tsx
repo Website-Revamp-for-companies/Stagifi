@@ -36,7 +36,7 @@ export default function BeforeAfter({
   return (
     <div
       ref={box}
-      className={`group relative select-none overflow-hidden ${className}`}
+      className={`group relative select-none overflow-hidden focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-[#236cc8] ${className}`}
       onPointerDown={(e) => {
         dragging.current = true;
         (e.target as HTMLElement).setPointerCapture?.(e.pointerId);
@@ -45,6 +45,20 @@ export default function BeforeAfter({
       onPointerMove={(e) => dragging.current && move(e.clientX)}
       onPointerUp={() => (dragging.current = false)}
       onPointerCancel={() => (dragging.current = false)}
+      onKeyDown={(e) => {
+        const step = e.shiftKey ? 20 : 5;
+        if (e.key === "ArrowLeft") { e.preventDefault(); setPos((p) => Math.max(0, p - step)); }
+        if (e.key === "ArrowRight") { e.preventDefault(); setPos((p) => Math.min(100, p + step)); }
+        if (e.key === "Home") { e.preventDefault(); setPos(0); }
+        if (e.key === "End") { e.preventDefault(); setPos(100); }
+      }}
+      role="slider"
+      tabIndex={0}
+      aria-label={`Compare ${altBefore} with ${altAfter}`}
+      aria-valuemin={0}
+      aria-valuemax={100}
+      aria-valuenow={Math.round(pos)}
+      aria-valuetext={`${Math.round(pos)}% before shown`}
       style={{ touchAction: "pan-y", cursor: "ew-resize" }}
     >
       {/* eslint-disable-next-line @next/next/no-img-element */}

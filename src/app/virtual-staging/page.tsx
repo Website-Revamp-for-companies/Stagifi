@@ -1,12 +1,17 @@
 import type { Metadata } from "next";
-import StagingTemplate, { up } from "@/components/StagingTemplate";
+import StagingTemplate from "@/components/StagingTemplate";
+
+/** This page's images, in public/images/services/virtual-staging/. */
+const up = (f: string) => `/images/services/virtual-staging/${f}`;
 import { stagingFaq } from "@/lib/content";
+import { servicePrices } from "@/lib/site";
 
 export const metadata: Metadata = { title: "Virtual Staging - STAGIFI" };
 
 export default function Page() {
   return (
     <StagingTemplate
+      price={servicePrices["/virtual-staging/"]}
       d={{
         hero: {
           title: (

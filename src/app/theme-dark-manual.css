@@ -1,0 +1,105 @@
+/* Hand-tuned dark theme. Loaded after the generated theme-dark.css, so it wins over it. */
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  /* Stagifi dark palette: page #112445, cards #1a2f53, raised #203760, lines #2f4874.
+     The generator (scripts/build-dark-theme.mjs) maps light colours onto the same navies. */
+  --v2-bg: #112445;
+  --v2-home-bg: #112445;
+  --v2-panel: #1a2f53;
+  --v2-soft: #203760;
+  --v2-line: #2f4874;
+  --v2-ink: #f1f5fc;
+  --v2-muted: #b3c3dc;
+  --v2-blue: #5598ef;
+  /* Tailwind @theme tokens */
+  --color-primary: #5598ef;
+  --color-primary-2: #66a6f6;
+  --color-ink: #f1f5fc;
+  --color-body: #d3deee;
+  --color-muted: #b3c3dc;
+  --color-gray: #b3c3dc;
+  --color-footer-text: #b3c3dc;
+  --color-chip: #203760;
+  --color-icon-bg: #203760;
+  --color-soft: #1a2f53;
+  --color-soft-2: #152a4d;
+  --color-soft-3: #1d3459;
+}
+
+/* Tailwind colour utilities that don't go through a token */
+:root[data-theme="dark"] .bg-white { background-color: #1a2f53; }
+:root[data-theme="dark"] [class*="bg-white/"] { background-color: rgba(26, 47, 83, .88); }
+:root[data-theme="dark"] .bg-neutral-200 { background-color: #203760; }
+:root[data-theme="dark"] .text-neutral-800 { color: #f1f5fc; }
+:root[data-theme="dark"] .text-neutral-500 { color: #b3c3dc; }
+:root[data-theme="dark"] .border-neutral-300 { border-color: #2f4874; }
+:root[data-theme="dark"] .text-black\/50 { color: rgba(255, 255, 255, .55); }
+:root[data-theme="dark"] .text-black\/20 { color: rgba(255, 255, 255, .25); }
+
+/* White buttons that sit on blue panels stay white, with navy text */
+:root[data-theme="dark"] .v2-button-light,
+:root[data-theme="dark"] .v2-cta-panel .v2-button-light { background: #fff; color: #0b2150; }
+
+/* Footer: a step darker than the page, so it still reads as the base of the page */
+:root[data-theme="dark"] .v2-footer { background: #0d1d38; }
+:root[data-theme="dark"] .v2-footer-bottom { border-top-color: #2a4068; }
+
+/* Form fields */
+:root[data-theme="dark"] :is(input, select, textarea)::placeholder { color: #8499ba; }
+
+/* Switch themes without animating every transition on the page */
+.theme-switching, .theme-switching *, .theme-switching *::before, .theme-switching *::after { transition: none !important; }
+
+/* ---------- Theme toggle (both themes) ---------- */
+.v2-theme-toggle { display: grid; place-items: center; width: 40px; height: 40px; flex: 0 0 auto; border: 1px solid var(--v2-line); border-radius: 999px; background: var(--v2-panel); color: var(--v2-ink); cursor: pointer; transition: border-color .2s, color .2s, transform .3s var(--v2-ease, ease); }
+.v2-theme-toggle:hover { border-color: var(--v2-blue); color: var(--v2-blue); transform: rotate(-12deg); }
+.v2-theme-toggle svg { width: 17px; height: 17px; }
+.v2-theme-moon { display: none; }
+:root[data-theme="dark"] .v2-theme-sun { display: none; }
+:root[data-theme="dark"] .v2-theme-moon { display: block; }
+
+/* ---------- Tailwind arbitrary colours in the older page templates ----------
+   Matched as whole class tokens (~=) so hover:/md: variants are left alone. */
+:root[data-theme="dark"] :is([class~="bg-[linear-gradient(180deg,#F4F8FF_0%,#FFFFFF_100%)]"], [class~="bg-[linear-gradient(180deg,#F3F8FF_0%,#FFFFFF_100%)]"], [class~="bg-[linear-gradient(180deg,#F2F7FF_0%,#FFFFFF_100%)]"]) { background-image: linear-gradient(180deg, #18325c 0%, #112445 100%); }
+:root[data-theme="dark"] :is([class~="bg-[#fcfcfc]"], [class~="bg-[#fafafa]"], [class~="bg-[#f8fafc]"], [class~="bg-[#f5f5f5]"]) { background-color: #1a2f53; }
+:root[data-theme="dark"] [class~="bg-[#dfe3ea]"] { background-color: #203760; }
+:root[data-theme="dark"] :is([class~="text-[#101d30]"], [class~="text-[#333]"], [class~="text-[#222]"], [class~="text-[#112337]"]) { color: #f1f5fc; }
+:root[data-theme="dark"] [class~="text-[#59697d]"] { color: #b3c3dc; }
+:root[data-theme="dark"] [class~="text-[#c02b0a]"] { color: #ff8a6b; }
+:root[data-theme="dark"] :is([class~="border-[#e6ecf5]"], [class~="border-[#dce6ee]"], [class~="border-[#cbd9e5]"], [class~="border-[#e5e5e5]"]) { border-color: #2f4874; }
+:root[data-theme="dark"] :is([class~="shadow-[0_0_10px_0_#DDEDFE]"], [class~="shadow-[0_22px_55px_rgba(16,29,48,.08)]"]) { box-shadow: 0 10px 30px rgba(0, 0, 0, .35); }
+
+
+/* Header: a light frosted bar in dark mode too, so the blue Stagifi logo (kept as is) stands out.
+   The bar takes the light theme's tokens, so its links, icons and toggle follow them; the
+   dropdowns, mega menu and phone menu that open from it stay dark navy panels. */
+:root[data-theme="dark"] .v2-header {
+  --v2-ink: #101d30; --v2-muted: #3f5069; --v2-blue: #1a6ce0; --v2-line: #c9d8ee; --v2-panel: #ffffff; --v2-soft: #e3eefc;
+  background: rgba(238, 243, 251, .94); border-bottom-color: #c9d8ee;
+}
+:root[data-theme="dark"] :is(.v2-dropdown, .v2-mega, .v2-mobile-nav) {
+  --v2-ink: #f1f5fc; --v2-muted: #b3c3dc; --v2-blue: #5598ef; --v2-line: #2f4874; --v2-panel: #1a2f53; --v2-soft: #203760;
+}
+:root[data-theme="dark"] .v2-mobile-nav { background: #1a2f53; }
+:root[data-theme="dark"] .v2-mega { background: #1a2f53; border-color: #2f4874; }
+:root[data-theme="dark"] .v2-dropdown { background: #1a2f53; border-color: #2f4874; }
+
+/* Intro S reveal and the closing CTA panel share one navy. In dark mode it is a step lighter,
+   so it stands apart from the dark page. Keep these colours in sync with each other. */
+:root[data-theme="dark"] .lux-intro { background: radial-gradient(ellipse 70% 90% at 50% 0%, rgba(80,155,255,.3), transparent 70%), linear-gradient(160deg, #173a80 0%, #13306a 55%, #0f2755 100%); }
+:root[data-theme="dark"] .lux-intro-hole::before { box-shadow: 0 0 0 300vmax #13306a; }
+:root[data-theme="dark"] .lux-intro-hole::after { background: #13306a; }
+:root[data-theme="dark"] .lux-intro-mark { background: #fff; }
+:root[data-theme="dark"] .v2-cta-panel { background: radial-gradient(ellipse 70% 90% at 50% 0%, rgba(80,155,255,.3), transparent 70%), linear-gradient(160deg, #173a80 0%, #13306a 55%, #0f2755 100%) !important; border-color: rgba(143,190,255,.2); }
+
+/* Trusted clients and Client perspectives: the cards keep their light-mode look in dark mode
+   (white cards, dark text), as client logos and quotes are designed for a white card.
+   The cards take the light theme's tokens, so everything inside them follows. */
+:root[data-theme="dark"] :is(.v2-logo-track > div, .v2-testimonial-card) {
+  --v2-ink: #101d30; --v2-muted: #59697d; --v2-line: #dce6ee; --v2-blue: #236cc8; --v2-soft: #eaf3fe; --v2-panel: #fff;
+  border-color: #d8e6f7; background: #fff; box-shadow: 0 10px 28px rgba(0, 0, 0, .22);
+}
+:root[data-theme="dark"] :is(.v2-logo-track > div, .v2-testimonial-card):hover { border-color: #9cc4f5; box-shadow: 0 22px 44px rgba(0, 0, 0, .32); }
+:root[data-theme="dark"] .v2-testimonial-card figcaption { border-top-color: #e6eef9; }
+:root[data-theme="dark"] .v2-testimonial-card figcaption img { box-shadow: 0 0 0 3px #fff, 0 0 0 5px #cfe1fb; }

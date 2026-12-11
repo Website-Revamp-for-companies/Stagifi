@@ -1,9 +1,12 @@
 import type { Metadata } from "next";
-import { CtaSection, FeatureGrid, PageHero, RoomShowcase, TestimonialsSection } from "@/components/sections";
+import { servicePrices } from "@/lib/site";
+import LeadBand from "@/components/LeadBand";
+import { leadLinks } from "@/lib/site";
+import { FeatureGrid, PageHero, RoomShowcase, TestimonialsSection } from "@/components/sections";
 
 export const metadata: Metadata = { title: "360 Virtual Staging Services for Real Estate | STAGIFI" };
 
-const U = "https://stagifi.com/wp-content/uploads/2026/01";
+const U = "/images/services/360-virtual-staging";
 
 export default function Page() {
   return (
@@ -15,8 +18,9 @@ export default function Page() {
             360° Home Staging That Buyers <span>Can Virtually Step Into </span>
           </>
         }
-        cta={{ label: "Contact Us Today", href: "/contact-us/" }}
-        image="https://res.cloudinary.com/dqy1khwtp/images/w_1024,h_683,c_scale/f_auto,q_auto/v1777436773/photo-1600607687939-ce8a6c25118c-1/photo-1600607687939-ce8a6c25118c-1.webp"
+        extra={<div className="stg-price stg-price-left"><span className="stg-price-tag">{servicePrices["/360-virtual-staging/"].label}</span></div>}
+        cta={{ label: "Place an Order", href: "/place-an-order/" }}
+        image="/images/services/360-virtual-staging/photo-1600607687939-ce8a6c25118c-1.webp"
         imageAlt="360 virtual staging"
       />
 
@@ -73,12 +77,10 @@ export default function Page() {
 
       <TestimonialsSection />
 
-      <CtaSection
-        title={
-          <>
-            Get Stagifi-ed. <span>Get Sold.</span>
-          </>
-        }
+      <LeadBand
+        title={<>Get Stagifi-ed. Get Sold.</>}
+        primary={{ label: "Place an Order", href: leadLinks.order }}
+        secondary={{ label: "Ask a Question", href: leadLinks.quote("360 Virtual Staging") }}
         text="82% of buyers find it difficult to picture an empty space as a house. With 360° virtual staging, they won’t have to."
       />
     </>

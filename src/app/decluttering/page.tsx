@@ -1,13 +1,18 @@
 import type { Metadata } from "next";
-import StagingTemplate, { up } from "@/components/StagingTemplate";
+import StagingTemplate from "@/components/StagingTemplate";
+
+/** This page's images, in public/images/services/decluttering/. */
+const up = (f: string) => `/images/services/decluttering/${f}`;
+import { servicePrices } from "@/lib/site";
 
 export const metadata: Metadata = { title: "Virtual Decluttering & Item Removal Services | STAGIFI" };
 
-const CL = "https://res.cloudinary.com/dqy1khwtp/images/f_auto,q_auto";
+const CL = "/images/services/decluttering";
 
 export default function Page() {
   return (
     <StagingTemplate
+      price={servicePrices["/decluttering/"]}
       d={{
         hero: {
           title: (
@@ -52,7 +57,7 @@ export default function Page() {
         ],
         portfolio: [
           ...[1, 2, 3, 4, 5].map((n) => ({ before: up(`dcm${n}-before.webp`), after: up(`dcm${n}-after.webp`) })),
-          { before: `${CL}/v1779107427/01-2_285389ae4/01-2_285389ae4.webp`, after: `${CL}/v1779107423/02-4_2854571d9/02-4_2854571d9.webp` },
+          { before: `${CL}/01-2_285389ae4.webp`, after: `${CL}/02-4_2854571d9.webp` },
         ],
         stepsTitle: "How It Works",
         steps: [

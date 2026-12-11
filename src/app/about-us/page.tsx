@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     "At Stagifi, we are all about digital. From redefining the real estate game to handling customized software solutions, we do it all with passion and full",
 };
 
-const IMG = "https://res.cloudinary.com/dqy1khwtp/images";
+const IMG = "/images/about";
 
 const whatWeDo = [
   { t: "Virtual Staging", d: "We stage furniture in empty spaces to make it ready for online property listing." },
@@ -46,7 +46,7 @@ export default function AboutPage() {
           </div>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src={`${IMG}/w_2048,h_1264,c_scale/f_auto,q_auto/v1777411015/about3/about3.webp`}
+            src={`${IMG}/about3.webp`}
             alt="Stagifi team at work"
             className="h-auto w-full rounded-[20px] shadow-[0_0_10px_0_#DDEDFE]"
           />
@@ -58,7 +58,7 @@ export default function AboutPage() {
         <Container narrow className="grid items-center gap-10 pt-[10px] lg:grid-cols-2">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src={`${IMG}/w_2048,h_1264,c_scale/f_auto,q_auto/v1777411006/about2/about2.webp`}
+            src={`${IMG}/about2.webp`}
             alt="Virtually staged living room"
             className="h-auto w-full rounded-[20px] shadow-[0_0_10px_0_#DDEDFE]"
           />
@@ -123,7 +123,7 @@ export default function AboutPage() {
         <Container narrow>
           <div className="grid items-center gap-10 pt-[10px] lg:grid-cols-2">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={`${IMG}/w_933,h_1024,c_scale/f_auto,q_auto/v1777410997/about1/about1.webp`} alt="" className="h-auto w-full rounded-[10px]" />
+            <img src={`${IMG}/about1.webp`} alt="" className="h-auto w-full rounded-[10px]" />
             <div className="px-5">
               <Reveal anim="fadeInDown">
                 <h2 className="mb-4 text-[32px] font-extrabold leading-[45px] text-ink md:text-[40px]">Our vision</h2>
@@ -149,7 +149,7 @@ export default function AboutPage() {
               </Reveal>
             </div>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={`${IMG}/w_936,h_1024,c_scale/f_auto,q_auto/v1777410988/about4/about4.webp`} alt="" className="h-auto w-full rounded-[10px]" />
+            <img src={`${IMG}/about4.webp`} alt="" className="h-auto w-full rounded-[10px]" />
           </div>
         </Container>
       </Section>
@@ -161,7 +161,7 @@ export default function AboutPage() {
             Get Stagifi-ed. <span>Advanced Get Sold.</span>
           </SectionTitle>
           <div className="mt-5 flex justify-center">
-            <Button href="/contact-us/">Get Started</Button>
+            <Button href="/contact/#enquiry">Get Started</Button>
           </div>
         </Container>
       </Section>

@@ -1,13 +1,11 @@
 "use client";
 
 import { useState } from "react";
+import { SITE } from "@/lib/site";
+import InterestPicker from "@/components/InterestPicker";
 
-const field = "h-[38px] w-full rounded-[3px] border border-black bg-[#fcfcfc] px-3 text-[15px] outline-none focus:border-primary";
-const label = "mb-[6px] block text-[15px] font-bold text-[#112337]";
-const req = <span className="ml-1 text-[12px] font-normal italic text-[#c02b0a]">(Required)</span>;
-const services = ["Virtual Staging", "Virtual Decluttering", "3D Architectural Visualization"];
 
-/** Rebuild of the Gravity Forms "Place an Order" form (Name, Phone, Email, Select Services). */
+/** "Place an Order" form: Name, Phone, Email and the services or products wanted, posted to /api/contact. */
 export default function OrderForm() {
   const [state, setState] = useState<"idle" | "sending" | "ok" | "error">("idle");
   const [svcError, setSvcError] = useState(false);
@@ -31,47 +29,43 @@ export default function OrderForm() {
     }
   }
 
-  if (state === "ok") return <p className="text-[16px] text-[#333]">Thanks! Your order request has been received. We will get in touch with you shortly.</p>;
+  if (state === "ok")
+    return (
+      <div className="of-done" role="status">
+        <span aria-hidden>✓</span>
+        <h3>Order request received</h3>
+        <p>Thank you. Our team will get in touch with you shortly to collect your photos and confirm the brief.</p>
+      </div>
+    );
 
   return (
-    <form onSubmit={onSubmit} className="space-y-6">
-      <div>
-        <label className={label} htmlFor="of-name">Name{req}</label>
-        <input id="of-name" name="name" required className={field} autoComplete="name" />
-      </div>
-      <div>
-        <label className={label} htmlFor="of-phone">Phone{req}</label>
-        <input id="of-phone" name="phone" type="tel" required className={field} autoComplete="tel" />
-      </div>
-      <div>
-        <label className={label} htmlFor="of-email">Email{req}</label>
-        <input id="of-email" name="email" type="email" required className={field} autoComplete="email" />
-      </div>
-      <fieldset>
-        <legend className={label}>Select Services{req}</legend>
-        <div className="space-y-2">
-          {services.map((s) => (
-            <label key={s} className="flex items-center gap-2 text-[15px] text-[#333]">
-              <input type="checkbox" name="services" value={s} className="h-4 w-4 accent-primary" />
-              {s}
-            </label>
-          ))}
+    <form onSubmit={onSubmit} className="of-form" noValidate={false}>
+      <InterestPicker first="services" error={svcError ? "Please choose at least one service or product." : undefined} onPick={() => setSvcError(false)} />
+      <div className="of-fields">
+        <div className="of-field of-field-wide">
+          <label htmlFor="of-name">Full name</label>
+          <input id="of-name" name="name" required autoComplete="name" placeholder="Jane Smith" />
         </div>
-        {svcError && <p className="mt-2 text-[13px] text-[#c02b0a]">This field is required.</p>}
-      </fieldset>
+        <div className="of-field">
+          <label htmlFor="of-phone">Phone</label>
+          <input id="of-phone" name="phone" type="tel" required autoComplete="tel" placeholder="(555) 000-0000" />
+        </div>
+        <div className="of-field">
+          <label htmlFor="of-email">Email</label>
+          <input id="of-email" name="email" type="email" required autoComplete="email" placeholder="you@company.com" />
+        </div>
+      </div>
       <input type="text" name="website" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden />
       {state === "error" && (
-        <p className="text-[14px] text-[#c02b0a]">
-          Sorry, your order couldn&apos;t be sent. Please email us at <a className="underline" href="mailto:contact@stagifi.com">contact@stagifi.com</a>.
+        <p className="of-err">
+          Sorry, your order couldn&apos;t be sent. Please email us at <a href={`mailto:${SITE.email}`}>{SITE.email}</a>, call <a href={SITE.phoneHref}>{SITE.phone}</a> or <a href={SITE.whatsapp} target="_blank" rel="noopener">message us on WhatsApp</a>.
         </p>
       )}
-      <button
-        type="submit"
-        disabled={state === "sending"}
-        className="h-[38px] min-w-[100px] rounded-[3px] bg-[#204ce5] px-4 text-[14px] text-white transition-opacity hover:opacity-90 disabled:opacity-60"
-      >
-        {state === "sending" ? "Sending…" : "Submit"}
+      <button type="submit" disabled={state === "sending"} className="of-submit">
+        {state === "sending" ? "Sending…" : "Place My Order"}
+        <span aria-hidden>→</span>
       </button>
+      <p className="of-note">No payment is taken here. Our team gets in touch to confirm the details.</p>
     </form>
   );
 }

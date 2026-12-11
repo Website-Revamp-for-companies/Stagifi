@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { services } from "@/lib/site";
+import { SITE, services } from "@/lib/site";
 
 const field = "min-h-[46px] w-full rounded-[8px] border border-[#cbd9e5] bg-white px-3 text-[15px] text-[#101d30] outline-none transition focus:border-[#236cc8] focus:ring-2 focus:ring-[#236cc8]/15";
 const label = "mb-2 block text-[13px] font-bold text-[#101d30]";
@@ -29,7 +29,7 @@ export default function ContactForm({ type = "contact", defaultInterest = "" }: 
       <div className="md:col-span-2"><label className={label} htmlFor={`${type}-interest`}>Product or service of interest</label><select id={`${type}-interest`} name="interest" defaultValue={defaultInterest} required className={field}><option value="" disabled>Select an option</option><option>ListingIQ</option><option>Agent Hub</option><option>AI Virtual Staging</option><option>Custom Virtual Staging</option><option>Partnerships</option>{services.map((service) => <option key={service.href}>{service.label}</option>)}<option>Other</option></select></div>
       <div className="md:col-span-2"><label className={label} htmlFor={`${type}-requirements`}>Tell us about your requirements</label><textarea id={`${type}-requirements`} name="requirements" required rows={6} className={`${field} py-3`} /></div>
       <input type="text" name="website" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden />
-      {state === "error" && <p role="alert" className="text-sm text-red-700 md:col-span-2">We couldn&apos;t submit your enquiry. Please try again.</p>}
+      {state === "error" && <p role="alert" className="text-sm text-red-700 md:col-span-2">We couldn&apos;t submit your enquiry. Please email <a className="underline" href={`mailto:${SITE.email}`}>{SITE.email}</a>, call <a className="underline" href={SITE.phoneHref}>{SITE.phone}</a> or <a className="underline" href={SITE.whatsapp} target="_blank" rel="noopener">message us on WhatsApp</a>.</p>}
       <div className="md:col-span-2"><button type="submit" disabled={state === "sending"} className="v2-button disabled:opacity-60">{state === "sending" ? "Sending…" : "Send Enquiry"}</button><p className="mt-3 text-xs text-[#59697d]">We use your information to respond to your enquiry. See our Privacy Policy for details.</p></div>
     </form>
   );

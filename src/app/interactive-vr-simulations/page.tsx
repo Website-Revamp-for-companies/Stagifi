@@ -74,7 +74,7 @@ export default function Page() {
               Watch The Demo
             </a>
             <Reveal anim="fadeInUp">
-              <Button href="/contact-us/" variant="outline">
+              <Button href="/contact/?interest=Interactive%20VR%20Simulations#enquiry" variant="outline">
                 Tell Us About Your Project
               </Button>
             </Reveal>
@@ -119,7 +119,7 @@ export default function Page() {
               controls
               preload="metadata"
               className="block w-full"
-              src="https://res.cloudinary.com/dqy1khwtp/video/upload/v1778667185/Pharma_Demo_Stagifi_2_c3enmu.mp4"
+              src="/videos/Pharma_Demo_Stagifi_2_c3enmu.mp4"
             />
           </div>
         </div>
@@ -172,7 +172,7 @@ export default function Page() {
             Get your customized Interactive <span>Simulation Today! </span>
           </SectionTitle>
           <div className="mt-6 flex justify-center">
-            <Button href="/contact-us/" icon={false}>
+            <Button href="/contact/?interest=Interactive%20VR%20Simulations#enquiry" icon={false}>
               Let’s Simulate
             </Button>
           </div>
