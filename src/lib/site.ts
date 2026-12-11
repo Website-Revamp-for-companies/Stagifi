@@ -82,7 +82,7 @@ export const productsMenu: MegaGroup[] = [
   {
     title: "Stagifi Software", subtitle: "AI tools for agents & brokerages", accent: "#236cc8",
     items: [
-      { label: "ListingIQ", href: "/products/listingiq/", description: "Flagship · seller intelligence & lead maps", image: "/home-cards/listingiq.webp" },
+      { label: "ListingIQ", href: "/products/listingiq/", description: "Flagship · seller intelligence & lead maps", image: "/product-graphics/listingiq.webp" },
       { label: "Agent Hub", href: "/products/agent-hub/", description: "One workspace for your whole team", image: "/home-cards/agent-hub.webp" },
     ],
     cta: { label: "Compare products", href: "/products/" },
@@ -169,7 +169,7 @@ export const resourcesMenu: MegaGroup[] = [
     items: [
       { label: "Help Center", href: "/help_support/", description: "FAQs, onboarding and support requests", image: "/home-cards/operate.webp" },
       { label: "Place an Order", href: "/place-an-order/", description: "Start a new staging project", image: rooms[1].after },
-      { label: "Book a Demo", href: "/book-a-demo/", description: "A walkthrough of our products", image: "/home-cards/listingiq.webp" },
+      { label: "Book a Demo", href: "/book-a-demo/", description: "A walkthrough of our products", image: "/product-graphics/listingiq.webp" },
     ],
     cta: { label: "Get support", href: "/help_support/" },
   },

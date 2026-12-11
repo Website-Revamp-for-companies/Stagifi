@@ -27,7 +27,7 @@ const d = (ms: number) => ({ "--d": `${ms}ms` }) as CSSProperties;
 const pillars = ["AI-Powered Intelligence", "Proprietary Products", "Connected Workflows", "Immersive Experiences"];
 
 const products = [
-  { index: "01 / AI-powered seller lead generation", name: "ListingIQ", tagline: "Turn dormant leads into new opportunities.", body: "Rediscover overlooked contacts, identify potential sellers and nurture meaningful conversations with AI-assisted lead generation and engagement.", href: "/products/listingiq/", cta: "Explore ListingIQ", img: "/listingiq-banners/listingiq-1.webp", alt: "ListingIQ seller intelligence overview dashboard" },
+  { index: "01 / AI-powered seller lead generation", name: "ListingIQ", tagline: "Turn dormant leads into new opportunities.", body: "Rediscover overlooked contacts, identify potential sellers and nurture meaningful conversations with AI-assisted lead generation and engagement.", href: "/products/listingiq/", cta: "Explore ListingIQ", img: "/product-graphics/listingiq.webp", alt: "ListingIQ lead intelligence dashboard: new leads, pipeline, automated follow-ups and analytics" },
   { index: "02 / Unified real estate operations", name: "Agent Hub", tagline: "Your entire business. One intelligent workspace.", body: "Bring leads, listings, marketing, valuations, client workflows and team operations together in a centralized workspace built for real estate professionals.", href: "/products/agent-hub/", cta: "Explore Agent Hub", img: "/home-cards/agent-hub.webp", alt: "Agent Hub unified real estate workspace" },
 ];
 

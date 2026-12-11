@@ -4,8 +4,8 @@ import { services as allServices } from "@/lib/site";
 
 const U = "/images/interests";
 
-export const pickerProducts = [
-  { name: "ListingIQ", text: "Seller lead discovery and nurturing", img: "/home-cards/listingiq.webp", pos: "left top" },
+export const pickerProducts: { name: string; text: string; img: string; pos?: string }[] = [
+  { name: "ListingIQ", text: "Seller lead discovery and nurturing", img: "/product-graphics/listingiq-640.webp" },
   { name: "Agent Hub", text: "Centralized agent and brokerage workflows", img: "/home-cards/agent-hub.webp" },
 ];
 

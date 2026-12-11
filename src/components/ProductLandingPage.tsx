@@ -45,8 +45,9 @@ const products: Record<string, ProductData> = {
     eyebrow: "ListingIQ / Seller Intelligence",
     title: "Turn overlooked leads into conversations worth taking.",
     intro: "ListingIQ helps real estate teams detect seller signals, revive leads that may have gone quiet years ago, nurture them in your voice and hand qualified opportunities back to your team with context.",
-    heroImage: "/listingiq-banners/listingiq-1.webp",
-    heroAlt: "ListingIQ: Not just leads. Leads that are ready to close.",
+    heroImage: "/product-graphics/listingiq.webp",
+    heroAlt: "ListingIQ lead intelligence dashboard: new leads, pipeline, automated follow-ups and analytics",
+    heroClass: "pl-hero-wide",
     signal: "Seller signals, long-term nurture, experimentation and qualified handoff",
     challenges: [
       { title: "The database keeps growing", text: "Potential sellers disappear inside old lists when timing changes and no one is watching for renewed intent." },

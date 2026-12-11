@@ -1835,3 +1835,5 @@ html.intro-skip .lux-intro, html.intro-skip .lux-intro-hole, html.intro-skip .lu
 /* DemoVideo: shown in place of the player if the browser cannot play the file. */
 .demo-video-fallback { display: grid; place-content: center; gap: 10px; width: 100%; padding: 24px; border-radius: 18px; background: #081221; color: #dbe7f5; text-align: center; font-size: 15px; }
 .demo-video-fallback a { color: #8cc2ff; font-weight: 700; text-decoration: underline; }
+/* ListingIQ's product graphic is 16:9 with content to the edges: show it whole. */
+.pl-hero-visual.pl-hero-wide{aspect-ratio:1672/941;background:#15130f}

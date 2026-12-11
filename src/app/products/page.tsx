@@ -18,7 +18,7 @@ const products = [
     index: "01", name: "ListingIQ", kicker: "AI-powered seller lead generation", headline: "Discover and nurture seller opportunities.",
     body: "For agents and brokerages seeking a more structured approach to lead discovery, dormant lead reactivation, engagement and follow-up.",
     points: ["Rediscover overlooked and dormant contacts", "Identify potential sellers with AI-assisted signals", "Engage, nurture and follow up with structure"],
-    href: "/products/listingiq/", cta: "Explore ListingIQ", img: "/listingiq-banners/listingiq-1.webp", alt: "ListingIQ: Not just leads, leads that are ready to close",
+    href: "/products/listingiq/", cta: "Explore ListingIQ", img: "/product-graphics/listingiq.webp", alt: "ListingIQ lead intelligence dashboard: new leads, pipeline, automated follow-ups and analytics",
   },
   {
     index: "02", name: "Agent Hub", kicker: "Unified real estate operations", headline: "Centralize your real estate operations.",
@@ -52,7 +52,7 @@ export default function ProductsPage() {
           <div className="v2-button-row lux-actions lux-a"><Link className="v2-button" href="/book-a-demo/">Book a Product Demo <span aria-hidden>↗</span></Link><a className="v2-button v2-button-secondary" href="#compare">Compare Products <span aria-hidden>↓</span></a></div>
           <div className="lux-stage lux-a"><div className="lux-visual lux-duo">
             <figure><Img src="/home-cards/agent-hub.webp" alt="Agent Hub workspace" sizes="(max-width: 900px) 50vw, 34vw" loading="eager" /><figcaption>Agent Hub</figcaption></figure>
-            <figure><Img src="/listingiq-banners/listingiq-1.webp" alt="ListingIQ: leads that are ready to close" sizes="(max-width: 900px) 50vw, 34vw" loading="eager" /><figcaption>ListingIQ</figcaption></figure>
+            <figure style={{ aspectRatio: "1672 / 941" }}><Img src="/product-graphics/listingiq.webp" alt="ListingIQ lead intelligence dashboard: new leads, pipeline, automated follow-ups and analytics" sizes="(max-width: 900px) 50vw, 34vw" loading="eager" style={{ objectPosition: "center" }} /><figcaption>ListingIQ</figcaption></figure>
           </div></div>
         </div>
       </HeroMotion>
