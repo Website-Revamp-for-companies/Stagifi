@@ -51,8 +51,8 @@ export default function ProductsPage() {
           <p className="lux-lead lux-a">Explore intelligent platforms that help real estate professionals uncover opportunities, manage daily operations and make better-informed decisions.</p>
           <div className="v2-button-row lux-actions lux-a"><Link className="v2-button" href="/book-a-demo/">Book a Product Demo <span aria-hidden>↗</span></Link><a className="v2-button v2-button-secondary" href="#compare">Compare Products <span aria-hidden>↓</span></a></div>
           <div className="lux-stage lux-a"><div className="lux-visual lux-duo">
-            <figure><Img src="/listingiq-banners/listingiq-1.webp" alt="ListingIQ: leads that are ready to close" sizes="(max-width: 900px) 50vw, 34vw" loading="eager" /><figcaption>ListingIQ</figcaption></figure>
             <figure><Img src="/home-cards/agent-hub.webp" alt="Agent Hub workspace" sizes="(max-width: 900px) 50vw, 34vw" loading="eager" /><figcaption>Agent Hub</figcaption></figure>
+            <figure><Img src="/listingiq-banners/listingiq-1.webp" alt="ListingIQ: leads that are ready to close" sizes="(max-width: 900px) 50vw, 34vw" loading="eager" /><figcaption>ListingIQ</figcaption></figure>
           </div></div>
         </div>
       </HeroMotion>
