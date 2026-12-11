@@ -36,6 +36,7 @@ export const ROUTES = [
   "/video-editing/",
   "/virtual-renovation/",
   "/virtual-staging/",
+  "/ai-virtual-staging/",
   "/virtual-staging-case-study-fairfield-chicago/",
   "/virtual-staging-decluttering/",
   "/work/",

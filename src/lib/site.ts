@@ -105,6 +105,7 @@ export const servicesMenu: MegaGroup[] = [
   {
     title: "Staging & Decluttering", subtitle: "Listing photos, made move-in ready", accent: "#2f9e6f",
     items: [
+      { label: "AI Virtual Staging", href: "/ai-virtual-staging/", description: "Stage a room yourself, instantly", image: rooms[3].after },
       svc("/virtual-staging/", rooms[0].after, "Furnish empty rooms digitally"),
       svc("/decluttering/", rooms[2].after, "Clean, focused property photos"),
       svc("/virtual-renovation/", pictures.interior, "Preview new finishes first"),
@@ -190,6 +191,7 @@ export const footerExplore = [
 ];
 
 export const footerServicesA = [
+  { label: "AI Virtual Staging", href: "/ai-virtual-staging/" },
   ...services,
   { label: "All Services", href: "/services/" },
 ];
